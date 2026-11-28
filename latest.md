@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-11-28T14:00:03.136680Z
+Generated: 2026-11-28T19:00:47.460816Z
 
-Today's sweep leans toward Games / criticism, Democracy / press freedom, Games / design. The strongest items in this run are ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales, A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective, and What we've been playing - "It is 2014 and a woman on a bus calls me disgusting and a charlatan".
+Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are You can save $20 on Nimble’s splittable 10,000mAh power bank right now, The Alexa Photo Frame is the Echo Show without the bits you hate, and Here’s what other Verge readers bought during Black Friday.
 
 ## Briefing
 
@@ -33,34 +33,52 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 1. You can save $20 on Nimble’s splittable 10,000mAh power bank right now [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more
+Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget.
 
-Link: https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure
+Link: https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale
 
-### 2. A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective [10/10]
-**Source:** Eurogamer  
-**Category:** Games / design  
-**Why it matters:** Useful if you care about how games actually work as designed experiences.
+### 2. The Alexa Photo Frame is the Echo Show without the bits you hate [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-I'm a big fan of the moment when, years into a gaming subgenre's existence, people start rethinking what those games are capable of.
+I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school.
 
-Link: https://www.eurogamer.net/all-will-rise-speculative-agency-preview
+Link: https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review
 
-### 3. What we've been playing - "It is 2014 and a woman on a bus calls me disgusting and a charlatan" [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 3. Here’s what other Verge readers bought during Black Friday [9/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-It's nearly December. In fact, it will be next week. How do you feel about that? I'm undecided and I also have cold feet.
+We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others.
 
-Link: https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus
+Link: https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday
 
-### 4. 2026 Kindle Paperwhite review: Page-turn buttons are back, for a price [9/10]
+### 4. Kodak’s adorable Charmera keychain camera is on sale for just $30 [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera.
+
+Link: https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026
+
+### 5. Police reportedly turn water cannons on protesters outside Meta offices in India [9/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.
+
+Link: https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices
+
+### 6. 2026 Kindle Paperwhite review: Page-turn buttons are back, for a price [9/10]
 **Source:** Ars Technica  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -69,61 +87,16 @@ Kindles are getting costlier faster than they're getting better.
 
 Link: https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/
 
-### 5. What are we all playing this weekend? [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-RPS' regular ritual of sharing the games we’re playing this weekend has taken a slightly unsettling turn, now that this year’s Advent Calendar Guessing Game is up and running and victory-hungry game taste estimators – you know who you are!…
-
-Link: https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410
-
-### 6. The M5 MacBook Air just got its biggest discount since Apple raised the price [9/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck.
-
-Link: https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale
-
-### 7. The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear [9/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close.
-
-Link: https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026
-
-### 8. Yooka-Laylee’s free upgrade is skipping Xbox [9/10]
+### 7. Almost every great Black Friday deal is still happening this weekend [8/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th.
+Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning.
 
-Link: https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox
+Link: https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
 
-### 9. New Mexico Education Advocates, Lawmakers Oppose Federal Education Tax Credit [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-New Mexico education advocates, teachers union representatives and a state lawmaker on Tuesday held a news conference to decry the state’s participation in a controversial federal education tax credit.
-
-Link: https://www.the74million.org/article/new-mexico-education-advocates-lawmakers-oppose-federal-education-tax-credit/
-
-### 10. Rumoured Simpsons: Hit & Run remake could be dead in the water, as New Radical Games devs suggest their unannounced game's been cancelled [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Earlier this year, New Radical Games rocked up on the scene .
-
-Link: https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-be-dead-in-the-water-as-new-radical-games-devs-suggest-their-unannounced-games-been-cancelled
-
-### 11. Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions [8/10]
+### 8. Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions [8/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -132,7 +105,43 @@ Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next w
 
 Link: https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions
 
-### 12. Scientists Discovered a Mysterious Lost Human Species [7/10]
+### 9. Did AI just solve a century-old math problem? Mathematicians are trying to find out [8/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Mathematicians are trying to work out whether AI really has solved a century old problem.
+
+Link: https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out
+
+### 10. Michigan Advocates Form Coalition for Paid Leave, Childcare and Higher Wages [8/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+A new coalition of advocacy organizations, pushing for policies that enable a living wage, universal childcare and paid family and medical leave, launched this week as affordability takes center stage in political conversations around…
+
+Link: https://www.the74million.org/article/mi-advocates-launch-coalition-to-push-paid-leave-universal-childcare-and-more/
+
+### 11. Samsung is testing a feature that changes the angle of photos you’ve already taken [7/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.
+
+Link: https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
+
+### 12. You can get a Pixel 11 Pro for what flagship phones used to cost [7/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half.
+
+Link: https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale
+
+### 13. Scientists Discovered a Mysterious Lost Human Species [7/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -140,421 +149,3 @@ Link: https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-hua
 Move over, Neanderthals and Denisovans. Human teeth unearthed from caves in southern China hint that multiple human lineages inhabited this region 100,000 years ago, including a new “unresolved” member of our family tree.
 
 Link: https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/
-
-### 13. Bathtime for Elon [6/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Steve Brodner Pocket pals. The post Bathtime for Elon appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/bathtime-for-elon/
-
-## YouTube
-
-### DeepMind’s New AI Just Changed The AI Race [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Sources: - https://x.
-
-Link: https://www.youtube.com/watch?v=u6UYsl-KEoc
-
-### Gordon Ramsay's S-tier Cooking Advice [8/10]
-**Creator:** WIRED  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Gordon Ramsay uses the power of Twitter to answer some common cooking questions. Does cheese go bad? Is British food as awful as they say? Gordon offers his advice on these queries and a host of others.
-
-Link: https://www.youtube.com/watch?v=R8YzAllKloc
-
-### Gordon Ramsay Saves Your Cooking [8/10]
-**Creator:** WIRED  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Gordon Ramsay uses the power of Twitter to answer some common cooking questions. Does cheese go bad? Is British food as awful as they say? Gordon offers his advice on these queries and a host of others.
-
-Link: https://www.youtube.com/watch?v=QnuDn1-ff2k
-
-### Ben Stiller & Robert De Niro Answer The Web’s Most Searched Questions [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.
-
-Link: https://www.youtube.com/watch?v=QAtTC0DFP74
-
-### Despite snowfall, warm temperatures force Colorado ski areas to delay openings [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-More than half a dozen Colorado ski areas are set to open this holiday week, with several delaying their first day of operation due to warm weather.
-
-Link: https://www.youtube.com/watch?v=rC9nE2u3Zjg
-
-### Video games, trading cards, back-to-school shopping drive huge growth in sales at Best Buy [9/10]
-**Creator:** NPR  
-**Verdict:** Watch it  
-**Why it matters:** Relevant to your current interest graph.
-
-Ahead of the busy holiday shopping season, Best Buy reports its sales are growing faster than they have in five years — and blowing forecasts out of the water.⁠ ⁠ The company says, in the latest quarter, its sales in the U.S. grew 6.2%.
-
-Link: https://www.youtube.com/watch?v=TK4Yna7pyRY
-
-### Towns light up for Route 66's 100 anniversary celebration [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Towns from Illinois to California are celebrating 100 years since the old Route 66, which stretches across 2,400 miles, was officially commissioned, back in November 1926. Officials in Tulsa, Okla.
-
-Link: https://www.youtube.com/watch?v=5TZZED8UJBM
-
-### The French celebrate the annual release of the Beaujolais Nouveau [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-The French celebrate the annual release of the Beaujolais Nouveau, a fruity, young red wine. Once famous for tasting marvelously — well — mediocre, a new generation of winemakers is giving the wine a new boost.
-
-Link: https://www.youtube.com/watch?v=1dzFTgj35dQ
-
-### NPR’s Steve Inskeep asks Bob Woodward why he became a reporter [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Bob Woodward’s memoir, “Secrets: A Reporter’s Memoir,” offers insights into his upbringing, extraordinary career and reveals some of his high-profile unnamed sources.
-
-Link: https://www.youtube.com/watch?v=GuIyiEVd0Pw
-
-### Kilmar Abrego Garcia self-deports to Spain [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Kilmar Abrego Garcia has self-deported to Spain. The Salvadoran immigrant became a symbol of the Trump administration’s immigration crackdown after he was wrongfully deported and then brought back to the U.S. last year.
-
-Link: https://www.youtube.com/watch?v=V_IRp_699VI
-
-### Trump pardons turkeys Freedom and Feathers, touts White House construction projects [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Ahead of the Thanksgiving holiday, President Trump pardoned two turkeys from West Virginia — Freedom and Feathers — at the White House this week. The president said the two large white birds, both born in July, weighed a combined 82 pounds.
-
-Link: https://www.youtube.com/watch?v=UAgb7tE7iGE
-
-### We Don't Like It But GTA 6 "Code In A Box" Had Its Plus Points [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/bbw-nkpqP5s ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=dOhYlA332UE
-
-### Will Steam Machine Be Able To Handle Grand Theft Auto 6? [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/bbw-nkpqP5s ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=69V7MGzTHT0
-
-### Will Project Helix Deliver Path Tracing Where PS6 Will Not? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/T0FpqWP4bZ8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=-uxIoG0e5FE
-
-### Frame Generation For GTA 6: An Option For 60FPS On Consoles? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/bbw-nkpqP5s ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=-7hqddAHhvk
-
-### Grand Theft Auto 6: Is FSR 4.1 Achievable On Xbox? FPS Unlock Glitch Data [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/VzKA9ayxZMY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=9g65DJePqCg
-
-### Should GTA 6 Get An Unlocked Frame-Rate Patch? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/bbw-nkpqP5s ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=vAdekcNwjwk
-
-### Grand Theft Auto 6 Finally Marries its World with its Story | Unpacked [9/10]
-**Creator:** Second Wind  
-**Verdict:** Watch it  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
-
-Link: https://www.youtube.com/watch?v=aCHTGf6voyE
-
-### Yahtzee’s Video Game Trivia Challenge [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-While the crew was in Milwaukee filming the upcoming season of Adventure Is Nigh!, Yahtzee challenged Jack, Jenna, Jess, KC, and Marty to a series of video game trivia questions that he created himself. Support us on Patreon: https://www.
-
-Link: https://www.youtube.com/watch?v=YrCBkZ8Awh4
-
-### Yahtzee Tries... Probably Stolen and Trees Hate You [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by 13Z: The Zodiac Trials, a fast-paced, anime-inspired action roguelike. Go solo or team up with up to three friends to conquer mythological trials and claim the title of the 13th Zodiac. – https://store.
-
-Link: https://www.youtube.com/watch?v=kWXLLIp23bE
-
-### Queen's Domain | Fully Ramblomatic [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Displate. Use code SECONDWIND at displate.com to get up to 42% off until November 30th -- https://displate.com/l/secondwind Not applicable on Limited Editions and Shards.
-
-Link: https://www.youtube.com/watch?v=UoN-tQ-oJvg
-
-## Entertainment Recommendations
-
-### Newer shows that look like a fit
-
-- **Scavengers Reign** — Animated speculative sci-fi with strong worldbuilding and a weirder imagination than most prestige SF.
-- **Sugar** — Noir detective structure with a genre wrinkle and a sensibility that feels adjacent to your crime/strangeness overlap.
-- **The Lazarus Project** — Time-loop espionage, moral pressure, and speculative plotting — very plausible fit.
-- **Bodies** — Time-spanning conspiracy/mystery structure that fits your taste for long-arc puzzle storytelling.
-- **Constellation** — A little more cerebral and mood-heavy, but it scratches the identity / reality-slippage itch.
-- **The Devil’s Hour** — Dark, twisty, and structurally ambitious without feeling like homework.
-
-### Older shows you may have missed
-
-- **Counterpart** — Probably the single cleanest “James show you may have missed”: espionage + parallel-world sci-fi + adult competence.
-- **Patriot** — Dry, strange, melancholy spy storytelling with a very distinct voice.
-- **Utopia** — Paranoid conspiracy energy, formal boldness, and a willingness to get strange and ugly.
-- **Rubicon** — A low-key conspiracy thriller that leans heavily on intelligence work, paranoia, and institutional atmosphere.
-- **Continuum** — A cleaner old-school sci-fi fit if you want procedural momentum wrapped around time-travel politics.
-- **Person of Interest** — Starts procedural and then quietly becomes one of the smartest AI / surveillance shows on television.
-
-### Maggie + James overlap
-
-- **Bad Sisters** — Darkly funny, well-observed, and ensemble-driven in a way that plausibly overlaps with Hacks / Derry Girls / Mare of Easttown energy.
-- **Detectorists** — Gentle, funny, humane, and specific — a softer shared-watch possibility.
-- **Astrid et Raphaëlle** — French procedural with a strong central duo and exactly the kind of foreign-crime appeal Maggie may share with you.
-- **Somebody Somewhere** — A warmer character-driven recommendation if the shared overlap leans more Bear / Good Place than pure detective work.
-
-## Trailers / Previews
-
-### Danny Roa Storybook | Make It Universal [6/10]
-**Source:** Universal Pictures  
-**Verdict:** Optional  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Talk about a full circle moment! In this Storybook series, Danny Roa shares how they went from not only falling in love with theme parks but also landing a career that taps into their creative skills!
-
-Link: https://www.youtube.com/watch?v=tKuKQ9OjBEA
-
-### Simon Wells Storybook | Make It Universal [6/10]
-**Source:** Universal Pictures  
-**Verdict:** Optional  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Simon Wells has been part of DreamWorks Animation's journey since the beginning. In this Storybook series, he shares how he started in animation, the process and what inspired him to get into the business.
-
-Link: https://www.youtube.com/watch?v=4LWkjqCIAGQ
-
-### Ray Robertson Storybook | Make It Universal [8/10]
-**Source:** Universal Pictures  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Ray Robertson: trailer editor, storyteller and most importantly, pathfinder.
-
-Link: https://www.youtube.com/watch?v=_fKzsOkXBdE
-
-### JUMANJI: OPEN WORLD - One Last Adventure [8/10]
-**Source:** Sony Pictures Entertainment  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-The band is back together for one last adventure. The final countdown begins. #Jumanji: Open World - exclusively in theatres Christmas Day. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.
-
-Link: https://www.youtube.com/watch?v=5BH9EGBpx9c
-
-### The Debut | Official Trailer 2 HD | A24 [7/10]
-**Source:** A24  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jesse Eisenberg and starring Julianne Moore, Jesse Eisenberg, and Paul Giamatti. THE DEBUT – In theaters this December.
-
-Link: https://www.youtube.com/watch?v=lF9n06SMDPU
-
-### Paper Tiger - Final Trailer - Now Playing In Theaters [8/10]
-**Source:** NEON  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true.
-
-Link: https://www.youtube.com/watch?v=dUxQ3ltEEwU
-
-### Artificial - Official Trailer - In Select Theaters Christmas Day, Everywhere January 8 [8/10]
-**Source:** NEON  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-From Luca Guadagnino comes the story of OpenAI and a two decade artificial intelligence arms race.
-
-Link: https://www.youtube.com/watch?v=ufeJbTNq-BI
-
-### Red Snow | Official Trailer | Shudder [9/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A 16-year-old emo teen's vampire fantasies take a bloody turn when she encounters Martti, a beer-bellied, balding bloodsucker who dons a Santa suit to terrorize unsuspecting families. RED SNOW premieres December 11 on Shudder.
-
-Link: https://www.youtube.com/watch?v=jtjDrAt270c
-
-### NEW GROUP | Official Trailer | Shudder [9/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A student appears on the playground, crawling on all fours. Days later, others join, forming a human pyramid. It marks the start of a bizarre phenomenon that spreads across the community. NEW GROUP drops November 6 on Shudder.
-
-Link: https://www.youtube.com/watch?v=dhezj9Mjccw
-
-### Tinsman Road | Official Trailer | Shudder [9/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-In the dark backwoods of New Jersey, a young man navigates the serpentine mystery surrounding his long-missing sister and their family home. TINSMAN ROAD premieres November 13 on Shudder. #Shudder #TinsmanRoad Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=wh0bX4gb5rE
-
-### New Group Trailer | J-Horror | Shudder [10/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A bizarre new obsession is sweeping through a Japanese high school, and participation is quickly becoming non-negotiable. From the director of Best Wishes to All, NEW GROUP is streaming now on Shudder. #Shudder Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=ZIz9Q3eACdY
-
-### Unholy Night | Official Trailer | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A family's Christmas Eve dinner becomes a nightmare as Gino must protect his loved ones from his reanimated grandmother who crashes the celebration with murderous intent. Unholy Night premieres December 4 on Shudder.
-
-Link: https://www.youtube.com/watch?v=H_uly3CPQa0
-
-### The Rainmaker S2 | The Bag [7/10]
-**Source:** Blumhouse  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Do not store your purse with organic material. Watch Bruiser take on her heaviest case yet in The Rainmaker Season 2, Fridays at 10 pm ET on @usanetwork
-
-Link: https://www.youtube.com/watch?v=Z23cr_4L340
-
-### 🎄 who is the imposter? SALISH'S 12 GAMES OF CHRISTMAS arrives on Netflix in 12 hours! [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-everyone seems suspicious 👀 SALISH'S 12 GAMES OF CHRISTMAS arrives on Netflix in 12 hours! Watch on Netflix: https://www.netflix.
-
-Link: https://www.youtube.com/watch?v=XrI_tHVKJ9w
-
-### Season 2 of The Hunting Wives is NOW PLAYING! [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Season 2 of The Hunting Wives is NOW PLAYING! Watch on Netflix: https://www.netflix.
-
-Link: https://www.youtube.com/watch?v=Q6e6MKFQ6zE
-
-### Full. Body. Chills. [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=pWj4_aYZlHo
-
-### WHERE THE STREETS HAVE NO NAME! [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=6f2hlImqx5U
-
-### Dolly Forever. U2 pays tribute to Dolly Parton with “Torn” during their halftime performance [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=Lv9dpnWjpwk
-
-### Gobble gobble. Packers vs. Rams -- LIVE now on Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=jCAylhPsXqk
-
-### Oz Pearlman: Magic of the Mind | Official Trailer | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-As the world's preeminent mentalist, Oz has captivated the biggest names with his ability to seemingly read minds.
-
-Link: https://www.youtube.com/watch?v=ck3tVfxhQSE
-
-### The KShop | Megan Thee Stallion Has Gifts In Store | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Welcome to The KShop, your official one-stop shop for every KPop Demon Hunters drop.
-
-Link: https://www.youtube.com/watch?v=138cPELAMRU
