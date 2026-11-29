@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generatedAt": "2026-11-29T10:00:44.760938Z",
+  "generatedAt": "2026-11-29T10:00:53.328198Z",
   "generatedAtDisplay": "2026-11-29 05:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, Sci-fi / horror. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases, and Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more, and While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang.",
   "mainItems": [
     {
       "title": "A tech girlie’s Black Friday guide to fabulous nails",
@@ -15,16 +15,6 @@
       "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
-    },
-    {
-      "title": "Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases",
-      "source": "Bloody Disgusting",
-      "category": "Sci-fi / horror",
-      "url": "https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases/",
-      "published": "2026-11-29T01:21:35+00:00",
-      "summary": "Arrow Video is dipping into the Warner Bros. catalogue once again, announcing 4K UHD releases of the sci-fi horror cult favorite The Hidden and Stephen King’s Cat’s Eye, as well as a Blu-Ray release of Eyes of a Stranger.",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 9
     },
     {
       "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
@@ -93,6 +83,16 @@
       "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
       "published": "2026-11-28T16:33:40+00:00",
       "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
+    },
+    {
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "published": "2026-11-28T16:11:34+00:00",
+      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 9
     },
@@ -661,6 +661,6 @@
     "mainCount": 13,
     "youtubeCount": 16,
     "trailerCount": 21,
-    "sourceCount": 19
+    "sourceCount": 18
   }
 }

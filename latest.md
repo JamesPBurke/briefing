@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-11-29T10:00:44.760938Z
+Generated: 2026-11-29T10:00:53.328198Z
 
-Today's sweep leans toward Democracy / press freedom, Games / criticism, Sci-fi / horror. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases, and Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more.
+Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more, and While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang.
 
 ## Briefing
 
@@ -42,16 +42,7 @@ You may have noticed some chic press-on nails in The Verge’s product photograp
 
 Link: https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday
 
-### 2. Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases [9/10]
-**Source:** Bloody Disgusting  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-Arrow Video is dipping into the Warner Bros. catalogue once again, announcing 4K UHD releases of the sci-fi horror cult favorite The Hidden and Stephen King’s Cat’s Eye, as well as a Blu-Ray release of Eyes of a Stranger.
-
-Link: https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases/
-
-### 3. Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more [9/10]
+### 2. Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -60,7 +51,7 @@ Another Subnautica 2 update is on the way! You've likely seen bits and pieces of
 
 Link: https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more
 
-### 4. While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang [9/10]
+### 3. While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -69,7 +60,7 @@ A certain Toby Fox is obviously a bit of a trickster in many ways, at least cert
 
 Link: https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang
 
-### 5. You can save $20 on Nimble’s splittable 10,000mAh power bank right now [9/10]
+### 4. You can save $20 on Nimble’s splittable 10,000mAh power bank right now [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -78,7 +69,7 @@ Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portab
 
 Link: https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale
 
-### 6. Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date [9/10]
+### 5. Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -87,7 +78,7 @@ Warframe continues to be a game that whenever I hear it's getting a new anything
 
 Link: https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date
 
-### 7. The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet [9/10]
+### 6. The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -96,7 +87,7 @@ It's been a little over a year since Hollow Knight: Silksong launched after an e
 
 Link: https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet
 
-### 8. Birdbuddy’s latest smart feeders are still at their low Black Friday prices [9/10]
+### 7. Birdbuddy’s latest smart feeders are still at their low Black Friday prices [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -105,7 +96,7 @@ If you’ve been wondering which winged visitors have been frequenting your back
 
 Link: https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale
 
-### 9. Call of Duty movie will "probably" feature Captain Price [9/10]
+### 8. Call of Duty movie will "probably" feature Captain Price [9/10]
 **Source:** Eurogamer  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -113,6 +104,15 @@ Link: https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-fe
 Captain Price will "probably" pop up in the upcoming Call of Duty film. Read more
 
 Link: https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg
+
+### 9. Police reportedly turn water cannons on protesters outside Meta offices in India [9/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.
+
+Link: https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices
 
 ### 10. Almost every great Black Friday deal is still available [8/10]
 **Source:** The Verge  
