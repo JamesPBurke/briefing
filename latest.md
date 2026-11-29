@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-11-29T10:00:53.328198Z
+Generated: 2026-11-29T14:00:02.059634Z
 
-Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more, and While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang.
+Today's sweep leans toward Democracy / press freedom, Games / criticism, Education / pedagogy. The strongest items in this run are Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It., A tech girlie’s Black Friday guide to fabulous nails, and Where increasingly high drug prices are leaving patients.
 
 ## Briefing
 
@@ -33,7 +33,16 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. A tech girlie’s Black Friday guide to fabulous nails [10/10]
+### 1. Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It. [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money.
+
+Link: https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/
+
+### 2. A tech girlie’s Black Friday guide to fabulous nails [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,7 +51,25 @@ You may have noticed some chic press-on nails in The Verge’s product photograp
 
 Link: https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday
 
-### 2. Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more [9/10]
+### 3. Where increasingly high drug prices are leaving patients [9/10]
+**Source:** NPR Health  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Drugs are launching at higher and higher prices. Here's what it means for patients.
+
+Link: https://www.npr.org/2026/11/29/nx-s1-6012738/where-increasingly-high-drug-prices-are-leaving-patients
+
+### 4. The Sunday Papers [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night.
+
+Link: https://www.rockpapershotgun.com/the-sunday-papers-838
+
+### 5. Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -51,7 +78,7 @@ Another Subnautica 2 update is on the way! You've likely seen bits and pieces of
 
 Link: https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more
 
-### 3. While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang [9/10]
+### 6. While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -60,7 +87,7 @@ A certain Toby Fox is obviously a bit of a trickster in many ways, at least cert
 
 Link: https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang
 
-### 4. You can save $20 on Nimble’s splittable 10,000mAh power bank right now [9/10]
+### 7. You can save $20 on Nimble’s splittable 10,000mAh power bank right now [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -69,7 +96,7 @@ Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portab
 
 Link: https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale
 
-### 5. Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date [9/10]
+### 8. Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -78,7 +105,7 @@ Warframe continues to be a game that whenever I hear it's getting a new anything
 
 Link: https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date
 
-### 6. The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet [9/10]
+### 9. The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -87,7 +114,7 @@ It's been a little over a year since Hollow Knight: Silksong launched after an e
 
 Link: https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet
 
-### 7. Birdbuddy’s latest smart feeders are still at their low Black Friday prices [9/10]
+### 10. Birdbuddy’s latest smart feeders are still at their low Black Friday prices [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -96,7 +123,7 @@ If you’ve been wondering which winged visitors have been frequenting your back
 
 Link: https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale
 
-### 8. Call of Duty movie will "probably" feature Captain Price [9/10]
+### 11. Call of Duty movie will "probably" feature Captain Price [9/10]
 **Source:** Eurogamer  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -105,50 +132,23 @@ Captain Price will "probably" pop up in the upcoming Call of Duty film. Read mor
 
 Link: https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg
 
-### 9. Police reportedly turn water cannons on protesters outside Meta offices in India [9/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 12. Here's how to safely store and eat your holiday leftovers [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
 
-Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.
+NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.
 
-Link: https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices
+Link: https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers
 
-### 10. Almost every great Black Friday deal is still available [8/10]
+### 13. Almost every great Black Friday deal is still available [8/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning.
+Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide.
 
 Link: https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
-
-### 11. Did AI just solve a century-old math problem? Mathematicians are trying to find out [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Mathematicians are trying to work out whether AI really has solved a century old problem.
-
-Link: https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out
-
-### 12. Scientists Discovered a Mysterious Lost Human Species [7/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-Move over, Neanderthals and Denisovans. Human teeth unearthed from caves in southern China hint that multiple human lineages inhabited this region 100,000 years ago, including a new “unresolved” member of our family tree.
-
-Link: https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/
-
-### 13. Michigan Advocates Form Coalition for Paid Leave, Childcare and Higher Wages [7/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-A new coalition of advocacy organizations, pushing for policies that enable a living wage, universal childcare and paid family and medical leave, launched this week as affordability takes center stage in political conversations around…
-
-Link: https://www.the74million.org/article/mi-advocates-launch-coalition-to-push-paid-leave-universal-childcare-and-more/
 
 ## YouTube
 
@@ -169,15 +169,6 @@ Link: https://www.youtube.com/watch?v=u6UYsl-KEoc
 Gordon Ramsay uses the power of Twitter to answer some common cooking questions. Does cheese go bad? Is British food as awful as they say? Gordon offers his advice on these queries and a host of others.
 
 Link: https://www.youtube.com/watch?v=R8YzAllKloc
-
-### Gordon Ramsay Saves Your Cooking [8/10]
-**Creator:** WIRED  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Gordon Ramsay uses the power of Twitter to answer some common cooking questions. Does cheese go bad? Is British food as awful as they say? Gordon offers his advice on these queries and a host of others.
-
-Link: https://www.youtube.com/watch?v=QnuDn1-ff2k
 
 ### Families worry the world is less kind that in 2016 [8/10]
 **Creator:** NPR  
@@ -214,15 +205,6 @@ Link: https://www.youtube.com/watch?v=TK4Yna7pyRY
 Towns from Illinois to California are celebrating 100 years since the old Route 66, which stretches across 2,400 miles, was officially commissioned, back in November 1926. Officials in Tulsa, Okla.
 
 Link: https://www.youtube.com/watch?v=5TZZED8UJBM
-
-### The French celebrate the annual release of the Beaujolais Nouveau [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-The French celebrate the annual release of the Beaujolais Nouveau, a fruity, young red wine. Once famous for tasting marvelously — well — mediocre, a new generation of winemakers is giving the wine a new boost.
-
-Link: https://www.youtube.com/watch?v=1dzFTgj35dQ
 
 ### GTA 6: The First Rockstar Game To Master Every Gaming Discipline? [7/10]
 **Creator:** Digital Foundry  

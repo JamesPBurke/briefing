@@ -1,11 +1,21 @@
 {
   "status": "ok",
-  "generatedAt": "2026-11-29T10:00:53.328198Z",
-  "generatedAtDisplay": "2026-11-29 05:00 AM EST",
+  "generatedAt": "2026-11-29T14:00:02.059634Z",
+  "generatedAtDisplay": "2026-11-29 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more, and While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, Education / pedagogy. The strongest items in this run are Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It., A tech girlie’s Black Friday guide to fabulous nails, and Where increasingly high drug prices are leaving patients.",
   "mainItems": [
+    {
+      "title": "Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It.",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/",
+      "published": "2026-11-29T11:30:00+00:00",
+      "summary": "OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
     {
       "title": "A tech girlie’s Black Friday guide to fabulous nails",
       "source": "The Verge",
@@ -15,6 +25,26 @@
       "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
+    },
+    {
+      "title": "Where increasingly high drug prices are leaving patients",
+      "source": "NPR Health",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6012738/where-increasingly-high-drug-prices-are-leaving-patients",
+      "published": "2026-11-29T13:31:07+00:00",
+      "summary": "Drugs are launching at higher and higher prices. Here's what it means for patients.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
+    },
+    {
+      "title": "The Sunday Papers",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+      "published": "2026-11-29T11:00:00+00:00",
+      "summary": "Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
     },
     {
       "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
@@ -87,54 +117,24 @@
       "score": 9
     },
     {
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "published": "2026-11-28T16:11:34+00:00",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
+      "title": "Here's how to safely store and eat your holiday leftovers",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
+      "published": "2026-11-29T13:31:12+00:00",
+      "summary": "NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
     },
     {
       "title": "Almost every great Black Friday deal is still available",
       "source": "The Verge",
       "category": "AI / computing",
       "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "published": "2026-11-29T00:31:07+00:00",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning.",
+      "published": "2026-11-29T12:26:20+00:00",
+      "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 8
-    },
-    {
-      "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
-      "published": "2026-11-28T12:39:26+00:00",
-      "summary": "Mathematicians are trying to work out whether AI really has solved a century old problem.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8
-    },
-    {
-      "title": "Scientists Discovered a Mysterious Lost Human Species",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/",
-      "published": "2026-11-28T13:00:00+00:00",
-      "summary": "Move over, Neanderthals and Denisovans. Human teeth unearthed from caves in southern China hint that multiple human lineages inhabited this region 100,000 years ago, including a new “unresolved” member of our family tree.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Michigan Advocates Form Coalition for Paid Leave, Childcare and Higher Wages",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/mi-advocates-launch-coalition-to-push-paid-leave-universal-childcare-and-more/",
-      "published": "2026-11-28T11:30:00+00:00",
-      "summary": "A new coalition of advocacy organizations, pushing for policies that enable a living wage, universal childcare and paid family and medical leave, launched this week as affordability takes center stage in political conversations around…",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 7
     }
   ],
   "youtube": [
@@ -155,17 +155,6 @@
       "category": "Tech / media",
       "url": "https://www.youtube.com/watch?v=R8YzAllKloc",
       "published": "2026-11-26T16:00:03+00:00",
-      "summary": "Gordon Ramsay uses the power of Twitter to answer some common cooking questions. Does cheese go bad? Is British food as awful as they say? Gordon offers his advice on these queries and a host of others.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Gordon Ramsay Saves Your Cooking",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=QnuDn1-ff2k",
-      "published": "2026-11-26T13:00:11+00:00",
       "summary": "Gordon Ramsay uses the power of Twitter to answer some common cooking questions. Does cheese go bad? Is British food as awful as they say? Gordon offers his advice on these queries and a host of others.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
@@ -214,17 +203,6 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 6,
       "verdict": "Summary is enough"
-    },
-    {
-      "title": "The French celebrate the annual release of the Beaujolais Nouveau",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=1dzFTgj35dQ",
-      "published": "2026-11-26T13:00:36+00:00",
-      "summary": "The French celebrate the annual release of the Beaujolais Nouveau, a fruity, young red wine. Once famous for tasting marvelously — well — mediocre, a new generation of winemakers is giving the wine a new boost.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
     },
     {
       "title": "GTA 6: The First Rockstar Game To Master Every Gaming Discipline?",
@@ -659,8 +637,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 16,
+    "youtubeCount": 14,
     "trailerCount": 21,
-    "sourceCount": 18
+    "sourceCount": 17
   }
 }
