@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generatedAt": "2026-11-29T05:00:02.087750Z",
-  "generatedAtDisplay": "2026-11-29 12:00 AM EST",
+  "generatedAt": "2026-11-29T10:00:44.760938Z",
+  "generatedAtDisplay": "2026-11-29 05:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, Games / design. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more, and While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, Sci-fi / horror. The strongest items in this run are A tech girlie’s Black Friday guide to fabulous nails, Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases, and Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more.",
   "mainItems": [
     {
       "title": "A tech girlie’s Black Friday guide to fabulous nails",
@@ -15,6 +15,16 @@
       "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
+    },
+    {
+      "title": "Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases",
+      "source": "Bloody Disgusting",
+      "category": "Sci-fi / horror",
+      "url": "https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases/",
+      "published": "2026-11-29T01:21:35+00:00",
+      "summary": "Arrow Video is dipping into the Warner Bros. catalogue once again, announcing 4K UHD releases of the sci-fi horror cult favorite The Hidden and Stephen King’s Cat’s Eye, as well as a Blu-Ray release of Eyes of a Stranger.",
+      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "score": 9
     },
     {
       "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
@@ -87,16 +97,6 @@
       "score": 9
     },
     {
-      "title": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
-      "source": "Eurogamer",
-      "category": "Games / design",
-      "url": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
-      "published": "2026-11-28T10:00:00+00:00",
-      "summary": "I'm a big fan of the moment when, years into a gaming subgenre's existence, people start rethinking what those games are capable of.",
-      "whyItMatters": "Useful if you care about how games actually work as designed experiences.",
-      "score": 9
-    },
-    {
       "title": "Almost every great Black Friday deal is still available",
       "source": "The Verge",
       "category": "AI / computing",
@@ -144,7 +144,7 @@
       "category": "AI / YouTube",
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "published": "2026-11-27T08:42:30+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Sources: - https://x.",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
@@ -179,8 +179,8 @@
       "published": "2026-11-28T18:00:31+00:00",
       "summary": "Families of young children say, their kids are kind, even as they overwhelmingly see the world as an unkind place, according to a big new survey from Sesame Workshop.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Despite snowfall, warm temperatures force Colorado ski areas to delay openings",
@@ -234,8 +234,8 @@
       "published": "2026-11-28T17:00:40+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/VzKA9ayxZMY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Is GTA 6 The New \"Avatar\" - Big Now But Will Anyone Care In Future?",
@@ -661,6 +661,6 @@
     "mainCount": 13,
     "youtubeCount": 16,
     "trailerCount": 21,
-    "sourceCount": 18
+    "sourceCount": 19
   }
 }
