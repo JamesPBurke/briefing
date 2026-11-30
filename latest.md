@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-11-30T10:00:42.673563Z
+Generated: 2026-11-30T14:00:03.020398Z
 
-Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are These early Cyber Monday gaming laptop deals offer the most GPU for the least money, RuneScape breached, dev says change your password ASAP, and Why women in tech are reluctant to talk about Nvidia boss's conduct.
+Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are The OLED gaming monitor deals are plentiful during Cyber Monday, Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag, and Opinion: Before Selling a Closed School, Reimagine What Its Campus Could Be.
 
 ## Briefing
 
@@ -33,43 +33,79 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. These early Cyber Monday gaming laptop deals offer the most GPU for the least money [10/10]
+### 1. The OLED gaming monitor deals are plentiful during Cyber Monday [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.
+Even as prices for GPUs, SSDs, RAM (and consoles, for crying out loud) remain unreasonably high as we enter the holiday gifting period, there’s one type of cutting-edge tech that’s getting cheaper all the time: OLED monitors.
 
-Link: https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer
+Link: https://www.theverge.com/gadgets/1045263/oled-gaming-monitor-deal-sale-cyber-monday
 
-### 2. RuneScape breached, dev says change your password ASAP [10/10]
+### 2. Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems.
+Apple has taken the wraps off a new lineup of Product Red devices, including a new HomePod Mini 2 with red mesh and a matching power cable, as well as AirPods Max 2 in silver with red accents.
 
-Link: https://www.theverge.com/tech/1045947/runescape-breach
+Link: https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag
 
-### 3. Why women in tech are reluctant to talk about Nvidia boss's conduct [9/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 3. Opinion: Before Selling a Closed School, Reimagine What Its Campus Could Be [10/10]
+**Source:** The 74  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct…
+Declining birthrates, housing affordability, mobility, immigration enforcement and school choice are resulting in decreasing enrollment across U.S. schools.
 
-Link: https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct
+Link: https://www.the74million.org/article/before-selling-a-closed-school-reimagine-what-its-campus-could-be/
 
-### 4. These Cyber Monday deals help take some of the sting out of buying a laptop [9/10]
+### 4. Amazon launches AI office apps to challenge Microsoft and Google [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too.
+Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.
 
-Link: https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026
+Link: https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides
 
-### 5. Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures [9/10]
+### 5. Connecticut’s New Homeschooling Restrictions Anger Parents [10/10]
+**Source:** The 74  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+In October 2025, the remains of an 11-year-old girl were discovered in New Britain, Connecticut, after police said her mother and others abused and starved her.
+
+Link: https://www.the74million.org/article/connecticuts-new-homeschooling-restrictions-anger-parents/
+
+### 6. US county court is now paper-only following cybersecurity incident [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline.
+
+Link: https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings
+
+### 7. "Nobody's forcing anybody to build anything they don't want to", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Everything's fine. It's all cool. You really should relax. "Nobody's forcing anybody to build anything they don't want to".
+
+Link: https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul
+
+### 8. The Download: AI’s prediction revolution and Starlink’s Iran controversy [9/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us.
+
+Link: https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/
+
+### 9. Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -78,16 +114,7 @@ A sleek Minneapolis school district webpage markets a “districtwide effort to 
 
 Link: https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/
 
-### 6. Supermassive hasn't given up on horror, as job listing reveals unannounced "psychological horror adventure" [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more
-
-Link: https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing
-
-### 7. College Board says hackers likely used AI to access student accounts [9/10]
+### 10. College Board says hackers likely used AI to access student accounts [9/10]
 **Source:** NPR Education  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
@@ -96,50 +123,23 @@ The SAT administrator said hackers likely used AI tools to get into systems stud
 
 Link: https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts
 
-### 8. Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It. [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money.
-
-Link: https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/
-
-### 9. Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday [8/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.
-
-Link: https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale
-
-### 10. Jensen Huang scheduled to testify before Congress this week [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
-
-### 11. Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.
-
-Link: https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026
-
-### 12. Here's how to safely store and eat your holiday leftovers [8/10]
+### 11. Democrats won big in Texas. Could they loosen the state's strict bans on abortion? [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
 
-NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.
+Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things
 
-Link: https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers
+Link: https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson
+
+### 12. Who will clean up when AI data centers become obsolete? [8/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.
+
+Link: https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt
 
 ### 13. “Defending Human Rights Is Not Terrorism” [7/10]
 **Source:** The Nation  
@@ -151,6 +151,24 @@ Katrina vanden Heuvel, John Nichols After being denied entry into Costa Rica and
 Link: https://www.thenation.com/article/world/francesca-albanese-interviewer-republish/
 
 ## YouTube
+
+### The Marco Polo Pasta Myth [9/10]
+**Creator:** WIRED  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Food historian Ken Albala joins WIRED to answer the internet’s burning questions about the history of food.
+
+Link: https://www.youtube.com/watch?v=_nAEKHP5do8
+
+### The Supreme Court Case That Could Change America’s Gun Laws | Nina Totenberg [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+The Supreme Court this week is hearing arguments testing what, if any power, states have to make their own judgments about semi-automatic weapons like the AR-15.
+
+Link: https://www.youtube.com/watch?v=Ione1WigoYk
 
 ### Study: GLP-1s may lead to higher breast density [7/10]
 **Creator:** NPR  

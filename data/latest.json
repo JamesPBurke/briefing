@@ -1,49 +1,89 @@
 {
   "status": "ok",
-  "generatedAt": "2026-11-30T10:00:42.673563Z",
-  "generatedAtDisplay": "2026-11-30 05:00 AM EST",
+  "generatedAt": "2026-11-30T14:00:03.020398Z",
+  "generatedAtDisplay": "2026-11-30 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are These early Cyber Monday gaming laptop deals offer the most GPU for the least money, RuneScape breached, dev says change your password ASAP, and Why women in tech are reluctant to talk about Nvidia boss's conduct.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are The OLED gaming monitor deals are plentiful during Cyber Monday, Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag, and Opinion: Before Selling a Closed School, Reimagine What Its Campus Could Be.",
   "mainItems": [
     {
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "title": "The OLED gaming monitor deals are plentiful during Cyber Monday",
       "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "published": "2026-11-29T21:43:00+00:00",
-      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon.",
+      "url": "https://www.theverge.com/gadgets/1045263/oled-gaming-monitor-deal-sale-cyber-monday",
+      "published": "2026-11-30T13:47:27+00:00",
+      "summary": "Even as prices for GPUs, SSDs, RAM (and consoles, for crying out loud) remain unreasonably high as we enter the holiday gifting period, there’s one type of cutting-edge tech that’s getting cheaper all the time: OLED monitors.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "RuneScape breached, dev says change your password ASAP",
+      "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
       "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "published": "2026-11-29T20:02:26+00:00",
-      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems.",
+      "url": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag",
+      "published": "2026-11-30T13:36:36+00:00",
+      "summary": "Apple has taken the wraps off a new lineup of Product Red devices, including a new HomePod Mini 2 with red mesh and a matching power cable, as well as AirPods Max 2 in silver with red accents.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
-      "published": "2026-11-29T22:20:48+00:00",
-      "summary": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct…",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "title": "Opinion: Before Selling a Closed School, Reimagine What Its Campus Could Be",
+      "source": "The 74",
+      "category": "Democracy / press freedom",
+      "url": "https://www.the74million.org/article/before-selling-a-closed-school-reimagine-what-its-campus-could-be/",
+      "published": "2026-11-30T13:30:00+00:00",
+      "summary": "Declining birthrates, housing affordability, mobility, immigration enforcement and school choice are resulting in decreasing enrollment across U.S. schools.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "published": "2026-11-30T13:14:30+00:00",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Connecticut’s New Homeschooling Restrictions Anger Parents",
+      "source": "The 74",
+      "category": "Democracy / press freedom",
+      "url": "https://www.the74million.org/article/connecticuts-new-homeschooling-restrictions-anger-parents/",
+      "published": "2026-11-30T11:30:00+00:00",
+      "summary": "In October 2025, the remains of an 11-year-old girl were discovered in New Britain, Connecticut, after police said her mother and others abused and starved her.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "US county court is now paper-only following cybersecurity incident",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "published": "2026-11-30T10:35:46+00:00",
+      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+      "published": "2026-11-30T13:30:00+00:00",
+      "summary": "Everything's fine. It's all cool. You really should relax. \"Nobody's forcing anybody to build anything they don't want to\".",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "published": "2026-11-29T20:50:06+00:00",
-      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "published": "2026-11-30T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
@@ -57,16 +97,6 @@
       "score": 9
     },
     {
-      "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
-      "published": "2026-11-29T16:44:40+00:00",
-      "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
       "title": "College Board says hackers likely used AI to access student accounts",
       "source": "NPR Education",
       "category": "CS education / AI policy",
@@ -77,53 +107,23 @@
       "score": 9
     },
     {
-      "title": "Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It.",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/",
-      "published": "2026-11-29T11:30:00+00:00",
-      "summary": "OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "published": "2026-11-29T21:54:06+00:00",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 8
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "published": "2026-11-29T21:43:48+00:00",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 8
-    },
-    {
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "published": "2026-11-29T18:00:21+00:00",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 8
-    },
-    {
-      "title": "Here's how to safely store and eat your holiday leftovers",
+      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
       "source": "NPR Health",
       "category": "Science / health",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
-      "published": "2026-11-29T13:31:12+00:00",
-      "summary": "NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+      "published": "2026-11-30T10:00:00+00:00",
+      "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
       "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Who will clean up when AI data centers become obsolete?",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+      "published": "2026-11-30T10:00:00+00:00",
+      "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8
     },
     {
@@ -138,6 +138,28 @@
     }
   ],
   "youtube": [
+    {
+      "title": "The Marco Polo Pasta Myth",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=_nAEKHP5do8",
+      "published": "2026-11-30T12:09:46+00:00",
+      "summary": "Food historian Ken Albala joins WIRED to answer the internet’s burning questions about the history of food.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "The Supreme Court Case That Could Change America’s Gun Laws | Nina Totenberg",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=Ione1WigoYk",
+      "published": "2026-11-30T10:00:36+00:00",
+      "summary": "The Supreme Court this week is hearing arguments testing what, if any power, states have to make their own judgments about semi-automatic weapons like the AR-15.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
     {
       "title": "Study: GLP-1s may lead to higher breast density",
       "source": "NPR",
@@ -604,8 +626,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 12,
+    "youtubeCount": 14,
     "trailerCount": 20,
-    "sourceCount": 17
+    "sourceCount": 19
   }
 }
