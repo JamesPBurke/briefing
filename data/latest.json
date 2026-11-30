@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generatedAt": "2026-11-30T05:00:02.689203Z",
-  "generatedAtDisplay": "2026-11-30 12:00 AM EST",
+  "generatedAt": "2026-11-30T10:00:42.673563Z",
+  "generatedAtDisplay": "2026-11-30 05:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are These early Cyber Monday gaming laptop deals offer the most GPU for the least money, RuneScape breached, dev says change your password ASAP, and Why women in tech are reluctant to talk about Nvidia boss's conduct.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are These early Cyber Monday gaming laptop deals offer the most GPU for the least money, RuneScape breached, dev says change your password ASAP, and Why women in tech are reluctant to talk about Nvidia boss's conduct.",
   "mainItems": [
     {
       "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
@@ -37,26 +37,6 @@
       "score": 9
     },
     {
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "published": "2026-11-29T21:54:06+00:00",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "published": "2026-11-29T21:43:48+00:00",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
       "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
       "source": "The Verge",
       "category": "Democracy / press freedom",
@@ -64,16 +44,6 @@
       "published": "2026-11-29T20:50:06+00:00",
       "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "published": "2026-11-29T18:00:21+00:00",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
@@ -117,6 +87,36 @@
       "score": 9
     },
     {
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "published": "2026-11-29T21:54:06+00:00",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 8
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T21:43:48+00:00",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
+    },
+    {
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "published": "2026-11-29T18:00:21+00:00",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
+    },
+    {
       "title": "Here's how to safely store and eat your holiday leftovers",
       "source": "NPR Health",
       "category": "Science / health",
@@ -139,17 +139,6 @@
   ],
   "youtube": [
     {
-      "title": "DeepMind’s New AI Just Changed The AI Race",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-      "published": "2026-11-27T08:42:30+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
       "title": "Study: GLP-1s may lead to higher breast density",
       "source": "NPR",
       "category": "News / analysis",
@@ -157,8 +146,8 @@
       "published": "2026-11-29T17:00:43+00:00",
       "summary": "New research shows people taking GLP-1 drugs for weight loss may also see higher breast density in subsequent mammograms.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Families worry the world is less kind that in 2016",
@@ -267,8 +256,8 @@
       "published": "2026-11-29T17:23:54+00:00",
       "summary": "This video is brought to you by 13Z: The Zodiac Trials, a fast-paced, anime-inspired action roguelike. Go solo or team up with up to three friends to conquer mythological trials and claim the title of the 13th Zodiac. – https://store.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Grand Theft Auto 6 Finally Marries its World with its Story | Unpacked",
@@ -403,6 +392,17 @@
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 7,
       "verdict": "Worth a glance"
+    },
+    {
+      "title": "Dolphins: My Close Encounters | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=xBtNEDsRp_U",
+      "published": "2026-11-30T09:00:00+00:00",
+      "summary": "Over more than a decade, a pioneering marine biologist follows a pod of Red Sea dolphins to shed light on their behavior and uncover new mysteries. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
     },
     {
       "title": "🎄 who is the imposter? SALISH'S 12 GAMES OF CHRISTMAS arrives on Netflix in 12 hours!",
@@ -604,8 +604,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 13,
-    "trailerCount": 19,
-    "sourceCount": 18
+    "youtubeCount": 12,
+    "trailerCount": 20,
+    "sourceCount": 17
   }
 }

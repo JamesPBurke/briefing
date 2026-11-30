@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-11-30T05:00:02.689203Z
+Generated: 2026-11-30T10:00:42.673563Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are These early Cyber Monday gaming laptop deals offer the most GPU for the least money, RuneScape breached, dev says change your password ASAP, and Why women in tech are reluctant to talk about Nvidia boss's conduct.
+Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are These early Cyber Monday gaming laptop deals offer the most GPU for the least money, RuneScape breached, dev says change your password ASAP, and Why women in tech are reluctant to talk about Nvidia boss's conduct.
 
 ## Briefing
 
@@ -60,25 +60,7 @@ NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss
 
 Link: https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct
 
-### 4. Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday [9/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.
-
-Link: https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale
-
-### 5. Jensen Huang scheduled to testify before Congress this week [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
-
-### 6. These Cyber Monday deals help take some of the sting out of buying a laptop [9/10]
+### 4. These Cyber Monday deals help take some of the sting out of buying a laptop [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -87,16 +69,7 @@ Laptop prices have been a hot-button topic all year long thanks to RAMageddon. W
 
 Link: https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026
 
-### 7. Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.
-
-Link: https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026
-
-### 8. Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures [9/10]
+### 5. Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -105,7 +78,7 @@ A sleek Minneapolis school district webpage markets a “districtwide effort to 
 
 Link: https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/
 
-### 9. Supermassive hasn't given up on horror, as job listing reveals unannounced "psychological horror adventure" [9/10]
+### 6. Supermassive hasn't given up on horror, as job listing reveals unannounced "psychological horror adventure" [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -114,7 +87,7 @@ A new job listing suggests Supermassive Games has another psychological horror a
 
 Link: https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing
 
-### 10. College Board says hackers likely used AI to access student accounts [9/10]
+### 7. College Board says hackers likely used AI to access student accounts [9/10]
 **Source:** NPR Education  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
@@ -123,7 +96,7 @@ The SAT administrator said hackers likely used AI tools to get into systems stud
 
 Link: https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts
 
-### 11. Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It. [9/10]
+### 8. Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It. [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -131,6 +104,33 @@ Link: https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-acce
 OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money.
 
 Link: https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/
+
+### 9. Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday [8/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads.
+
+Link: https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale
+
+### 10. Jensen Huang scheduled to testify before Congress this week [8/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
+
+### 11. Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday [8/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.
+
+Link: https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026
 
 ### 12. Here's how to safely store and eat your holiday leftovers [8/10]
 **Source:** NPR Health  
@@ -152,18 +152,9 @@ Link: https://www.thenation.com/article/world/francesca-albanese-interviewer-rep
 
 ## YouTube
 
-### DeepMind’s New AI Just Changed The AI Race [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.
-
-Link: https://www.youtube.com/watch?v=u6UYsl-KEoc
-
-### Study: GLP-1s may lead to higher breast density [8/10]
+### Study: GLP-1s may lead to higher breast density [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 New research shows people taking GLP-1 drugs for weight loss may also see higher breast density in subsequent mammograms.
@@ -251,9 +242,9 @@ Link: https://www.youtube.com/watch?v=dOhYlA332UE
 
 Link: https://www.youtube.com/watch?v=69V7MGzTHT0
 
-### Func Key, Derelikt, Probably Stolen, and Trees Hate You | Yahtzee Tries [8/10]
+### Func Key, Derelikt, Probably Stolen, and Trees Hate You | Yahtzee Tries [7/10]
 **Creator:** Second Wind  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by 13Z: The Zodiac Trials, a fast-paced, anime-inspired action roguelike. Go solo or team up with up to three friends to conquer mythological trials and claim the title of the 13th Zodiac. – https://store.
@@ -396,6 +387,15 @@ Link: https://www.youtube.com/watch?v=H_uly3CPQa0
 Do not store your purse with organic material. Watch Bruiser take on her heaviest case yet in The Rainmaker Season 2, Fridays at 10 pm ET on @usanetwork
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
+
+### Dolphins: My Close Encounters | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Over more than a decade, a pioneering marine biologist follows a pod of Red Sea dolphins to shed light on their behavior and uncover new mysteries. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=xBtNEDsRp_U
 
 ### 🎄 who is the imposter? SALISH'S 12 GAMES OF CHRISTMAS arrives on Netflix in 12 hours! [9/10]
 **Source:** Netflix  
