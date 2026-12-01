@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-01T10:00:46.660077Z
+Generated: 2026-12-01T14:00:01.834790Z
 
-Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop, Canadian government detects suspected AI-assisted cyberattack, and I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too.
+Today's sweep leans toward Games / criticism, AI / computing, CS education / AI policy. The strongest items in this run are Indie devs "devastated" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once, The eerie megastructure of Idols of Ash is haunted by one of this year's best game horrors, and A Clinic, Food Bank & More: How a California Community School Supports Students.
 
 ## Briefing
 
@@ -33,7 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop [10/10]
+### 1. Indie devs "devastated" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Valve has announced , with just two months of warning, that it is cancelling February's edition of Steam Next Fest .
+
+Link: https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once
+
+### 2. The eerie megastructure of Idols of Ash is haunted by one of this year's best game horrors [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Somewhere, something is ticking. The ticking of a gift-wrapped wristwatch beneath the Xmas tree? No wait, it sounds like it's coming from above.
+
+Link: https://www.rockpapershotgun.com/the-eerie-megastructure-of-idols-of-ash-is-haunted-by-one-of-this-years-best-game-horrors
+
+### 3. A Clinic, Food Bank & More: How a California Community School Supports Students [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+In mid-October, the principal of Huron Elementary School got word that federal immigration agents were spotted in the rural town an hour south of Fresno, California.
+
+Link: https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/
+
+### 4. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually [10/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.
+
+Link: https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+
+### 5. Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop [10/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -42,25 +78,7 @@ Valve has announced that Steam Next Fest's upcoming February 2027 edition has be
 
 Link: https://www.eurogamer.net/steam-next-fest-february-2027-cancelled
 
-### 2. Canadian government detects suspected AI-assisted cyberattack [10/10]
-**Source:** NPR Tech  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.
-
-Link: https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack
-
-### 3. I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since.
-
-Link: https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale
-
-### 4. February's Steam Next Fest is canceled as Valve is swamped by AI slop [10/10]
+### 6. February's Steam Next Fest is canceled as Valve is swamped by AI slop [10/10]
 **Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -69,34 +87,34 @@ Platform review process can't keep up with "the recent substantial increase in g
 
 Link: https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/
 
-### 5. Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 7. Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing [9/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-Hideo Kojima 's OD might scare the crap out of you, so the acclaimed game director once considered adding diapers to special editions of the upcoming horror game. Read more
+The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.
 
-Link: https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers
+Link: https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
 
-### 6. Nvidia pressured to release Trump transcript before Congress grills Jensen Huang [10/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 8. Canadian government detects suspected AI-assisted cyberattack [9/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.
+The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.
 
-Link: https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/
+Link: https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack
 
-### 7. Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 9. The Myth of the Queer Conservative [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.
+Hannah Leffingwell We fantasize that the right is full of closet cases voting against their own interests—rather than accepting the reality that people can be both gay and terrible.
 
-Link: https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026
+Link: https://www.thenation.com/article/society/queer-conservative-closeted-republican-myth/
 
-### 8. School districts look to close public schools amid declining enrollment [9/10]
+### 10. School districts look to close public schools amid declining enrollment [8/10]
 **Source:** NPR Education  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -105,16 +123,7 @@ Tucson is a microcosm of the national wave of public school closures across the 
 
 Link: https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment
 
-### 9. Officials: 1K Fewer Multilingual Learners Attend Delaware Schools This Year [9/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Delaware schools lost about 1,000 multilingual students over the past year, state education officials said this week — the second year in a row of steep declines for a student population that draws from immigrant communities.
-
-Link: https://www.the74million.org/article/officials-1k-fewer-multilingual-learners-attend-delaware-schools-this-year/
-
-### 10. Star Wars: Starfighter’s First Trailer Features a Mysterious Red Lightsaber [8/10]
+### 11. Star Wars: Starfighter’s First Trailer Features a Mysterious Red Lightsaber [8/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -123,7 +132,7 @@ There will be Jedi The post Star Wars: Starfighter ’s First Trailer Features a
 
 Link: https://reactormag.com/star-wars-starfighter-teaser-trailer/
 
-### 11. SUPPORT CYBER JOURNALISM [8/10]
+### 12. SUPPORT CYBER JOURNALISM [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -132,7 +141,7 @@ A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 ja
 
 Link: https://www.404media.co/support-cyber-journalism/
 
-### 12. Anthropic has found a theoretical way to crack advanced encryption [7/10]
+### 13. Anthropic has found a theoretical way to crack advanced encryption [7/10]
 **Source:** NPR Tech  
 **Category:** Security / computing  
 **Why it matters:** Relevant to systems, infrastructure, and technical risk.
@@ -141,16 +150,16 @@ Experts say the attack poses no immediate risk to the public. But it reveals a p
 
 Link: https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption
 
-### 13. Democrats Are Back—and So Is the Media’s Love of Austerity [7/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Chris Lehmann It’s one of our most time-honored rituals: Democrats gain power, and Beltway journalists rediscover the alleged laws of fiscal gravity—laws they ignored completely under GOP rule.
-
-Link: https://www.thenation.com/article/politics/democrats-how-are-you-going-to-pay-for-that-media-stories/
-
 ## YouTube
+
+### Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking [9/10]
+**Creator:** WIRED  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.
+
+Link: https://www.youtube.com/watch?v=1DIPPbPEBk8
 
 ### Ex-NASA Scientist Debunks The Biggest Alien Myths [7/10]
 **Creator:** WIRED  
@@ -170,9 +179,9 @@ Food historian Ken Albala joins WIRED to answer the internet’s burning questio
 
 Link: https://www.youtube.com/watch?v=_nAEKHP5do8
 
-### Studies: Consistent sleep schedule one of the best ways to improve your health [8/10]
+### Studies: Consistent sleep schedule one of the best ways to improve your health [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Researchers say sticking to a consistent sleep schedule remains one of the best ways to ensure good health.
@@ -424,6 +433,33 @@ Do not store your purse with organic material. Watch Bruiser take on her heavies
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
+### Fury vs. Joshua | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+In a highly anticipated showdown, Tyson Fury and Anthony Joshua will face off on Friday, December 11, 2026 at 6pm ET / 11pm GMT. LIVE on Netflix! The longtime rivals aren’t the only ones coming face-to-face: Deontay Wilder vs.
+
+Link: https://www.youtube.com/watch?v=TF2OfNWcL18
+
+### The Cage: Season 2 | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Destined for greatness, Curtis is MMA's newest sensation. But jealousy, betrayal and rivalry could bring about his downfall. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=UZGppd-3wps
+
+### PROXIES | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+It’s Christmas Eve morning when someone walks into a police station with a disturbing confession: they have killed two people. Or maybe three.
+
+Link: https://www.youtube.com/watch?v=drVqSxPSa6w
+
 ### Dolphins: My Close Encounters | Official Trailer | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
@@ -486,24 +522,6 @@ Link: https://www.youtube.com/watch?v=Lv9dpnWjpwk
 About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
 
 Link: https://www.youtube.com/watch?v=jCAylhPsXqk
-
-### Oz Pearlman: Magic of the Mind | Official Trailer | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-As the world's preeminent mentalist, Oz has captivated the biggest names with his ability to seemingly read minds.
-
-Link: https://www.youtube.com/watch?v=ck3tVfxhQSE
-
-### The KShop | Megan Thee Stallion Has Gifts In Store | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Welcome to The KShop, your official one-stop shop for every KPop Demon Hunters drop.
-
-Link: https://www.youtube.com/watch?v=138cPELAMRU
 
 ### The cast of Where’s Wanda? take a stab at drawing the Nuppelwocken from memory. #AppleTV [9/10]
 **Source:** Apple TV  

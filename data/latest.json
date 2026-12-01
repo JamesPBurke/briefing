@@ -1,11 +1,51 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-01T10:00:46.660077Z",
-  "generatedAtDisplay": "2026-12-01 05:00 AM EST",
+  "generatedAt": "2026-12-01T14:00:01.834790Z",
+  "generatedAtDisplay": "2026-12-01 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop, Canadian government detects suspected AI-assisted cyberattack, and I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too.",
+  "summary": "Today's sweep leans toward Games / criticism, AI / computing, CS education / AI policy. The strongest items in this run are Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once, The eerie megastructure of Idols of Ash is haunted by one of this year's best game horrors, and A Clinic, Food Bank & More: How a California Community School Supports Students.",
   "mainItems": [
+    {
+      "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
+      "published": "2026-12-01T13:54:20+00:00",
+      "summary": "Valve has announced , with just two months of warning, that it is cancelling February's edition of Steam Next Fest .",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "The eerie megastructure of Idols of Ash is haunted by one of this year's best game horrors",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/the-eerie-megastructure-of-idols-of-ash-is-haunted-by-one-of-this-years-best-game-horrors",
+      "published": "2026-12-01T12:00:20+00:00",
+      "summary": "Somewhere, something is ticking. The ticking of a gift-wrapped wristwatch beneath the Xmas tree? No wait, it sounds like it's coming from above.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "A Clinic, Food Bank & More: How a California Community School Supports Students",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/",
+      "published": "2026-12-01T11:30:00+00:00",
+      "summary": "In mid-October, the principal of Huron Elementary School got word that federal immigration agents were spotted in the rural town an hour south of Fresno, California.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "published": "2026-12-01T10:25:16+00:00",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
     {
       "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
       "source": "Eurogamer",
@@ -14,26 +54,6 @@
       "published": "2026-12-01T09:04:20+00:00",
       "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "source": "NPR Tech",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-      "published": "2026-12-01T06:21:51+00:00",
-      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
-      "published": "2026-12-01T00:14:22+00:00",
-      "summary": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
@@ -47,34 +67,34 @@
       "score": 10
     },
     {
-      "title": "Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
-      "published": "2026-11-30T22:07:50+00:00",
-      "summary": "Hideo Kojima 's OD might scare the crap out of you, so the acclaimed game director once considered adding diapers to special editions of the upcoming horror game. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "published": "2026-11-30T18:28:09+00:00",
-      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "published": "2026-12-01T06:08:37+00:00",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "published": "2026-12-01T10:00:00+00:00",
+      "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 9
+    },
+    {
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "published": "2026-12-01T06:21:51+00:00",
+      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
+    },
+    {
+      "title": "The Myth of the Queer Conservative",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/society/queer-conservative-closeted-republican-myth/",
+      "published": "2026-12-01T10:00:00+00:00",
+      "summary": "Hannah Leffingwell We fantasize that the right is full of closet cases voting against their own interests—rather than accepting the reality that people can be both gay and terrible.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
     },
     {
       "title": "School districts look to close public schools amid declining enrollment",
@@ -84,17 +104,7 @@
       "published": "2026-11-30T23:41:03+00:00",
       "summary": "Tucson is a microcosm of the national wave of public school closures across the country due to falling birthrates, vouchers and aggressive immigration enforcement.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "Officials: 1K Fewer Multilingual Learners Attend Delaware Schools This Year",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/officials-1k-fewer-multilingual-learners-attend-delaware-schools-this-year/",
-      "published": "2026-11-30T15:30:00+00:00",
-      "summary": "Delaware schools lost about 1,000 multilingual students over the past year, state education officials said this week — the second year in a row of steep declines for a student population that draws from immigrant communities.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 9
+      "score": 8
     },
     {
       "title": "Star Wars: Starfighter’s First Trailer Features a Mysterious Red Lightsaber",
@@ -125,19 +135,20 @@
       "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
       "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
       "score": 7
-    },
-    {
-      "title": "Democrats Are Back—and So Is the Media’s Love of Austerity",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/democrats-how-are-you-going-to-pay-for-that-media-stories/",
-      "published": "2026-11-30T20:08:47+00:00",
-      "summary": "Chris Lehmann It’s one of our most time-honored rituals: Democrats gain power, and Beltway journalists rediscover the alleged laws of fiscal gravity—laws they ignored completely under GOP rule.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 7
     }
   ],
   "youtube": [
+    {
+      "title": "Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=1DIPPbPEBk8",
+      "published": "2026-12-01T10:54:02+00:00",
+      "summary": "_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
     {
       "title": "Ex-NASA Scientist Debunks The Biggest Alien Myths",
       "source": "WIRED",
@@ -168,8 +179,8 @@
       "published": "2026-11-30T22:30:48+00:00",
       "summary": "Researchers say sticking to a consistent sleep schedule remains one of the best ways to ensure good health.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Earthquakes, aftershocks rattle Southern California, Alaskan islands over the weekend",
@@ -438,6 +449,39 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Fury vs. Joshua | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=TF2OfNWcL18",
+      "published": "2026-12-01T13:00:00+00:00",
+      "summary": "In a highly anticipated showdown, Tyson Fury and Anthony Joshua will face off on Friday, December 11, 2026 at 6pm ET / 11pm GMT. LIVE on Netflix! The longtime rivals aren’t the only ones coming face-to-face: Deontay Wilder vs.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Cage: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=UZGppd-3wps",
+      "published": "2026-12-01T11:00:00+00:00",
+      "summary": "Destined for greatness, Curtis is MMA's newest sensation. But jealousy, betrayal and rivalry could bring about his downfall. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "PROXIES | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "published": "2026-12-01T10:00:00+00:00",
+      "summary": "It’s Christmas Eve morning when someone walks into a police station with a disturbing confession: they have killed two people. Or maybe three.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Dolphins: My Close Encounters | Official Trailer | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -512,28 +556,6 @@
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Oz Pearlman: Magic of the Mind | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=ck3tVfxhQSE",
-      "published": "2026-11-25T18:00:00+00:00",
-      "summary": "As the world's preeminent mentalist, Oz has captivated the biggest names with his ability to seemingly read minds.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The KShop | Megan Thee Stallion Has Gifts In Store | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=138cPELAMRU",
-      "published": "2026-11-25T16:00:00+00:00",
-      "summary": "Welcome to The KShop, your official one-stop shop for every KPop Demon Hunters drop.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
       "verdict": "Looks promising"
     },
     {
@@ -659,8 +681,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 18,
-    "trailerCount": 19,
-    "sourceCount": 20
+    "youtubeCount": 19,
+    "trailerCount": 20,
+    "sourceCount": 21
   }
 }
