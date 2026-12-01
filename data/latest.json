@@ -1,29 +1,39 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-01T14:00:01.834790Z",
-  "generatedAtDisplay": "2026-12-01 09:00 AM EST",
+  "generatedAt": "2026-12-01T19:00:51.875275Z",
+  "generatedAtDisplay": "2026-12-01 02:00 PM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Games / criticism, AI / computing, CS education / AI policy. The strongest items in this run are Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once, The eerie megastructure of Idols of Ash is haunted by one of this year's best game horrors, and A Clinic, Food Bank & More: How a California Community School Supports Students.",
+  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang, Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’, and Portland Is Closing 10 District Schools. Will the Students Land in Better Ones?.",
   "mainItems": [
     {
-      "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
-      "published": "2026-12-01T13:54:20+00:00",
-      "summary": "Valve has announced , with just two months of warning, that it is cancelling February's edition of Steam Next Fest .",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "source": "Ars Technica",
+      "category": "Democracy / press freedom",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "published": "2026-12-01T18:40:54+00:00",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "The eerie megastructure of Idols of Ash is haunted by one of this year's best game horrors",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/the-eerie-megastructure-of-idols-of-ash-is-haunted-by-one-of-this-years-best-game-horrors",
-      "published": "2026-12-01T12:00:20+00:00",
-      "summary": "Somewhere, something is ticking. The ticking of a gift-wrapped wristwatch beneath the Xmas tree? No wait, it sounds like it's coming from above.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "published": "2026-12-01T15:55:41+00:00",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Portland Is Closing 10 District Schools. Will the Students Land in Better Ones?",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/portland-is-closing-10-district-schools-will-the-students-land-in-better-ones/",
+      "published": "2026-12-01T15:30:00+00:00",
+      "summary": "In October, the Portland, Oregon, school district released a proposal to close up to 14 schools. That initial “rightsizing” plan would have resulted in 27% of its students being reassigned to a new school.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 10
     },
     {
@@ -37,34 +47,54 @@
       "score": 10
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "source": "MIT Technology Review",
-      "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "published": "2026-12-01T10:25:16+00:00",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
+      "title": "Converting American Sign Language into text is coming to more Android devices",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+      "published": "2026-12-01T18:37:24+00:00",
+      "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or…",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
     },
     {
-      "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
-      "published": "2026-12-01T09:04:20+00:00",
-      "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
       "source": "Ars Technica",
       "category": "AI / computing",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "published": "2026-11-30T22:19:21+00:00",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "published": "2026-12-01T18:30:04+00:00",
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
+      "score": 9
+    },
+    {
+      "title": "Xbox finds a way forward for its Blade game and Arkane",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+      "published": "2026-12-01T15:51:54+00:00",
+      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "published": "2026-12-01T15:14:44+00:00",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Building the next cognitive network",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "published": "2026-12-01T15:00:00+00:00",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
     },
     {
       "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
@@ -74,16 +104,6 @@
       "published": "2026-12-01T10:00:00+00:00",
       "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 9
-    },
-    {
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "source": "NPR Tech",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-      "published": "2026-12-01T06:21:51+00:00",
-      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 9
     },
     {
@@ -97,34 +117,14 @@
       "score": 8
     },
     {
-      "title": "School districts look to close public schools amid declining enrollment",
-      "source": "NPR Education",
-      "category": "Education / pedagogy",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
-      "published": "2026-11-30T23:41:03+00:00",
-      "summary": "Tucson is a microcosm of the national wave of public school closures across the country due to falling birthrates, vouchers and aggressive immigration enforcement.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 8
-    },
-    {
-      "title": "Star Wars: Starfighter’s First Trailer Features a Mysterious Red Lightsaber",
-      "source": "Reactor",
-      "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/star-wars-starfighter-teaser-trailer/",
-      "published": "2026-11-30T18:00:27+00:00",
-      "summary": "There will be Jedi The post Star Wars: Starfighter ’s First Trailer Features a Mysterious Red Lightsaber appeared first on Reactor .",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 8
-    },
-    {
-      "title": "SUPPORT CYBER JOURNALISM",
+      "title": "Who asked for this?",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/support-cyber-journalism/",
-      "published": "2026-11-30T15:49:03+00:00",
-      "summary": "A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 jailbroken?",
+      "url": "https://www.404media.co/who-asked-for-this/",
+      "published": "2026-12-01T18:20:57+00:00",
+      "summary": "\"Slopaganda,\" tech ads that miss the point, and more.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
+      "score": 7
     },
     {
       "title": "Anthropic has found a theoretical way to crack advanced encryption",
@@ -137,439 +137,8 @@
       "score": 7
     }
   ],
-  "youtube": [
-    {
-      "title": "Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=1DIPPbPEBk8",
-      "published": "2026-12-01T10:54:02+00:00",
-      "summary": "_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Ex-NASA Scientist Debunks The Biggest Alien Myths",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=TmiuJgOS1BY",
-      "published": "2026-11-30T17:00:18+00:00",
-      "summary": "Are we alone in the universe? Astrobiologist and Senior Scientist at Planetary Science Institute Dr. David Grinspoon deep dives into Reddit to separate fact from fiction.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The Marco Polo Pasta Myth",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=_nAEKHP5do8",
-      "published": "2026-11-30T12:09:46+00:00",
-      "summary": "Food historian Ken Albala joins WIRED to answer the internet’s burning questions about the history of food.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Studies: Consistent sleep schedule one of the best ways to improve your health",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=UlzkAX-VJkE",
-      "published": "2026-11-30T22:30:48+00:00",
-      "summary": "Researchers say sticking to a consistent sleep schedule remains one of the best ways to ensure good health.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Earthquakes, aftershocks rattle Southern California, Alaskan islands over the weekend",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=geWialQG3eU",
-      "published": "2026-11-30T17:15:36+00:00",
-      "summary": "Seismologists are reporting more than 100 aftershocks following Saturday’s magnitude 5.0 earthquake in Southern California.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Shoppers expected to break single-day online spending record this Cyber Monday",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=DgaRC1iBz5w",
-      "published": "2026-11-30T15:37:29+00:00",
-      "summary": "Black Friday sales were up this year and shoppers are expected to spend more money on Cyber Monday. Retail sales were up 5.8% compared to Black Friday last year, according to preliminary data from Mastercard SpendingPulse.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "The Supreme Court Case That Could Change America’s Gun Laws | Nina Totenberg",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=Ione1WigoYk",
-      "published": "2026-11-30T10:00:36+00:00",
-      "summary": "The Supreme Court this week is hearing arguments testing what, if any power, states have to make their own judgments about semi-automatic weapons like the AR-15.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Study: GLP-1s may lead to higher breast density",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=qg0thZ0-CdQ",
-      "published": "2026-11-29T17:00:43+00:00",
-      "summary": "New research shows people taking GLP-1 drugs for weight loss may also see higher breast density in subsequent mammograms.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Families worry the world is less kind that in 2016",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=A0FE7r3kbnc",
-      "published": "2026-11-28T18:00:31+00:00",
-      "summary": "Families of young children say, their kids are kind, even as they overwhelmingly see the world as an unkind place, according to a big new survey from Sesame Workshop.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Should Sony/Microsoft Focus On Low Power, Cheaper Consoles?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=JpOrTr2XmgQ",
-      "published": "2026-11-30T18:00:14+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/T0FpqWP4bZ8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Why Doesn't Microsoft Deliberately Make Sub-Par PS5 Ports?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=p6aNvRifoRQ",
-      "published": "2026-11-30T17:00:31+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/xxntqe0HKso ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Where Does Digital Foundry See Itself In 5 And 10 Years' Time?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=AOXq_OQhfWM",
-      "published": "2026-11-29T17:00:31+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/T0FpqWP4bZ8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "What's The Story With Rich's New Office Space?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=hxz9Qi0R6Gs",
-      "published": "2026-11-29T16:00:16+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/xxntqe0HKso ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "GTA 6: The First Rockstar Game To Master Every Gaming Discipline?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=r5RJykyi7-I",
-      "published": "2026-11-28T17:00:40+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/VzKA9ayxZMY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Is GTA 6 The New \"Avatar\" - Big Now But Will Anyone Care In Future?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=_QbNAqh8Wv8",
-      "published": "2026-11-28T16:00:39+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/bbw-nkpqP5s ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Surviving the Word-Based Psychological Horror of Am I Nima | Hot Monday Energy",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=sAhdMmuozNY",
-      "published": "2026-12-01T02:12:18+00:00",
-      "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=BJkVxRj5GxM",
-      "published": "2026-11-30T19:10:24+00:00",
-      "summary": "On this week’s episode of Windbreaker, Yahtzee, Marty, and JM8 chat about Zach Cregger's adaptation of Resident Evil. Support Adventure is Nigh on Kickstarter! -- https://www.kickstarter.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "How Atari Lost $100k Worth of Gems and Gold | Game Arcadia",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=Rw42ZCKEWnk",
-      "published": "2026-11-30T16:00:01+00:00",
-      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Func Key, Derelikt, Probably Stolen, and Trees Hate You | Yahtzee Tries",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=L8vv9Y-KMGo",
-      "published": "2026-11-29T17:23:54+00:00",
-      "summary": "This video is brought to you by 13Z: The Zodiac Trials, a fast-paced, anime-inspired action roguelike. Go solo or team up with up to three friends to conquer mythological trials and claim the title of the 13th Zodiac. – https://store.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    }
-  ],
-  "trailers": [
-    {
-      "title": "JUMANJI: OPEN WORLD - One Last Adventure",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=5BH9EGBpx9c",
-      "published": "2026-11-25T20:02:07+00:00",
-      "summary": "The band is back together for one last adventure. The final countdown begins. #Jumanji: Open World - exclusively in theatres Christmas Day. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Debut | Official Trailer 2 HD | A24",
-      "source": "A24",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=lF9n06SMDPU",
-      "published": "2026-11-10T14:00:15+00:00",
-      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jesse Eisenberg and starring Julianne Moore, Jesse Eisenberg, and Paul Giamatti. THE DEBUT – In theaters this December.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
-    },
-    {
-      "title": "Paper Tiger - Final Trailer - Now Playing In Theaters",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
-      "published": "2026-11-24T19:31:46+00:00",
-      "summary": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Artificial - Official Trailer - In Select Theaters Christmas Day, Everywhere January 8",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
-      "published": "2026-11-18T17:00:10+00:00",
-      "summary": "From Luca Guadagnino comes the story of OpenAI and a two decade artificial intelligence arms race.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Red Snow | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=jtjDrAt270c",
-      "published": "2026-11-18T17:28:46+00:00",
-      "summary": "A 16-year-old emo teen's vampire fantasies take a bloody turn when she encounters Martti, a beer-bellied, balding bloodsucker who dons a Santa suit to terrorize unsuspecting families. RED SNOW premieres December 11 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "NEW GROUP | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=dhezj9Mjccw",
-      "published": "2026-11-13T17:02:18+00:00",
-      "summary": "A student appears on the playground, crawling on all fours. Days later, others join, forming a human pyramid. It marks the start of a bizarre phenomenon that spreads across the community. NEW GROUP drops November 6 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Tinsman Road | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=wh0bX4gb5rE",
-      "published": "2026-11-13T17:01:58+00:00",
-      "summary": "In the dark backwoods of New Jersey, a young man navigates the serpentine mystery surrounding his long-missing sister and their family home. TINSMAN ROAD premieres November 13 on Shudder. #Shudder #TinsmanRoad Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "New Group Trailer | J-Horror | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ZIz9Q3eACdY",
-      "published": "2026-11-13T17:00:13+00:00",
-      "summary": "A bizarre new obsession is sweeping through a Japanese high school, and participation is quickly becoming non-negotiable. From the director of Best Wishes to All, NEW GROUP is streaming now on Shudder. #Shudder Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Rainmaker S2 | The Bag",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=Z23cr_4L340",
-      "published": "2026-11-14T19:00:35+00:00",
-      "summary": "Do not store your purse with organic material. Watch Bruiser take on her heaviest case yet in The Rainmaker Season 2, Fridays at 10 pm ET on @usanetwork",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
-    },
-    {
-      "title": "Fury vs. Joshua | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=TF2OfNWcL18",
-      "published": "2026-12-01T13:00:00+00:00",
-      "summary": "In a highly anticipated showdown, Tyson Fury and Anthony Joshua will face off on Friday, December 11, 2026 at 6pm ET / 11pm GMT. LIVE on Netflix! The longtime rivals aren’t the only ones coming face-to-face: Deontay Wilder vs.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Cage: Season 2 | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=UZGppd-3wps",
-      "published": "2026-12-01T11:00:00+00:00",
-      "summary": "Destined for greatness, Curtis is MMA's newest sensation. But jealousy, betrayal and rivalry could bring about his downfall. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "PROXIES | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=drVqSxPSa6w",
-      "published": "2026-12-01T10:00:00+00:00",
-      "summary": "It’s Christmas Eve morning when someone walks into a police station with a disturbing confession: they have killed two people. Or maybe three.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Dolphins: My Close Encounters | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=xBtNEDsRp_U",
-      "published": "2026-11-30T09:00:00+00:00",
-      "summary": "Over more than a decade, a pioneering marine biologist follows a pod of Red Sea dolphins to shed light on their behavior and uncover new mysteries. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "🎄 who is the imposter? SALISH'S 12 GAMES OF CHRISTMAS arrives on Netflix in 12 hours!",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=XrI_tHVKJ9w",
-      "published": "2026-11-27T20:00:00+00:00",
-      "summary": "everyone seems suspicious 👀 SALISH'S 12 GAMES OF CHRISTMAS arrives on Netflix in 12 hours! Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Season 2 of The Hunting Wives is NOW PLAYING!",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=Q6e6MKFQ6zE",
-      "published": "2026-11-26T17:00:00+00:00",
-      "summary": "Season 2 of The Hunting Wives is NOW PLAYING! Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Full. Body. Chills.",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=pWj4_aYZlHo",
-      "published": "2026-11-26T03:30:21+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "WHERE THE STREETS HAVE NO NAME!",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=6f2hlImqx5U",
-      "published": "2026-11-26T03:26:27+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Dolly Forever. U2 pays tribute to Dolly Parton with “Torn” during their halftime performance",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=Lv9dpnWjpwk",
-      "published": "2026-11-26T03:20:14+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Gobble gobble. Packers vs. Rams -- LIVE now on Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=jCAylhPsXqk",
-      "published": "2026-11-26T02:09:49+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The cast of Where’s Wanda? take a stab at drawing the Nuppelwocken from memory. #AppleTV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=JYOGUiviD30",
-      "published": "2026-11-30T19:07:09+00:00",
-      "summary": "Normalcy is short-lived when Wanda is caught red-handed standing over a dead body. The Klatts must confront secrets in their town to prove her innocence. https://apple.co/WheresWanda Subscribe to Apple TV’s YouTube channel: https://apple.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    }
-  ],
+  "youtube": [],
+  "trailers": [],
   "recommendations": {
     "new": [
       {
@@ -681,8 +250,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 19,
-    "trailerCount": 20,
-    "sourceCount": 21
+    "youtubeCount": 0,
+    "trailerCount": 0,
+    "sourceCount": 7
   }
 }
