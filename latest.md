@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-01T05:00:03.029708Z
+Generated: 2026-12-01T10:00:46.660077Z
 
-Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too, February's Steam Next Fest is canceled as Valve is swamped by AI slop, and Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers.
+Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop, Canadian government detects suspected AI-assisted cyberattack, and I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too.
 
 ## Briefing
 
@@ -33,7 +33,25 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too [10/10]
+### 1. Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more
+
+Link: https://www.eurogamer.net/steam-next-fest-february-2027-cancelled
+
+### 2. Canadian government detects suspected AI-assisted cyberattack [10/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.
+
+Link: https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack
+
+### 3. I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,7 +60,7 @@ I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the ch
 
 Link: https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale
 
-### 2. February's Steam Next Fest is canceled as Valve is swamped by AI slop [10/10]
+### 4. February's Steam Next Fest is canceled as Valve is swamped by AI slop [10/10]
 **Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -51,7 +69,7 @@ Platform review process can't keep up with "the recent substantial increase in g
 
 Link: https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/
 
-### 3. Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers [10/10]
+### 5. Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers [10/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -60,7 +78,7 @@ Hideo Kojima 's OD might scare the crap out of you, so the acclaimed game direct
 
 Link: https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers
 
-### 4. Nvidia pressured to release Trump transcript before Congress grills Jensen Huang [10/10]
+### 6. Nvidia pressured to release Trump transcript before Congress grills Jensen Huang [10/10]
 **Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -69,16 +87,16 @@ Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.
 
 Link: https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/
 
-### 5. Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 7. Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-In his first impressions for Warhammer 40,000: Dawn of War 4 , our Julian fretted that the game is essentially about amassing a "bolter-blob".
+Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.
 
-Link: https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition
+Link: https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026
 
-### 6. School districts look to close public schools amid declining enrollment [9/10]
+### 8. School districts look to close public schools amid declining enrollment [9/10]
 **Source:** NPR Education  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -87,7 +105,7 @@ Tucson is a microcosm of the national wave of public school closures across the 
 
 Link: https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment
 
-### 7. Officials: 1K Fewer Multilingual Learners Attend Delaware Schools This Year [9/10]
+### 9. Officials: 1K Fewer Multilingual Learners Attend Delaware Schools This Year [9/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
@@ -96,32 +114,14 @@ Delaware schools lost about 1,000 multilingual students over the past year, stat
 
 Link: https://www.the74million.org/article/officials-1k-fewer-multilingual-learners-attend-delaware-schools-this-year/
 
-### 8. Anthropic has found a theoretical way to crack advanced encryption [8/10]
-**Source:** NPR Tech  
-**Category:** Security / computing  
-**Why it matters:** Relevant to systems, infrastructure, and technical risk.
-
-Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.
-
-Link: https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption
-
-### 9. Democrats Are Back—and So Is the Media’s Love of Austerity [8/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Chris Lehmann It’s one of our most time-honored rituals: Democrats gain power, and Beltway journalists rediscover the alleged laws of fiscal gravity—laws they ignored completely under GOP rule.
-
-Link: https://www.thenation.com/article/politics/democrats-how-are-you-going-to-pay-for-that-media-stories/
-
-### 10. Channing Tatum Doesn’t Think He’ll Play Gambit in New X-Men Film [8/10]
+### 10. Star Wars: Starfighter’s First Trailer Features a Mysterious Red Lightsaber [8/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-But he will take on the character once again in Avengers: Doomsday The post Channing Tatum Doesn’t Think He’ll Play Gambit in New X-Men Film appeared first on Reactor .
+There will be Jedi The post Star Wars: Starfighter ’s First Trailer Features a Mysterious Red Lightsaber appeared first on Reactor .
 
-Link: https://reactormag.com/channing-tatum-doesnt-think-hell-play-gambit-in-new-x-men-film/
+Link: https://reactormag.com/star-wars-starfighter-teaser-trailer/
 
 ### 11. SUPPORT CYBER JOURNALISM [8/10]
 **Source:** 404 Media  
@@ -132,29 +132,29 @@ A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 ja
 
 Link: https://www.404media.co/support-cyber-journalism/
 
-### 12. Democrats won big in Texas. Could they loosen the state's strict bans on abortion? [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things
-
-Link: https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson
-
-### 13. Who will clean up when AI data centers become obsolete? [8/10]
+### 12. Anthropic has found a theoretical way to crack advanced encryption [7/10]
 **Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+**Category:** Security / computing  
+**Why it matters:** Relevant to systems, infrastructure, and technical risk.
 
-Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.
+Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.
 
-Link: https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt
+Link: https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption
+
+### 13. Democrats Are Back—and So Is the Media’s Love of Austerity [7/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Chris Lehmann It’s one of our most time-honored rituals: Democrats gain power, and Beltway journalists rediscover the alleged laws of fiscal gravity—laws they ignored completely under GOP rule.
+
+Link: https://www.thenation.com/article/politics/democrats-how-are-you-going-to-pay-for-that-media-stories/
 
 ## YouTube
 
-### Ex-NASA Scientist Debunks The Biggest Alien Myths [8/10]
+### Ex-NASA Scientist Debunks The Biggest Alien Myths [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Are we alone in the universe? Astrobiologist and Senior Scientist at Planetary Science Institute Dr. David Grinspoon deep dives into Reddit to separate fact from fiction.
@@ -179,9 +179,9 @@ Researchers say sticking to a consistent sleep schedule remains one of the best 
 
 Link: https://www.youtube.com/watch?v=UlzkAX-VJkE
 
-### Earthquakes, aftershocks rattle Southern California, Alaskan islands over the weekend [7/10]
+### Earthquakes, aftershocks rattle Southern California, Alaskan islands over the weekend [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Seismologists are reporting more than 100 aftershocks following Saturday’s magnitude 5.0 earthquake in Southern California.
@@ -287,9 +287,9 @@ This video is brought to you by Hark the Ghoul, a first-person dungeon crawler s
 
 Link: https://www.youtube.com/watch?v=sAhdMmuozNY
 
-### We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast [7/10]
+### We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast [6/10]
 **Creator:** Second Wind  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 On this week’s episode of Windbreaker, Yahtzee, Marty, and JM8 chat about Zach Cregger's adaptation of Resident Evil. Support Adventure is Nigh on Kickstarter! -- https://www.kickstarter.

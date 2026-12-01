@@ -1,11 +1,31 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-01T05:00:03.029708Z",
-  "generatedAtDisplay": "2026-12-01 12:00 AM EST",
+  "generatedAt": "2026-12-01T10:00:46.660077Z",
+  "generatedAtDisplay": "2026-12-01 05:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too, February's Steam Next Fest is canceled as Valve is swamped by AI slop, and Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers.",
+  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop, Canadian government detects suspected AI-assisted cyberattack, and I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too.",
   "mainItems": [
+    {
+      "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+      "published": "2026-12-01T09:04:20+00:00",
+      "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "published": "2026-12-01T06:21:51+00:00",
+      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
     {
       "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
       "source": "The Verge",
@@ -47,14 +67,14 @@
       "score": 10
     },
     {
-      "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
-      "published": "2026-11-30T17:30:00+00:00",
-      "summary": "In his first impressions for Warhammer 40,000: Dawn of War 4 , our Julian fretted that the game is essentially about amassing a \"bolter-blob\".",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
+      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "published": "2026-12-01T06:08:37+00:00",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
     },
     {
       "title": "School districts look to close public schools amid declining enrollment",
@@ -77,32 +97,12 @@
       "score": 9
     },
     {
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "source": "NPR Tech",
-      "category": "Security / computing",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "published": "2026-11-30T20:10:35+00:00",
-      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
-      "score": 8
-    },
-    {
-      "title": "Democrats Are Back—and So Is the Media’s Love of Austerity",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/democrats-how-are-you-going-to-pay-for-that-media-stories/",
-      "published": "2026-11-30T20:08:47+00:00",
-      "summary": "Chris Lehmann It’s one of our most time-honored rituals: Democrats gain power, and Beltway journalists rediscover the alleged laws of fiscal gravity—laws they ignored completely under GOP rule.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 8
-    },
-    {
-      "title": "Channing Tatum Doesn’t Think He’ll Play Gambit in New X-Men Film",
+      "title": "Star Wars: Starfighter’s First Trailer Features a Mysterious Red Lightsaber",
       "source": "Reactor",
       "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/channing-tatum-doesnt-think-hell-play-gambit-in-new-x-men-film/",
-      "published": "2026-11-30T20:02:02+00:00",
-      "summary": "But he will take on the character once again in Avengers: Doomsday The post Channing Tatum Doesn’t Think He’ll Play Gambit in New X-Men Film appeared first on Reactor .",
+      "url": "https://reactormag.com/star-wars-starfighter-teaser-trailer/",
+      "published": "2026-11-30T18:00:27+00:00",
+      "summary": "There will be Jedi The post Star Wars: Starfighter ’s First Trailer Features a Mysterious Red Lightsaber appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
       "score": 8
     },
@@ -117,24 +117,24 @@
       "score": 8
     },
     {
-      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
-      "published": "2026-11-30T10:00:00+00:00",
-      "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "source": "NPR Tech",
+      "category": "Security / computing",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "published": "2026-11-30T20:10:35+00:00",
+      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
+      "score": 7
     },
     {
-      "title": "Who will clean up when AI data centers become obsolete?",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
-      "published": "2026-11-30T10:00:00+00:00",
-      "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8
+      "title": "Democrats Are Back—and So Is the Media’s Love of Austerity",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/democrats-how-are-you-going-to-pay-for-that-media-stories/",
+      "published": "2026-11-30T20:08:47+00:00",
+      "summary": "Chris Lehmann It’s one of our most time-honored rituals: Democrats gain power, and Beltway journalists rediscover the alleged laws of fiscal gravity—laws they ignored completely under GOP rule.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 7
     }
   ],
   "youtube": [
@@ -146,8 +146,8 @@
       "published": "2026-11-30T17:00:18+00:00",
       "summary": "Are we alone in the universe? Astrobiologist and Senior Scientist at Planetary Science Institute Dr. David Grinspoon deep dives into Reddit to separate fact from fiction.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "The Marco Polo Pasta Myth",
@@ -179,8 +179,8 @@
       "published": "2026-11-30T17:15:36+00:00",
       "summary": "Seismologists are reporting more than 100 aftershocks following Saturday’s magnitude 5.0 earthquake in Southern California.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Shoppers expected to break single-day online spending record this Cyber Monday",
@@ -311,8 +311,8 @@
       "published": "2026-11-30T19:10:24+00:00",
       "summary": "On this week’s episode of Windbreaker, Yahtzee, Marty, and JM8 chat about Zach Cregger's adaptation of Resident Evil. Support Adventure is Nigh on Kickstarter! -- https://www.kickstarter.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "How Atari Lost $100k Worth of Gems and Gold | Game Arcadia",
@@ -661,6 +661,6 @@
     "mainCount": 13,
     "youtubeCount": 18,
     "trailerCount": 19,
-    "sourceCount": 22
+    "sourceCount": 20
   }
 }
