@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-02T10:00:56.516542Z
+Generated: 2026-12-02T14:00:03.106044Z
 
-Today's sweep leans toward Democracy / press freedom, AI / privacy, Games / criticism. The strongest items in this run are Anthropic seemed poised to end privacy — then its research dropped, Jensen Huang’s congressional gauntlet is just getting started, and All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy.
+Today's sweep leans toward AI / computing, Games / criticism, Education / pedagogy. The strongest items in this run are The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse, The Download: Nvidia’s chip smuggling admission and the noise hurting animals, and Itch.io are hosting a "New games, demos and more festival" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative.
 
 ## Briefing
 
@@ -33,16 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Anthropic seemed poised to end privacy — then its research dropped [10/10]
-**Source:** The Verge  
-**Category:** AI / privacy  
-**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+### 1. The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.
+The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their Steam store pages. Read more
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped
+Link: https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase
 
-### 2. Jensen Huang’s congressional gauntlet is just getting started [10/10]
+### 2. The Download: Nvidia’s chip smuggling admission and the noise hurting animals [10/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
+
+Link: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
+
+### 3. Itch.io are hosting a "New games, demos and more festival" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest .
+
+Link: https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative
+
+### 4. After Texas Passes Parental Rights Law, Schools Face Barriers Helping Students [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+This fall, Linda Lopez took a big step toward her dream of becoming an OBGYN.
+
+Link: https://www.the74million.org/article/after-texas-passes-parental-rights-law-schools-face-barriers-helping-students/
+
+### 5. Jensen Huang’s congressional gauntlet is just getting started [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -51,16 +78,7 @@ Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol H
 
 Link: https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill
 
-### 3. All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-I've broken my streak of publishing these monthly Supporter post roundups during the actual month in question, though at least I also set a new personal best: two. In a row! I think I’ve earned some wriggle room, on that performance.
-
-Link: https://www.rockpapershotgun.com/all-the-rps-supporter-rewards-for-november-2026-tortured-princes-warring-states-and-the-rise-of-the-bird-man
-
-### 4. Google will allow you to opt out of AI training without losing your search history [10/10]
+### 6. Google will allow you to opt out of AI training without losing your search history [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -69,34 +87,34 @@ Google is rolling out a new setting that lets you block its AI models from train
 
 Link: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
 
-### 5. Amazon and Best Buy are running ‘buy two get one free’ video game sales [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 7. Opinion: I Was a Continuation School Student. These Schools Owe Kids More Than a Seat [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday.
+When a district runs out of patience with a student, there is usually one more building to send them to. For me, that building was a continuation school. In middle school, I was expelled from my entire school district.
 
-Link: https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale
+Link: https://www.the74million.org/article/i-was-a-continuation-school-student-these-schools-owe-kids-more-than-a-seat/
 
-### 6. Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 8. You can now hail a robotaxi through Uber in Las Vegas [9/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-It's always a good day for a modern re-release of an old RPG I've never heard of! That day isn't quite upon us just yet, but it will be soon enough for the original two Lufia games, a pair of RPGs from the SNES era that generally seemed to…
+The robotaxis join those from Zoox and Waymo on the streets of Sin City.
 
-Link: https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april
+Link: https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/
 
-### 7. Itch.io announces indie game festival after Steam cancellation [9/10]
+### 9. Google makes it easier to find your favorite websites in Search, Discover, and AI Mode [9/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event.
+Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features.
 
-Link: https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest
+Link: https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries
 
-### 8. "Human developers should be at the forefront of software development": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions [9/10]
+### 10. "Human developers should be at the forefront of software development": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / design  
 **Why it matters:** Useful if you care about how games actually work as designed experiences.
@@ -105,25 +123,25 @@ As certain engines continue to sh*t the bed when it comes to genAI, there are so
 
 Link: https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions
 
-### 9. Portland Is Closing 10 District Schools. Will the Students Land in Better Ones? [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+### 11. With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-In October, the Portland, Oregon, school district released a proposal to close up to 14 schools. That initial “rightsizing” plan would have resulted in 27% of its students being reassigned to a new school.
+With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.
 
-Link: https://www.the74million.org/article/portland-is-closing-10-district-schools-will-the-students-land-in-better-ones/
+Link: https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/
 
-### 10. A Clinic, Food Bank & More: How a California Community School Supports Students [9/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+### 12. Stephen Kizer’s “Boiling Point” Illuminates the Historical Pathway to Putin’s Invasion of Ukraine [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-In mid-October, the principal of Huron Elementary School got word that federal immigration agents were spotted in the rural town an hour south of Fresno, California.
+Jonathan Steele Jonathan Steele takes the measure of a book that will likely enrage most Western commentators.
 
-Link: https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/
+Link: https://www.thenation.com/article/world/ukraine-war-origins-us-foreign-policy/
 
-### 11. Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule [7/10]
+### 13. Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -132,27 +150,9 @@ The young adult book is the first full novel in the series since 2019’s The Qu
 
 Link: https://reactormag.com/holly-black-returns-to-folk-of-the-air-series-with-liars-rule/
 
-### 12. Who asked for this? [7/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-"Slopaganda," tech ads that miss the point, and more.
-
-Link: https://www.404media.co/who-asked-for-this/
-
-### 13. Lights, Camera, Action: Planet Earth! [6/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Anne Derenne Destroying nature is not fiction—it’s happening all around us. Protecting wildlife and our planet is everyone’s responsibility.
-
-Link: https://www.thenation.com/article/politics/lights-camera-action-planet-earth/
-
 ## YouTube
 
-### DeepMind's New AI Just Changed Weather Forecasting Forever [9/10]
+### DeepMind Just Showed Us What AI Was Made For [9/10]
 **Creator:** Two Minute Papers  
 **Verdict:** Watch it  
 **Why it matters:** Relevant to your current interest graph.
@@ -161,7 +161,7 @@ Link: https://www.thenation.com/article/politics/lights-camera-action-planet-ear
 
 Link: https://www.youtube.com/watch?v=qDpU-JsDfz4
 
-### Is Bank Encryption Broken? - Computerphile [9/10]
+### Bank Encryption is Not Broken! - Computerphile [9/10]
 **Creator:** Computerphile  
 **Verdict:** Watch it  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -179,9 +179,9 @@ Etiquette coach William Hanson joins WIRED to answer the internet’s burning qu
 
 Link: https://www.youtube.com/watch?v=2QGqWdcGRQE
 
-### Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking [8/10]
+### Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 _Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.
@@ -478,6 +478,15 @@ Do not store your purse with organic material. Watch Bruiser take on her heavies
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
+### Old Dog, New Tricks: Season 2 | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+‘Old Dog, New Tricks’ returns with a new season on January 1, exclusively on Netflix. Watch the official trailer featuring Luis Zahera, Lucía Caraballo, and Álvaro Mel.
+
+Link: https://www.youtube.com/watch?v=ohRlqzISsqs
+
 ### Druski Collecting & Praising with a full choir in NYC 🙏 [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
@@ -558,15 +567,6 @@ Link: https://www.youtube.com/watch?v=Q6e6MKFQ6zE
 About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
 
 Link: https://www.youtube.com/watch?v=pWj4_aYZlHo
-
-### WHERE THE STREETS HAVE NO NAME! [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=6f2hlImqx5U
 
 ### New for December 2026 | Bad Monkey, Timberlake & More | Apple TV [9/10]
 **Source:** Apple TV  

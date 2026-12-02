@@ -1,19 +1,49 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-02T10:00:56.516542Z",
-  "generatedAtDisplay": "2026-12-02 05:00 AM EST",
+  "generatedAt": "2026-12-02T14:00:03.106044Z",
+  "generatedAtDisplay": "2026-12-02 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / privacy, Games / criticism. The strongest items in this run are Anthropic seemed poised to end privacy — then its research dropped, Jensen Huang’s congressional gauntlet is just getting started, and All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy.",
+  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Education / pedagogy. The strongest items in this run are The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse, The Download: Nvidia’s chip smuggling admission and the noise hurting animals, and Itch.io are hosting a \"New games, demos and more festival\" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative.",
   "mainItems": [
     {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "source": "The Verge",
-      "category": "AI / privacy",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "published": "2026-12-02T04:58:28+00:00",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+      "published": "2026-12-02T13:44:00+00:00",
+      "summary": "The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their Steam store pages. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "published": "2026-12-02T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "Itch.io are hosting a \"New games, demos and more festival\" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative",
+      "published": "2026-12-02T12:30:00+00:00",
+      "summary": "Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest .",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "After Texas Passes Parental Rights Law, Schools Face Barriers Helping Students",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/after-texas-passes-parental-rights-law-schools-face-barriers-helping-students/",
+      "published": "2026-12-02T11:30:00+00:00",
+      "summary": "This fall, Linda Lopez took a big step toward her dream of becoming an OBGYN.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 10
     },
     {
@@ -23,16 +53,6 @@
       "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
       "published": "2026-12-01T22:53:54+00:00",
       "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/all-the-rps-supporter-rewards-for-november-2026-tortured-princes-warring-states-and-the-rise-of-the-bird-man",
-      "published": "2026-12-01T22:42:10+00:00",
-      "summary": "I've broken my streak of publishing these monthly Supporter post roundups during the actual month in question, though at least I also set a new personal best: two. In a row! I think I’ve earned some wriggle room, on that performance.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
@@ -47,32 +67,32 @@
       "score": 10
     },
     {
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "published": "2026-12-01T19:39:34+00:00",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april",
-      "published": "2026-12-01T22:58:10+00:00",
-      "summary": "It's always a good day for a modern re-release of an old RPG I've never heard of! That day isn't quite upon us just yet, but it will be soon enough for the original two Lufia games, a pair of RPGs from the SNES era that generally seemed to…",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "title": "Opinion: I Was a Continuation School Student. These Schools Owe Kids More Than a Seat",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/i-was-a-continuation-school-student-these-schools-owe-kids-more-than-a-seat/",
+      "published": "2026-12-02T13:30:00+00:00",
+      "summary": "When a district runs out of patience with a student, there is usually one more building to send them to. For me, that building was a continuation school. In middle school, I was expelled from my entire school district.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 9
     },
     {
-      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "published": "2026-12-02T13:00:22+00:00",
+      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
       "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "published": "2026-12-01T22:30:58+00:00",
-      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event.",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "published": "2026-12-02T12:27:57+00:00",
+      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
@@ -87,24 +107,24 @@
       "score": 9
     },
     {
-      "title": "Portland Is Closing 10 District Schools. Will the Students Land in Better Ones?",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/portland-is-closing-10-district-schools-will-the-students-land-in-better-ones/",
-      "published": "2026-12-01T15:30:00+00:00",
-      "summary": "In October, the Portland, Oregon, school district released a proposal to close up to 14 schools. That initial “rightsizing” plan would have resulted in 27% of its students being reassigned to a new school.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
+      "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "published": "2026-12-02T13:51:19+00:00",
+      "summary": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
     },
     {
-      "title": "A Clinic, Food Bank & More: How a California Community School Supports Students",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/",
-      "published": "2026-12-01T11:30:00+00:00",
-      "summary": "In mid-October, the principal of Huron Elementary School got word that federal immigration agents were spotted in the rural town an hour south of Fresno, California.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 9
+      "title": "Stephen Kizer’s “Boiling Point” Illuminates the Historical Pathway to Putin’s Invasion of Ukraine",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/world/ukraine-war-origins-us-foreign-policy/",
+      "published": "2026-12-02T10:00:00+00:00",
+      "summary": "Jonathan Steele Jonathan Steele takes the measure of a book that will likely enrage most Western commentators.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
     },
     {
       "title": "Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule",
@@ -115,31 +135,11 @@
       "summary": "The young adult book is the first full novel in the series since 2019’s The Queen of Nothing The post Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
       "score": 7
-    },
-    {
-      "title": "Who asked for this?",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/who-asked-for-this/",
-      "published": "2026-12-01T18:20:57+00:00",
-      "summary": "\"Slopaganda,\" tech ads that miss the point, and more.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Lights, Camera, Action: Planet Earth!",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/lights-camera-action-planet-earth/",
-      "published": "2026-12-01T13:30:10+00:00",
-      "summary": "Anne Derenne Destroying nature is not fiction—it’s happening all around us. Protecting wildlife and our planet is everyone’s responsibility.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 6
     }
   ],
   "youtube": [
     {
-      "title": "DeepMind's New AI Just Changed Weather Forecasting Forever",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
       "source": "Two Minute Papers",
       "category": "AI / YouTube",
       "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
@@ -150,7 +150,7 @@
       "verdict": "Watch it"
     },
     {
-      "title": "Is Bank Encryption Broken? - Computerphile",
+      "title": "Bank Encryption is Not Broken! - Computerphile",
       "source": "Computerphile",
       "category": "Science / computing",
       "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
@@ -179,8 +179,8 @@
       "published": "2026-12-01T10:54:02+00:00",
       "summary": "_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Ex-NASA Scientist Debunks The Biggest Alien Myths",
@@ -504,6 +504,17 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Old Dog, New Tricks: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=ohRlqzISsqs",
+      "published": "2026-12-02T11:00:00+00:00",
+      "summary": "‘Old Dog, New Tricks’ returns with a new season on January 1, exclusively on Netflix. Watch the official trailer featuring Luis Zahera, Lucía Caraballo, and Álvaro Mel.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Druski Collecting & Praising with a full choir in NYC 🙏",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -597,17 +608,6 @@
       "category": "TV / trailer",
       "url": "https://www.youtube.com/watch?v=pWj4_aYZlHo",
       "published": "2026-11-26T03:30:21+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "WHERE THE STREETS HAVE NO NAME!",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=6f2hlImqx5U",
-      "published": "2026-11-26T03:26:27+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
@@ -760,6 +760,6 @@
     "mainCount": 13,
     "youtubeCount": 25,
     "trailerCount": 21,
-    "sourceCount": 18
+    "sourceCount": 21
   }
 }
