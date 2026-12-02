@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-02T05:00:02.554487Z
+Generated: 2026-12-02T10:00:56.516542Z
 
-Today's sweep leans toward Democracy / press freedom, AI / privacy, Games / design. The strongest items in this run are Anthropic seemed poised to end privacy — then its research dropped, Jensen Huang’s congressional gauntlet is just getting started, and All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy.
+Today's sweep leans toward Democracy / press freedom, AI / privacy, Games / criticism. The strongest items in this run are Anthropic seemed poised to end privacy — then its research dropped, Jensen Huang’s congressional gauntlet is just getting started, and All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy.
 
 ## Briefing
 
@@ -69,25 +69,16 @@ Google is rolling out a new setting that lets you block its AI models from train
 
 Link: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
 
-### 5. "Human developers should be at the forefront of software development": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / design  
-**Why it matters:** Useful if you care about how games actually work as designed experiences.
+### 5. Amazon and Best Buy are running ‘buy two get one free’ video game sales [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-As certain engines continue to sh*t the bed when it comes to genAI, there are some that are taking a firmer stance.
+Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday.
 
-Link: https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions
+Link: https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale
 
-### 6. Lawmakers describe 'willful blindness' by Nvidia's Huang about national security [10/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.
-
-Link: https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
-
-### 7. Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April [9/10]
+### 6. Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -96,7 +87,7 @@ It's always a good day for a modern re-release of an old RPG I've never heard of
 
 Link: https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april
 
-### 8. Itch.io announces indie game festival after Steam cancellation [9/10]
+### 7. Itch.io announces indie game festival after Steam cancellation [9/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -105,14 +96,23 @@ Indie game platform Itch.io is going to host a festival for unreleased games in 
 
 Link: https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest
 
-### 9. Kids Count Survey Shows Education Levels Rising in West Virginia [9/10]
+### 8. "Human developers should be at the forefront of software development": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / design  
+**Why it matters:** Useful if you care about how games actually work as designed experiences.
+
+As certain engines continue to sh*t the bed when it comes to genAI, there are some that are taking a firmer stance.
+
+Link: https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions
+
+### 9. Portland Is Closing 10 District Schools. Will the Students Land in Better Ones? [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-Reading and math skills appear to be rising, according to the latest West Virginia Kids Count Survey. The annual survey measures the well-being of children across the Mountain State, looking at poverty, education and health.
+In October, the Portland, Oregon, school district released a proposal to close up to 14 schools. That initial “rightsizing” plan would have resulted in 27% of its students being reassigned to a new school.
 
-Link: https://www.the74million.org/article/kids-count-survey-shows-education-levels-rising-in-west-virginia/
+Link: https://www.the74million.org/article/portland-is-closing-10-district-schools-will-the-students-land-in-better-ones/
 
 ### 10. A Clinic, Food Bank & More: How a California Community School Supports Students [9/10]
 **Source:** The 74  
@@ -123,7 +123,7 @@ In mid-October, the principal of Huron Elementary School got word that federal i
 
 Link: https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/
 
-### 11. Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule [8/10]
+### 11. Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -141,16 +141,25 @@ Link: https://reactormag.com/holly-black-returns-to-folk-of-the-air-series-with-
 
 Link: https://www.404media.co/who-asked-for-this/
 
-### 13. The Myth of the Queer Conservative [7/10]
+### 13. Lights, Camera, Action: Planet Earth! [6/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Hannah Leffingwell We fantasize that the right is full of closet cases voting against their own interests—rather than accepting the reality that people can be both gay and terrible.
+Anne Derenne Destroying nature is not fiction—it’s happening all around us. Protecting wildlife and our planet is everyone’s responsibility.
 
-Link: https://www.thenation.com/article/society/queer-conservative-closeted-republican-myth/
+Link: https://www.thenation.com/article/politics/lights-camera-action-planet-earth/
 
 ## YouTube
+
+### DeepMind's New AI Just Changed Weather Forecasting Forever [9/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.
+
+Link: https://www.youtube.com/watch?v=qDpU-JsDfz4
 
 ### Is Bank Encryption Broken? - Computerphile [9/10]
 **Creator:** Computerphile  
@@ -161,9 +170,9 @@ The latest revelation from the AI labs suggested there's a way to break lattice 
 
 Link: https://www.youtube.com/watch?v=1rQEGKjcVEM
 
-### Etiquette Expert Answers Holiday Etiquette Questions [9/10]
+### Etiquette Expert Answers Holiday Etiquette Questions [8/10]
 **Creator:** WIRED  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Etiquette coach William Hanson joins WIRED to answer the internet’s burning questions about holiday etiquette.
@@ -197,18 +206,18 @@ Food historian Ken Albala joins WIRED to answer the internet’s burning questio
 
 Link: https://www.youtube.com/watch?v=_nAEKHP5do8
 
-### LA area urged to stay home ahead of potentially catastrophic storms [9/10]
+### LA area urged to stay home ahead of potentially catastrophic storms [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 The Los Angeles area is bracing for more powerful storms today, with some officials characterizing the system as potentially catastrophic.
 
 Link: https://www.youtube.com/watch?v=SnKcYawUXD8
 
-### Are European voters shifting to the far right? [8/10]
+### Are European voters shifting to the far right? [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 The strong performance of a far-right party in Spain’s national election has observers questioning whether the result is a prelude to bigger victories elsewhere in Europe.
@@ -469,7 +478,7 @@ Do not store your purse with organic material. Watch Bruiser take on her heavies
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
-### Druski Collecting & Praising with a full choir in NYC 🙏 [10/10]
+### Druski Collecting & Praising with a full choir in NYC 🙏 [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -559,7 +568,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=6f2hlImqx5U
 
-### New for December 2026 | Bad Monkey, Timberlake & More | Apple TV [10/10]
+### New for December 2026 | Bad Monkey, Timberlake & More | Apple TV [9/10]
 **Source:** Apple TV  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
