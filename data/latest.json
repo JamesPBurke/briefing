@@ -1,58 +1,78 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-03T10:00:58.738901Z",
-  "generatedAtDisplay": "2026-12-03 05:00 AM EST",
+  "generatedAt": "2026-12-03T14:00:02.358726Z",
+  "generatedAtDisplay": "2026-12-03 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Science / health. The strongest items in this run are Nvidia’s head lawyer just made Jensen Huang look even worse, GameStop is auctioning off the ‘Game Informer Vault’, and This big and bold Bose Bluetooth speaker is $120 off right now.",
+  "summary": "Today's sweep leans toward Education / pedagogy, Games / criticism, AI / computing. The strongest items in this run are Opinion: Your Child’s School Has Cameras. Do You Know Your Rights to See the Footage?, Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union, and Teacher Morale and Prestige at an All-Time Low. What Will It Take To Fix That?.",
   "mainItems": [
     {
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "title": "Opinion: Your Child’s School Has Cameras. Do You Know Your Rights to See the Footage?",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/your-childs-school-has-cameras-do-you-know-your-rights-to-see-the-footage/",
+      "published": "2026-12-03T13:30:00+00:00",
+      "summary": "When your child comes home from school and tells you they were bullied, involved in a fight or mistreated in the classroom, you want to know what happened.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
+      "published": "2026-12-03T11:47:00+00:00",
+      "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Teacher Morale and Prestige at an All-Time Low. What Will It Take To Fix That?",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/teacher-morale-and-prestige-at-an-all-time-low-what-will-it-take-to-fix-that/",
+      "published": "2026-12-03T11:30:00+00:00",
+      "summary": "Tuan Nguyen has long been fascinated by what makes the teacher workforce tick.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
+      "published": "2026-12-03T11:01:10+00:00",
+      "summary": "Playing Folk Emerging over the summer got me thinking about Civ-likes and other strategy games that centre the act of migration – not just plonking down a settlement and layering it up over centuries, but steadily moving around a…",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
       "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "published": "2026-12-03T02:27:25+00:00",
-      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "published": "2026-12-03T10:28:30+00:00",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "source": "The Verge",
+      "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+      "source": "NPR Tech",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "published": "2026-12-02T23:27:44+00:00",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000…",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+      "published": "2026-12-03T10:00:00+00:00",
+      "summary": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "published": "2026-12-02T22:30:18+00:00",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "published": "2026-12-02T19:01:43+00:00",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+      "title": "2026 showed that Windows cannot be Xbox",
       "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "published": "2026-12-02T18:23:07+00:00",
-      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling.",
+      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+      "published": "2026-12-03T02:34:00+00:00",
+      "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
@@ -64,26 +84,6 @@
       "published": "2026-12-03T04:32:36+00:00",
       "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9
-    },
-    {
-      "title": "Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/",
-      "published": "2026-12-02T19:30:00+00:00",
-      "summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
-      "published": "2026-12-02T19:09:20+00:00",
-      "summary": "Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
@@ -139,6 +139,17 @@
   ],
   "youtube": [
     {
+      "title": "Claude's Cryptography AI: Things Got Out of Control",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "published": "2026-12-03T09:52:34+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Watch it"
+    },
+    {
       "title": "DeepMind Just Showed Us What AI Was Made For",
       "source": "Two Minute Papers",
       "category": "AI / YouTube",
@@ -146,6 +157,17 @@
       "published": "2026-12-02T09:36:15+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.",
       "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+      "published": "2026-12-03T13:09:31+00:00",
+      "summary": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Ali F. Donaldson of Imperial College London.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8,
       "verdict": "Worth watching"
     },
@@ -203,17 +225,6 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The Marco Polo Pasta Myth",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=_nAEKHP5do8",
-      "published": "2026-11-30T12:09:46+00:00",
-      "summary": "Food historian Ken Albala joins WIRED to answer the internet’s burning questions about the history of food.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
     },
     {
       "title": "John Wayne's name removed from California airport over Hollywood star's past comments",
@@ -388,8 +399,8 @@
       "published": "2026-12-02T23:09:54+00:00",
       "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Grand Theft Auto 6 | Fully Ramblomatic",
@@ -780,8 +791,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 28,
+    "youtubeCount": 29,
     "trailerCount": 20,
-    "sourceCount": 20
+    "sourceCount": 22
   }
 }

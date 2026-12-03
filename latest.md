@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-03T10:00:58.738901Z
+Generated: 2026-12-03T14:00:02.358726Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Science / health. The strongest items in this run are Nvidia’s head lawyer just made Jensen Huang look even worse, GameStop is auctioning off the ‘Game Informer Vault’, and This big and bold Bose Bluetooth speaker is $120 off right now.
+Today's sweep leans toward Education / pedagogy, Games / criticism, AI / computing. The strongest items in this run are Opinion: Your Child’s School Has Cameras. Do You Know Your Rights to See the Footage?, Rockstar employees reportedly "spooked" by fears their GTA 6 bonuses could be impacted by voting to recognise union, and Teacher Morale and Prestige at an All-Time Low. What Will It Take To Fix That?.
 
 ## Briefing
 
@@ -33,52 +33,70 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Nvidia’s head lawyer just made Jensen Huang look even worse [10/10]
+### 1. Opinion: Your Child’s School Has Cameras. Do You Know Your Rights to See the Footage? [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+When your child comes home from school and tells you they were bullied, involved in a fight or mistreated in the classroom, you want to know what happened.
+
+Link: https://www.the74million.org/article/your-childs-school-has-cameras-do-you-know-your-rights-to-see-the-footage/
+
+### 2. Rockstar employees reportedly "spooked" by fears their GTA 6 bonuses could be impacted by voting to recognise union [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were "spooked" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did.
+
+Link: https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb
+
+### 3. Teacher Morale and Prestige at an All-Time Low. What Will It Take To Fix That? [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+Tuan Nguyen has long been fascinated by what makes the teacher workforce tick.
+
+Link: https://www.the74million.org/article/teacher-morale-and-prestige-at-an-all-time-low-what-will-it-take-to-fix-that/
+
+### 4. Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Playing Folk Emerging over the summer got me thinking about Civ-likes and other strategy games that centre the act of migration – not just plonking down a settlement and layering it up over centuries, but steadily moving around a…
+
+Link: https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse
+
+### 5. Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.
+An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI.
 
-Link: https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview
+Link: https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement
 
-### 2. GameStop is auctioning off the ‘Game Informer Vault’ [10/10]
-**Source:** The Verge  
+### 6. Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks [10/10]
+**Source:** NPR Tech  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the "Game Informer Vault," a collection that the company says includes "more than 14,000…
+The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.
 
-Link: https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction
+Link: https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing
 
-### 3. This big and bold Bose Bluetooth speaker is $120 off right now [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.
-
-Link: https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale
-
-### 4. Google says its new Gemini 4 voice model is faster — and can speak before you do [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.
-
-Link: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
-
-### 5. Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress [10/10]
+### 7. 2026 showed that Windows cannot be Xbox [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling.
+One year ago, Microsoft said it would make Windows "the best place to play." The company had just recently released its first "Xbox" handhelds, marketing the new Ally portables as the way to "#playALLYourgames.
 
-Link: https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress
+Link: https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally
 
-### 6. Trump administration proposes new school lunch rules and a definition of ultraprocessed food [9/10]
+### 8. Trump administration proposes new school lunch rules and a definition of ultraprocessed food [9/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
@@ -86,24 +104,6 @@ Link: https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-cong
 The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.
 
 Link: https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food
-
-### 7. Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep.
-
-Link: https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/
-
-### 8. EA is finally giving us a proper look at Marvel's Iron Man tomorrow, "for real," four years after it was first announced [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. Read more
-
-Link: https://www.eurogamer.net/ea-first-look-marvels-iron-man
 
 ### 9. Watch Live: The ABCs of Apprenticeship Degrees [9/10]
 **Source:** The 74  
@@ -152,6 +152,15 @@ Link: https://www.thenation.com/article/politics/warren-buffett-estate-tax-wealt
 
 ## YouTube
 
+### Claude's Cryptography AI: Things Got Out of Control [10/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.
+
+Link: https://www.youtube.com/watch?v=rQktQuQajV0
+
 ### DeepMind Just Showed Us What AI Was Made For [8/10]
 **Creator:** Two Minute Papers  
 **Verdict:** Worth watching  
@@ -160,6 +169,15 @@ Link: https://www.thenation.com/article/politics/warren-buffett-estate-tax-wealt
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.
 
 Link: https://www.youtube.com/watch?v=qDpU-JsDfz4
+
+### Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile [8/10]
+**Creator:** Computerphile  
+**Verdict:** Worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Ali F. Donaldson of Imperial College London.
+
+Link: https://www.youtube.com/watch?v=2xupbb_ULxg
 
 ### Bank Encryption is Not Broken! - Computerphile [8/10]
 **Creator:** Computerphile  
@@ -205,15 +223,6 @@ Link: https://www.youtube.com/watch?v=1DIPPbPEBk8
 Are we alone in the universe? Astrobiologist and Senior Scientist at Planetary Science Institute Dr. David Grinspoon deep dives into Reddit to separate fact from fiction.
 
 Link: https://www.youtube.com/watch?v=TmiuJgOS1BY
-
-### The Marco Polo Pasta Myth [8/10]
-**Creator:** WIRED  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Food historian Ken Albala joins WIRED to answer the internet’s burning questions about the history of food.
-
-Link: https://www.youtube.com/watch?v=_nAEKHP5do8
 
 ### John Wayne's name removed from California airport over Hollywood star's past comments [7/10]
 **Creator:** NPR  
@@ -350,9 +359,9 @@ This video is brought to you by Kumitantei: Old-School Slaughter, an episodic mu
 
 Link: https://www.youtube.com/watch?v=bp8uFvunG6k
 
-### Yahtzee Tries... SCRAPSCRAP and Cranked [8/10]
+### Yahtzee Tries... SCRAPSCRAP and Cranked [7/10]
 **Creator:** Second Wind  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
