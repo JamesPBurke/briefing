@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-03T05:00:01.250372Z",
-  "generatedAtDisplay": "2026-12-03 12:00 AM EST",
+  "generatedAt": "2026-12-03T10:00:58.738901Z",
+  "generatedAtDisplay": "2026-12-03 05:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Nvidia’s head lawyer just made Jensen Huang look even worse, GameStop is auctioning off the ‘Game Informer Vault’, and This big and bold Bose Bluetooth speaker is $120 off right now.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Science / health. The strongest items in this run are Nvidia’s head lawyer just made Jensen Huang look even worse, GameStop is auctioning off the ‘Game Informer Vault’, and This big and bold Bose Bluetooth speaker is $120 off right now.",
   "mainItems": [
     {
       "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
@@ -37,23 +37,23 @@
       "score": 10
     },
     {
-      "title": "Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/",
-      "published": "2026-12-02T19:30:00+00:00",
-      "summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "published": "2026-12-02T19:01:43+00:00",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "source": "Ars Technica",
-      "category": "Democracy / press freedom",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "published": "2026-12-02T19:21:36+00:00",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "published": "2026-12-02T18:23:07+00:00",
+      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
@@ -64,6 +64,16 @@
       "published": "2026-12-03T04:32:36+00:00",
       "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
       "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9
+    },
+    {
+      "title": "Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/",
+      "published": "2026-12-02T19:30:00+00:00",
+      "summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 9
     },
     {
@@ -97,16 +107,6 @@
       "score": 9
     },
     {
-      "title": "Spider-Man: Brand New Day New Post-Credits Scene Reveals What Happened to Doctor Strange and Captain Marvel",
-      "source": "Reactor",
-      "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doctor-strange-captain-marvel/",
-      "published": "2026-12-02T19:51:15+00:00",
-      "summary": "And where have you been young man? The post Spider-Man: Brand New Day New Post-Credits Scene Reveals What Happened to Doctor Strange and Captain Marvel appeared first on Reactor .",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 8
-    },
-    {
       "title": "Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet",
       "source": "404 Media",
       "category": "Tech / media",
@@ -117,6 +117,16 @@
       "score": 8
     },
     {
+      "title": "Backlist Bonanza: 5 Underrated Books Set in Magic Schools",
+      "source": "Reactor",
+      "category": "Sci-fi / horror",
+      "url": "https://reactormag.com/backlist-bonanza-5-underrated-books-set-in-magic-schools/",
+      "published": "2026-12-02T15:00:00+00:00",
+      "summary": "Five unique takes on combining high-pressure academics with dangerous magic The post Backlist Bonanza: 5 Underrated Books Set in Magic Schools appeared first on Reactor .",
+      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "score": 8
+    },
+    {
       "title": "Warren Buffett: A Plutocrat Against Oligarchy",
       "source": "The Nation",
       "category": "Democracy / anti-fascism",
@@ -124,17 +134,7 @@
       "published": "2026-12-02T17:53:37+00:00",
       "summary": "Chuck Collins He believed wealthy people should pay their fair share of taxes. The post Warren Buffett: A Plutocrat Against Oligarchy appeared first on The Nation .",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 8
-    },
-    {
-      "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-      "published": "2026-12-02T09:42:54+00:00",
-      "summary": "Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8
+      "score": 7
     }
   ],
   "youtube": [
@@ -168,8 +168,8 @@
       "published": "2026-12-02T20:00:06+00:00",
       "summary": "Etiquette coach William Hanson joins WIRED to answer the internet’s burning questions about holiday etiquette.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Etiquette Expert Answers Holiday Etiquette Questions",
@@ -223,8 +223,8 @@
       "published": "2026-12-02T22:00:34+00:00",
       "summary": "Supervisors in Orange County, Calif.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Pedro Pascal on the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!”",
@@ -234,8 +234,8 @@
       "published": "2026-12-02T20:00:39+00:00",
       "summary": "Pedro Pascal tells NPR’s Leila Fadel how the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” gives him hope in a divided time.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "U.S. population likely to drop this year for the first time in the nation’s history",
@@ -548,6 +548,17 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Hide and See! | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=GLlb-HqVsQY",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Old secrets are resurfacing in Yenibelde. In this town, everyone knows everyone. Or so they think... Hide and See!, only on Netflix on December 17.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "LA BOLA NEGRA | Penélope Cruz as Nené Romero | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -620,17 +631,6 @@
       "url": "https://www.youtube.com/watch?v=UZGppd-3wps",
       "published": "2026-12-01T11:00:00+00:00",
       "summary": "Destined for greatness, Curtis is MMA's newest sensation. But jealousy, betrayal and rivalry could bring about his downfall. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "PROXIES | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=drVqSxPSa6w",
-      "published": "2026-12-01T10:00:00+00:00",
-      "summary": "It’s Christmas Eve morning when someone walks into a police station with a disturbing confession: they have killed two people. Or maybe three.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 10,
       "verdict": "Looks promising"
@@ -782,6 +782,6 @@
     "mainCount": 13,
     "youtubeCount": 28,
     "trailerCount": 20,
-    "sourceCount": 21
+    "sourceCount": 20
   }
 }

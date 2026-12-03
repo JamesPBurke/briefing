@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-03T05:00:01.250372Z
+Generated: 2026-12-03T10:00:58.738901Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Nvidia’s head lawyer just made Jensen Huang look even worse, GameStop is auctioning off the ‘Game Informer Vault’, and This big and bold Bose Bluetooth speaker is $120 off right now.
+Today's sweep leans toward Democracy / press freedom, AI / computing, Science / health. The strongest items in this run are Nvidia’s head lawyer just made Jensen Huang look even worse, GameStop is auctioning off the ‘Game Informer Vault’, and This big and bold Bose Bluetooth speaker is $120 off right now.
 
 ## Briefing
 
@@ -60,23 +60,23 @@ The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale fo
 
 Link: https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale
 
-### 4. Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep.
-
-Link: https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/
-
-### 5. Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost [10/10]
-**Source:** Ars Technica  
+### 4. Google says its new Gemini 4 voice model is faster — and can speak before you do [10/10]
+**Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Google's voice models are finally getting the Gemini 4 treatment.
+Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.
 
-Link: https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
+Link: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+
+### 5. Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling.
+
+Link: https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress
 
 ### 6. Trump administration proposes new school lunch rules and a definition of ultraprocessed food [9/10]
 **Source:** NPR Health  
@@ -87,7 +87,16 @@ The Trump administration proposal calls for cutting sugar levels and boosting pr
 
 Link: https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food
 
-### 7. EA is finally giving us a proper look at Marvel's Iron Man tomorrow, "for real," four years after it was first announced [9/10]
+### 7. Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep.
+
+Link: https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/
+
+### 8. EA is finally giving us a proper look at Marvel's Iron Man tomorrow, "for real," four years after it was first announced [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -96,7 +105,7 @@ Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has
 
 Link: https://www.eurogamer.net/ea-first-look-marvels-iron-man
 
-### 8. Watch Live: The ABCs of Apprenticeship Degrees [9/10]
+### 9. Watch Live: The ABCs of Apprenticeship Degrees [9/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
@@ -105,7 +114,7 @@ Designed for working adults, an apprenticeship degree combines classroom learnin
 
 Link: https://www.the74million.org/article/the-abcs-of-apprenticeship-degrees/
 
-### 9. Professor says West Point fired him for challenging climate science censorship [9/10]
+### 10. Professor says West Point fired him for challenging climate science censorship [9/10]
 **Source:** Ars Technica  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
@@ -113,15 +122,6 @@ Link: https://www.the74million.org/article/the-abcs-of-apprenticeship-degrees/
 His lawsuit claims the academy censored climate science and violated his speech rights.
 
 Link: https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/
-
-### 10. Spider-Man: Brand New Day New Post-Credits Scene Reveals What Happened to Doctor Strange and Captain Marvel [8/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-And where have you been young man? The post Spider-Man: Brand New Day New Post-Credits Scene Reveals What Happened to Doctor Strange and Captain Marvel appeared first on Reactor .
-
-Link: https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doctor-strange-captain-marvel/
 
 ### 11. Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet [8/10]
 **Source:** 404 Media  
@@ -132,7 +132,16 @@ Link: https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doc
 
 Link: https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/
 
-### 12. Warren Buffett: A Plutocrat Against Oligarchy [8/10]
+### 12. Backlist Bonanza: 5 Underrated Books Set in Magic Schools [8/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+
+Five unique takes on combining high-pressure academics with dangerous magic The post Backlist Bonanza: 5 Underrated Books Set in Magic Schools appeared first on Reactor .
+
+Link: https://reactormag.com/backlist-bonanza-5-underrated-books-set-in-magic-schools/
+
+### 13. Warren Buffett: A Plutocrat Against Oligarchy [7/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
@@ -140,15 +149,6 @@ Link: https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after
 Chuck Collins He believed wealthy people should pay their fair share of taxes. The post Warren Buffett: A Plutocrat Against Oligarchy appeared first on The Nation .
 
 Link: https://www.thenation.com/article/politics/warren-buffett-estate-tax-wealth-inequality/
-
-### 13. Why Nvidia's AI chips matter to China's military, according to an expert [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority.
-
-Link: https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security
 
 ## YouTube
 
@@ -170,9 +170,9 @@ The latest revelation from the AI labs suggested there's a way to break lattice 
 
 Link: https://www.youtube.com/watch?v=1rQEGKjcVEM
 
-### Don't Make Pour Decisions This Christmas [8/10]
+### Don't Make Pour Decisions This Christmas [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Etiquette coach William Hanson joins WIRED to answer the internet’s burning questions about holiday etiquette.
@@ -215,18 +215,18 @@ Food historian Ken Albala joins WIRED to answer the internet’s burning questio
 
 Link: https://www.youtube.com/watch?v=_nAEKHP5do8
 
-### John Wayne's name removed from California airport over Hollywood star's past comments [8/10]
+### John Wayne's name removed from California airport over Hollywood star's past comments [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Supervisors in Orange County, Calif.
 
 Link: https://www.youtube.com/watch?v=B6mh1wAYwTI
 
-### Pedro Pascal on the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” [8/10]
+### Pedro Pascal on the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Pedro Pascal tells NPR’s Leila Fadel how the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” gives him hope in a divided time.
@@ -514,6 +514,15 @@ Do not store your purse with organic material. Watch Bruiser take on her heavies
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
+### Hide and See! | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Old secrets are resurfacing in Yenibelde. In this town, everyone knows everyone. Or so they think... Hide and See!, only on Netflix on December 17.
+
+Link: https://www.youtube.com/watch?v=GLlb-HqVsQY
+
 ### LA BOLA NEGRA | Penélope Cruz as Nené Romero | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
@@ -576,15 +585,6 @@ Link: https://www.youtube.com/watch?v=TF2OfNWcL18
 Destined for greatness, Curtis is MMA's newest sensation. But jealousy, betrayal and rivalry could bring about his downfall. Watch on Netflix: https://www.netflix.
 
 Link: https://www.youtube.com/watch?v=UZGppd-3wps
-
-### PROXIES | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-It’s Christmas Eve morning when someone walks into a police station with a disturbing confession: they have killed two people. Or maybe three.
-
-Link: https://www.youtube.com/watch?v=drVqSxPSa6w
 
 ### New for December 2026 | Bad Monkey, Timberlake & More | Apple TV [9/10]
 **Source:** Apple TV  
