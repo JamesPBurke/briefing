@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-04T05:00:01.985502Z
+Generated: 2026-12-04T14:00:01.624783Z
 
-Today's sweep leans toward Democracy / press freedom, CS education / AI policy, AI / computing. The strongest items in this run are 9 big moments from Jensen Huang’s hearing, Google’s easy-to-use mesh router is on sale for nearly a third of its usual price, and Hawaiʻi Special Education May Leave Thousands Behind, Report Says.
+Today's sweep leans toward Democracy / press freedom, CS education / AI policy, Games / criticism. The strongest items in this run are DoorDash systems were hacked using ‘automated AI tools’, Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom, and UK government: games industry "must strengthen protections around loot boxes" because it's not been protecting children.
 
 ## Briefing
 
@@ -33,7 +33,70 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. 9 big moments from Jensen Huang’s hearing [10/10]
+### 1. DoorDash systems were hacked using ‘automated AI tools’ [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.
+
+Link: https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+
+### 2. Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+Ask American students about their futures and most sound confident. In the 2026 Voices of Gen Z study, released in late August by Gallup and the Walton Family Foundation, 80% of K-12 students said they have a great future ahead of them.
+
+Link: https://www.the74million.org/article/hope-is-a-skill-that-young-people-can-learn-even-inside-the-classroom/
+
+### 3. UK government: games industry "must strengthen protections around loot boxes" because it's not been protecting children [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+The campaign against loot boxes is gathering momentum, it seems.
+
+Link: https://www.eurogamer.net/uk-government-loot-boxes-report
+
+### 4. Computer Science Teachers Association Announces 2027 IMPACT Fellowship Cohort [10/10]
+**Source:** CSTA  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+15 PreK–12 Educators Selected to Create IMPACT in CS Education The Computer Science Teachers Association (CSTA) is excited to announce...
+
+Link: https://csteachers.org/computer-science-teachers-association-announces-2027-impact-fellowship-cohort/
+
+### 5. Googlebooks now let you remap Caps Lock [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts.
+
+Link: https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping
+
+### 6. AI agents can save you money — but this is what you have to give up [10/10]
+**Source:** NPR Tech  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.
+
+Link: https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping
+
+### 7. NSA says AI labs have discovered vulnerabilities in encryption tools [10/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.
+
+Link: https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools
+
+### 8. 9 big moments from Jensen Huang’s hearing [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,88 +105,43 @@ Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking 
 
 Link: https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments
 
-### 2. Google’s easy-to-use mesh router is on sale for nearly a third of its usual price [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.
-
-Link: https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026
-
-### 3. Hawaiʻi Special Education May Leave Thousands Behind, Report Says [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Nearly 7,000 Hawaiʻi students with disabilities may be missing out on federally-mandated services in schools, according to a recent report from the University of Hawaiʻi Economic Research Organization.
-
-Link: https://www.the74million.org/article/hawai%ca%bbi-special-education-may-leave-thousands-behind-report-says/
-
-### 4. Amazon and Best Buy are running ‘buy two get one free’ video game sales [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday.
-
-Link: https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale
-
-### 5. Nvidia CEO Jensen Huang testifies to Senate committee [10/10]
-**Source:** NPR Tech  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.
-
-Link: https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing
-
-### 6. Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks [9/10]
-**Source:** The Verge  
+### 9. The Download: Air-breathing satellites and AI’s drug industry takeover [9/10]
+**Source:** MIT Technology Review  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an "abundant" future - while dutifully ignoring the $3.
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
 
-Link: https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence
+Link: https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
 
-### 7. What we learned from Nvidia CEO Jensen Huang's Senate testimony [9/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.
-
-Link: https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony
-
-### 8. More State Money is Reaching NC Childcare Centers, But Families Are Still Struggling [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-For Cassandra Brooks, the owner of Little Believer’s Academy in Raleigh, the state’s new, higher childcare subsidies have meant more money to invest in her classrooms, hire staff and give longtime workers raises.
-
-Link: https://www.the74million.org/article/more-state-money-is-reaching-nc-childcare-centers-but-families-are-still-struggling/
-
-### 9. Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-It feels like a millenia ago that Motive Studio's Iron Man game was announced (or, I guess four years ago ), but here we are with an actual trailer. One that even has gameplay! And a release date! In this game industry? Unthinkable.
-
-Link: https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips
-
-### 10. Alien Life on Mars Could Be Hiding Underground, Scientists Say [8/10]
+### 10. The U.S. Government Wants to Mine the Moon and Make $300 Billion [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
 
-A comprehensive review of Mars past and present habitability suggests that “thousands of sites…could be examined for evidence for ancient life” and “localized niches” of the red planet may still be habitable today.
+A new government report said that the ‘lunar economy’ could generate hundreds of billions of dollars by 2050.
 
-Link: https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/
+Link: https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/
 
-### 11. Gremlins: Mogwai, Mayhem, and a Modern Morality Tale [8/10]
+### 11. The (Un)Talented Jensen Huang [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Joan Walsh Nvidia’s reinstated CEO tried to spin and charm the Senate Banking Committee. But it didn’t even work with most Republicans. The post The (Un)Talented Jensen Huang appeared first on The Nation .
+
+Link: https://www.thenation.com/article/politics/jensen-huang-senate-testimony/
+
+### 12. Frozen bits of bats could harbor hints about the next spillover virus [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?
+
+Link: https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen
+
+### 13. Gremlins: Mogwai, Mayhem, and a Modern Morality Tale [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -132,29 +150,11 @@ Director Joe Dante gleefully unleashes monsters on idyllic small-town America. T
 
 Link: https://reactormag.com/gremlins-mogwai-mayhem-and-a-modern-morality-tale/
 
-### 12. There's a better way to FaceTime with your grandkids [7/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.
-
-Link: https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids
-
-### 13. Ballroom [6/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-James Yang Selfie. The post Ballroom appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/ballroom/
-
 ## YouTube
 
-### Claude’s New Discovery Is Not What You Think [9/10]
+### Claude’s New Discovery Is Not What You Think [8/10]
 **Creator:** Two Minute Papers  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.
@@ -170,6 +170,15 @@ Link: https://www.youtube.com/watch?v=rQktQuQajV0
 
 Link: https://www.youtube.com/watch?v=qDpU-JsDfz4
 
+### The Math that Protects Your Data - Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=2EJh6l_JXss
+
 ### This is Why Your Bank Security is Just Fine (for now!) - Computerphile [8/10]
 **Creator:** Computerphile  
 **Verdict:** Worth watching  
@@ -179,9 +188,9 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=yqXJsX9E5tk
 
-### Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile [8/10]
+### Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile [7/10]
 **Creator:** Computerphile  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London.
@@ -233,36 +242,36 @@ Etiquette coach William Hanson joins WIRED to answer the internet’s burning qu
 
 Link: https://www.youtube.com/watch?v=2QGqWdcGRQE
 
-### Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking [7/10]
-**Creator:** WIRED  
+### A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border [7/10]
+**Creator:** NPR  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.
+A Starbucks recently opened at an observatory in South Korea, despite being within range of North Korea’s missiles and artillery. Reporter: Anthony Kuhn/NPR Producer: Keren Carrión/NPR
 
-Link: https://www.youtube.com/watch?v=1DIPPbPEBk8
+Link: https://www.youtube.com/watch?v=pvrzW5De29E
 
-### Nolan Wells’ parents are seeking answers from the U.S. government about their son's death [7/10]
+### Nolan Wells’ parents are seeking answers from the U.S. government about their son's death [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Nearly five months after the body of Nolan Wells was found off the coast of Mississippi, his parents, Christine Wells-Wonsley and Elmore Wonsley have no definitive answers on what led to the death of their 18-year-old son.
 
 Link: https://www.youtube.com/watch?v=EhV1gZSCuFo
 
-### Pedro Pascal plays celebrated cellist Alex Serian in the new film, “Behemoth!” [8/10]
+### Pedro Pascal plays celebrated cellist Alex Serian in the new film, “Behemoth!” [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 In the film, “Behemoth!” Pedro Pascal plays celebrated cellist Alex Serian, who returns to Los Angeles after a 20-year absence, navigating the aftermath of past choices and relationships.
 
 Link: https://www.youtube.com/watch?v=UTUK-3KPgrk
 
-### DC, NYC usher in the holidays with tree-lighting ceremonies [7/10]
+### DC, NYC usher in the holidays with tree-lighting ceremonies [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Hundreds of people gathered to watch Wednesday’s Christmas tree lighting ceremony at the U.S. Capitol in Washington, D.C. It will be lit from dusk until 11 p.m. each evening through early January.
@@ -296,15 +305,6 @@ The U.S. population is likely to drop slightly this year for the first time in a
 
 Link: https://www.youtube.com/watch?v=K7hJi6U_XIQ
 
-### Heavy rains lead to flooding, debris flows in Southern California [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Areas of Southern California remain under flood watches and warnings following yesterday’s storms that triggered widespread flooding and mudslides.
-
-Link: https://www.youtube.com/watch?v=rWxk2roJDo4
-
 ### Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
@@ -314,9 +314,9 @@ Link: https://www.youtube.com/watch?v=rWxk2roJDo4
 
 Link: https://www.youtube.com/watch?v=0VXYreqlZg4
 
-### Jensen Returns To Nvidia - So Why Don't We Feel Good About It? [8/10]
+### Jensen Returns To Nvidia - So Why Don't We Feel Good About It? [7/10]
 **Creator:** Digital Foundry  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -359,7 +359,7 @@ Link: https://www.youtube.com/watch?v=ZE0WxbS1G5E
 
 Link: https://www.youtube.com/watch?v=YUykCK-TjO0
 
-### Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast [10/10]
+### Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast [9/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -550,7 +550,25 @@ Do not store your purse with organic material. Watch Bruiser take on her heavies
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
-### Kennedy | First Look | Netflix [10/10]
+### Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Is the love we carry enough to begin again? Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.
+
+Link: https://www.youtube.com/watch?v=mJHhUkArDAQ
+
+### Turn of Fate | Official Teaser | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.
+
+Link: https://www.youtube.com/watch?v=GJSG6BbZ_3I
+
+### Kennedy | First Look | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.

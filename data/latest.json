@@ -1,11 +1,81 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-04T05:00:01.985502Z",
-  "generatedAtDisplay": "2026-12-04 12:00 AM EST",
+  "generatedAt": "2026-12-04T14:00:01.624783Z",
+  "generatedAtDisplay": "2026-12-04 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, CS education / AI policy, AI / computing. The strongest items in this run are 9 big moments from Jensen Huang’s hearing, Google’s easy-to-use mesh router is on sale for nearly a third of its usual price, and Hawaiʻi Special Education May Leave Thousands Behind, Report Says.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, CS education / AI policy, Games / criticism. The strongest items in this run are DoorDash systems were hacked using ‘automated AI tools’, Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom, and UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children.",
   "mainItems": [
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T13:57:34+00:00",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/hope-is-a-skill-that-young-people-can-learn-even-inside-the-classroom/",
+      "published": "2026-12-04T13:30:00+00:00",
+      "summary": "Ask American students about their futures and most sound confident. In the 2026 Voices of Gen Z study, released in late August by Gallup and the Walton Family Foundation, 80% of K-12 students said they have a great future ahead of them.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
+      "published": "2026-12-04T12:03:50+00:00",
+      "summary": "The campaign against loot boxes is gathering momentum, it seems.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Computer Science Teachers Association Announces 2027 IMPACT Fellowship Cohort",
+      "source": "CSTA",
+      "category": "Education / pedagogy",
+      "url": "https://csteachers.org/computer-science-teachers-association-announces-2027-impact-fellowship-cohort/",
+      "published": "2026-12-04T12:00:00+00:00",
+      "summary": "15 PreK–12 Educators Selected to Create IMPACT in CS Education The Computer Science Teachers Association (CSTA) is excited to announce...",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Googlebooks now let you remap Caps Lock",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+      "published": "2026-12-04T11:02:49+00:00",
+      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "source": "NPR Tech",
+      "category": "AI / privacy",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "published": "2026-12-04T10:00:00+00:00",
+      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 10
+    },
+    {
+      "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
+      "published": "2026-12-04T09:42:10+00:00",
+      "summary": "The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 10
+    },
     {
       "title": "9 big moments from Jensen Huang’s hearing",
       "source": "The Verge",
@@ -17,94 +87,44 @@
       "score": 10
     },
     {
-      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "published": "2026-12-03T21:28:07+00:00",
-      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Hawaiʻi Special Education May Leave Thousands Behind, Report Says",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/hawai%ca%bbi-special-education-may-leave-thousands-behind-report-says/",
-      "published": "2026-12-03T19:30:00+00:00",
-      "summary": "Nearly 7,000 Hawaiʻi students with disabilities may be missing out on federally-mandated services in schools, according to a recent report from the University of Hawaiʻi Economic Research Organization.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "published": "2026-12-03T18:42:42+00:00",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-      "source": "NPR Tech",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-      "published": "2026-12-03T10:00:00+00:00",
-      "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "source": "The Verge",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "source": "MIT Technology Review",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "published": "2026-12-04T00:10:18+00:00",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "published": "2026-12-04T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
-      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-      "published": "2026-12-03T19:17:02+00:00",
-      "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 9
-    },
-    {
-      "title": "More State Money is Reaching NC Childcare Centers, But Families Are Still Struggling",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/more-state-money-is-reaching-nc-childcare-centers-but-families-are-still-struggling/",
-      "published": "2026-12-03T17:30:00+00:00",
-      "summary": "For Cassandra Brooks, the owner of Little Believer’s Academy in Raleigh, the state’s new, higher childcare subsidies have meant more money to invest in her classrooms, hire staff and give longtime workers raises.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
-      "published": "2026-12-03T17:30:00+00:00",
-      "summary": "It feels like a millenia ago that Motive Studio's Iron Man game was announced (or, I guess four years ago ), but here we are with an actual trailer. One that even has gameplay! And a release date! In this game industry? Unthinkable.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Alien Life on Mars Could Be Hiding Underground, Scientists Say",
+      "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
-      "published": "2026-12-03T19:00:00+00:00",
-      "summary": "A comprehensive review of Mars past and present habitability suggests that “thousands of sites…could be examined for evidence for ancient life” and “localized niches” of the red planet may still be habitable today.",
+      "url": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/",
+      "published": "2026-12-04T13:57:52+00:00",
+      "summary": "A new government report said that the ‘lunar economy’ could generate hundreds of billions of dollars by 2050.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
+    },
+    {
+      "title": "The (Un)Talented Jensen Huang",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/jensen-huang-senate-testimony/",
+      "published": "2026-12-04T10:00:00+00:00",
+      "summary": "Joan Walsh Nvidia’s reinstated CEO tried to spin and charm the Senate Banking Committee. But it didn’t even work with most Republicans. The post The (Un)Talented Jensen Huang appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
+    },
+    {
+      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+      "published": "2026-12-04T10:58:32+00:00",
+      "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7
     },
     {
       "title": "Gremlins: Mogwai, Mayhem, and a Modern Morality Tale",
@@ -114,27 +134,7 @@
       "published": "2026-12-03T18:27:56+00:00",
       "summary": "Director Joe Dante gleefully unleashes monsters on idyllic small-town America. The post Gremlins : Mogwai, Mayhem, and a Modern Morality Tale appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 8
-    },
-    {
-      "title": "There's a better way to FaceTime with your grandkids",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-      "published": "2026-12-03T15:28:16+00:00",
-      "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
-      "whyItMatters": "Relevant to your current interest graph.",
       "score": 7
-    },
-    {
-      "title": "Ballroom",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/ballroom/",
-      "published": "2026-12-03T13:30:02+00:00",
-      "summary": "James Yang Selfie. The post Ballroom appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 6
     }
   ],
   "youtube": [
@@ -146,8 +146,8 @@
       "published": "2026-12-03T09:52:34+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "DeepMind Just Showed Us What AI Was Made For",
@@ -159,6 +159,17 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
+    },
+    {
+      "title": "The Math that Protects Your Data - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=2EJh6l_JXss",
+      "published": "2026-12-04T13:00:12+00:00",
+      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
@@ -179,8 +190,8 @@
       "published": "2026-12-03T13:09:31+00:00",
       "summary": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Bank Encryption is Not Broken! - Computerphile",
@@ -238,12 +249,12 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=1DIPPbPEBk8",
-      "published": "2026-12-01T10:54:02+00:00",
-      "summary": "_Focker-In-Law_ co-stars Ben Stiller and Robert De Niro visit WIRED to answer their most searched questions on Google.",
+      "title": "A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=pvrzW5De29E",
+      "published": "2026-12-04T12:30:26+00:00",
+      "summary": "A Starbucks recently opened at an observatory in South Korea, despite being within range of North Korea’s missiles and artillery. Reporter: Anthony Kuhn/NPR Producer: Keren Carrión/NPR",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
@@ -256,8 +267,8 @@
       "published": "2026-12-04T00:00:17+00:00",
       "summary": "Nearly five months after the body of Nolan Wells was found off the coast of Mississippi, his parents, Christine Wells-Wonsley and Elmore Wonsley have no definitive answers on what led to the death of their 18-year-old son.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Pedro Pascal plays celebrated cellist Alex Serian in the new film, “Behemoth!”",
@@ -267,8 +278,8 @@
       "published": "2026-12-03T21:00:33+00:00",
       "summary": "In the film, “Behemoth!” Pedro Pascal plays celebrated cellist Alex Serian, who returns to Los Angeles after a 20-year absence, navigating the aftermath of past choices and relationships.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "DC, NYC usher in the holidays with tree-lighting ceremonies",
@@ -278,8 +289,8 @@
       "published": "2026-12-03T17:30:47+00:00",
       "summary": "Hundreds of people gathered to watch Wednesday’s Christmas tree lighting ceremony at the U.S. Capitol in Washington, D.C. It will be lit from dusk until 11 p.m. each evening through early January.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "John Wayne's name removed from California airport over Hollywood star's past comments",
@@ -315,17 +326,6 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "Heavy rains lead to flooding, debris flows in Southern California",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=rWxk2roJDo4",
-      "published": "2026-12-02T16:10:42+00:00",
-      "summary": "Areas of Southern California remain under flood watches and warnings following yesterday’s storms that triggered widespread flooding and mudslides.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
       "title": "Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes",
       "source": "Digital Foundry",
       "category": "Games / hardware",
@@ -344,8 +344,8 @@
       "published": "2026-12-03T17:00:03+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "No, Grand Theft Auto 6 Hasn't Been Downgraded - We Tested It",
@@ -399,7 +399,7 @@
       "published": "2026-12-04T02:04:15+00:00",
       "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10,
+      "score": 9,
       "verdict": "Watch it"
     },
     {
@@ -592,6 +592,28 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=mJHhUkArDAQ",
+      "published": "2026-12-04T12:00:00+00:00",
+      "summary": "Is the love we carry enough to begin again? Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Turn of Fate | Official Teaser | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=GJSG6BbZ_3I",
+      "published": "2026-12-04T11:00:00+00:00",
+      "summary": "When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Kennedy | First Look | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -599,7 +621,7 @@
       "published": "2026-12-03T18:00:00+00:00",
       "summary": "Meet the Kennedys. The new series about the most iconic dynasty in modern history, one that helped create the world we live in today, arrives on Netflix March 25. Watch on Netflix: https://www.netflix.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -836,7 +858,7 @@
   "stats": {
     "mainCount": 13,
     "youtubeCount": 31,
-    "trailerCount": 22,
-    "sourceCount": 20
+    "trailerCount": 24,
+    "sourceCount": 22
   }
 }
