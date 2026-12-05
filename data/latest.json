@@ -1,60 +1,100 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-04T14:00:01.624783Z",
-  "generatedAtDisplay": "2026-12-04 09:00 AM EST",
+  "generatedAt": "2026-12-05T05:00:01.819968Z",
+  "generatedAtDisplay": "2026-12-05 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, CS education / AI policy, Games / criticism. The strongest items in this run are DoorDash systems were hacked using ‘automated AI tools’, Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom, and UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children.",
+  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Chamberlain is giving itself a permanent license to your data and may use it to train AI, Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life, and Nvidia's Huang said 'I do not recall' 138 times when questioned by the House.",
   "mainItems": [
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
       "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "published": "2026-12-04T13:57:34+00:00",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "published": "2026-12-05T03:41:46+00:00",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes…",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom",
+      "title": "Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life",
       "source": "The 74",
       "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/hope-is-a-skill-that-young-people-can-learn-even-inside-the-classroom/",
-      "published": "2026-12-04T13:30:00+00:00",
-      "summary": "Ask American students about their futures and most sound confident. In the 2026 Voices of Gen Z study, released in late August by Gallup and the Walton Family Foundation, 80% of K-12 students said they have a great future ahead of them.",
+      "url": "https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/",
+      "published": "2026-12-04T17:30:00+00:00",
+      "summary": "As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
       "score": 10
     },
     {
-      "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "published": "2026-12-05T03:49:54+00:00",
+      "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 9
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "published": "2026-12-04T22:57:28+00:00",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "Ars Technica",
+      "category": "Democracy / anti-fascism",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published": "2026-12-04T20:37:49+00:00",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 9
+    },
+    {
+      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
       "source": "Eurogamer",
       "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
-      "published": "2026-12-04T12:03:50+00:00",
-      "summary": "The campaign against loot boxes is gathering momentum, it seems.",
+      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "published": "2026-12-04T20:08:50+00:00",
+      "summary": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
+      "score": 9
     },
     {
-      "title": "Computer Science Teachers Association Announces 2027 IMPACT Fellowship Cohort",
-      "source": "CSTA",
+      "title": "Missouri Moves Ahead With A-F School Grades Despite Educator Pushback",
+      "source": "The 74",
       "category": "Education / pedagogy",
-      "url": "https://csteachers.org/computer-science-teachers-association-announces-2027-impact-fellowship-cohort/",
-      "published": "2026-12-04T12:00:00+00:00",
-      "summary": "15 PreK–12 Educators Selected to Create IMPACT in CS Education The Computer Science Teachers Association (CSTA) is excited to announce...",
+      "url": "https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/",
+      "published": "2026-12-04T19:30:00+00:00",
+      "summary": "Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Department of Elementary and Secondary Education.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
+      "score": 9
     },
     {
-      "title": "Googlebooks now let you remap Caps Lock",
+      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "published": "2026-12-04T19:12:30+00:00",
+      "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
       "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-      "published": "2026-12-04T11:02:49+00:00",
-      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T18:45:03+00:00",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
     },
     {
       "title": "AI agents can save you money — but this is what you have to give up",
@@ -64,37 +104,17 @@
       "published": "2026-12-04T10:00:00+00:00",
       "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
       "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 10
-    },
-    {
-      "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
-      "published": "2026-12-04T09:42:10+00:00",
-      "summary": "The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 10
-    },
-    {
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "published": "2026-12-03T21:59:43+00:00",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "source": "MIT Technology Review",
-      "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "published": "2026-12-04T13:10:00+00:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
+    },
+    {
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "published": "2026-12-04T17:42:40+00:00",
+      "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
     },
     {
       "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion",
@@ -107,34 +127,14 @@
       "score": 8
     },
     {
-      "title": "The (Un)Talented Jensen Huang",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/jensen-huang-senate-testimony/",
-      "published": "2026-12-04T10:00:00+00:00",
-      "summary": "Joan Walsh Nvidia’s reinstated CEO tried to spin and charm the Senate Banking Committee. But it didn’t even work with most Republicans. The post The (Un)Talented Jensen Huang appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 8
-    },
-    {
-      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-      "published": "2026-12-04T10:58:32+00:00",
-      "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Gremlins: Mogwai, Mayhem, and a Modern Morality Tale",
+      "title": "An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds",
       "source": "Reactor",
       "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/gremlins-mogwai-mayhem-and-a-modern-morality-tale/",
-      "published": "2026-12-03T18:27:56+00:00",
-      "summary": "Director Joe Dante gleefully unleashes monsters on idyllic small-town America. The post Gremlins : Mogwai, Mayhem, and a Modern Morality Tale appeared first on Reactor .",
+      "url": "https://reactormag.com/the-extra-annie-neugebauer-adaptation/",
+      "published": "2026-12-04T20:54:47+00:00",
+      "summary": "Never wander into the woods with strangers!!! The post An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 7
+      "score": 6
     }
   ],
   "youtube": [
@@ -161,6 +161,17 @@
       "verdict": "Worth watching"
     },
     {
+      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE",
+      "published": "2026-12-04T15:00:05+00:00",
+      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
       "title": "The Math that Protects Your Data - Computerphile",
       "source": "Computerphile",
       "category": "Science / computing",
@@ -168,8 +179,8 @@
       "published": "2026-12-04T13:00:12+00:00",
       "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
@@ -179,8 +190,8 @@
       "published": "2026-12-03T14:38:22+00:00",
       "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
@@ -194,13 +205,13 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Bank Encryption is Not Broken! - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
-      "published": "2026-12-01T16:37:34+00:00",
-      "summary": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: https://github.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "title": "Etiquette Expert Fact Checks AI Slop",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=XVKQ_jcAY_M",
+      "published": "2026-12-04T17:00:07+00:00",
+      "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
     },
@@ -212,8 +223,8 @@
       "published": "2026-12-03T19:00:04+00:00",
       "summary": "Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his most searched questions on Google.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "UK Prime Minister Andy Burnham Answers The Web’s Most Searched Questions",
@@ -223,8 +234,8 @@
       "published": "2026-12-03T17:00:07+00:00",
       "summary": "Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his most searched questions on Google.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Don't Make Pour Decisions This Christmas",
@@ -238,15 +249,37 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Etiquette Expert Answers Holiday Etiquette Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=2QGqWdcGRQE",
-      "published": "2026-12-01T17:01:04+00:00",
-      "summary": "Etiquette coach William Hanson joins WIRED to answer the internet’s burning questions about holiday etiquette.",
+      "title": "Nolan Wells’ parents press for federal investigation into their son’s death",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=SKb0-nAhPgY",
+      "published": "2026-12-04T22:10:12+00:00",
+      "summary": "Nearly five months after 18-year-old Nolan Wells died under mysterious circumstances off the coast of Mississippi, his parents are still trying to figure out what happened.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Trump administration proposes expensive new school lunch rules",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=9fG9_6DCocg",
+      "published": "2026-12-04T17:40:23+00:00",
+      "summary": "The Trump administration has unveiled new nutrition rules for school meals — changes the USDA estimates will add $8 billion in costs to school meals program over 5 years.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
+    },
+    {
+      "title": "Nvidia’s CEO Jensen Huang faces ‘blistering’ questions in Senate hearing",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=rbi0z5enxLA",
+      "published": "2026-12-04T16:48:20+00:00",
+      "summary": "Nvidia CEO Jensen Huang faced “blistering” questions in a public appearance before Republican and Democratic members of the Senate Banking Committee on Thursday.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border",
@@ -256,8 +289,8 @@
       "published": "2026-12-04T12:30:26+00:00",
       "summary": "A Starbucks recently opened at an observatory in South Korea, despite being within range of North Korea’s missiles and artillery. Reporter: Anthony Kuhn/NPR Producer: Keren Carrión/NPR",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Nolan Wells’ parents are seeking answers from the U.S. government about their son's death",
@@ -293,37 +326,26 @@
       "verdict": "Summary is enough"
     },
     {
-      "title": "John Wayne's name removed from California airport over Hollywood star's past comments",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=B6mh1wAYwTI",
-      "published": "2026-12-02T22:00:34+00:00",
-      "summary": "Supervisors in Orange County, Calif.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "What Should We Expect From Next-Gen Remasters/Remakes?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=WAHGQdymAE4",
+      "published": "2026-12-04T18:00:12+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
       "score": 7,
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Pedro Pascal on the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!”",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=r1uEPV0cL4Y",
-      "published": "2026-12-02T20:00:39+00:00",
-      "summary": "Pedro Pascal tells NPR’s Leila Fadel how the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” gives him hope in a divided time.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "U.S. population likely to drop this year for the first time in the nation’s history",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=K7hJi6U_XIQ",
-      "published": "2026-12-02T17:35:36+00:00",
-      "summary": "The U.S. population is likely to drop slightly this year for the first time in at least a century. The shift comes as the Trump administration ramps up pressure on foreign residents, including many who live in the U.S. legally.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "title": "What If Project Helix Only Runs PC Xbox Store/Play Anywhere Games?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=lUsBou8fMiY",
+      "published": "2026-12-04T17:00:35+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes",
@@ -333,8 +355,8 @@
       "published": "2026-12-03T17:00:35+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Jensen Returns To Nvidia - So Why Don't We Feel Good About It?",
@@ -370,26 +392,26 @@
       "verdict": "Summary is enough"
     },
     {
-      "title": "Will \"The Power Of The Cloud\" Extend This Console Generation?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=ZE0WxbS1G5E",
-      "published": "2026-12-01T18:00:05+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/T0FpqWP4bZ8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "Sekiro Boss Rush Challenge | JM8 vs KC",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=wjrXc6-D6MA",
+      "published": "2026-12-04T23:32:11+00:00",
+      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10,
+      "verdict": "Watch it"
     },
     {
-      "title": "GTA 6 \"Plays Best On PS5\" According To Sony, But Does It?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=YUykCK-TjO0",
-      "published": "2026-12-01T17:00:12+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "Valve Won’t Admit AI Slop Cancelled Steam Next Fest | Unpacked",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=AF3YjpnbPgM",
+      "published": "2026-12-04T16:00:25+00:00",
+      "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast",
@@ -399,8 +421,8 @@
       "published": "2026-12-04T02:04:15+00:00",
       "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "PAX Unplugged Is Tomorrow! It’s a Chill Q&A Stream Today | RPG Help Desk",
@@ -409,17 +431,6 @@
       "url": "https://www.youtube.com/watch?v=F1L3bxM6gkA",
       "published": "2026-12-03T23:52:35+00:00",
       "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Sekiro Boss Rush Challenge | JM8 vs KC",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=wjrXc6-D6MA",
-      "published": "2026-12-03T19:12:23+00:00",
-      "summary": "Come watch as JM8 and KC go head-to-head in a Sekiro: Shadows Die Twice boss rush challenge. If you dig our event streams, consider supporting Second Wind on Patreon -- https://www.patreon.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8,
       "verdict": "Worth watching"
@@ -467,20 +478,20 @@
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8,
       "verdict": "Worth watching"
-    },
-    {
-      "title": "You Can See Everything, But You Probably Won’t | The Backdrop",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=x4jZHetCTdc",
-      "published": "2026-12-01T16:00:32+00:00",
-      "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries. https://store.steampowered.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6,
-      "verdict": "Summary is enough"
     }
   ],
   "trailers": [
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse - Location Found",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
+      "published": "2026-12-04T21:06:50+00:00",
+      "summary": "Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
     {
       "title": "JUMANJI: OPEN WORLD - One Last Adventure",
       "source": "Sony Pictures Entertainment",
@@ -526,39 +537,6 @@
       "verdict": "Looks promising"
     },
     {
-      "title": "NEW GROUP | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=dhezj9Mjccw",
-      "published": "2026-11-13T17:02:18+00:00",
-      "summary": "A student appears on the playground, crawling on all fours. Days later, others join, forming a human pyramid. It marks the start of a bizarre phenomenon that spreads across the community. NEW GROUP drops November 6 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Tinsman Road | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=wh0bX4gb5rE",
-      "published": "2026-11-13T17:01:58+00:00",
-      "summary": "In the dark backwoods of New Jersey, a young man navigates the serpentine mystery surrounding his long-missing sister and their family home. TINSMAN ROAD premieres November 13 on Shudder. #Shudder #TinsmanRoad Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "New Group Trailer | J-Horror | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ZIz9Q3eACdY",
-      "published": "2026-11-13T17:00:13+00:00",
-      "summary": "A bizarre new obsession is sweeping through a Japanese high school, and participation is quickly becoming non-negotiable. From the director of Best Wishes to All, NEW GROUP is streaming now on Shudder. #Shudder Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
       "title": "RIVER | Official Trailer 2",
       "source": "Blumhouse",
       "category": "Film / trailer",
@@ -566,7 +544,7 @@
       "published": "2026-12-03T16:00:39+00:00",
       "summary": "Into the water, one way or another.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -592,6 +570,28 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Ray Gunn | 7 Minute Sneak Peek | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=9MQqV1q2X6o",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "RAY GUNN is now playing in select theaters and select 70mm showings. Check out the first 7 minutes of the film from Brad Bird, the Academy Award winning director of The Incredibles and Ratatouille. RAY GUNN comes to Netflix on December 18.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Twin | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=OCdw-QVXUbU",
+      "published": "2026-12-04T14:00:00+00:00",
+      "summary": "Suffocating in a loveless marriage to Adam (Jamie Dornan), Nicola’s (Mackenzie Davis) life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee (also Jamie Dornan) comes crashing back into her life, and their tangled…",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -599,7 +599,7 @@
       "published": "2026-12-04T12:00:00+00:00",
       "summary": "Is the love we carry enough to begin again? Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -610,7 +610,7 @@
       "published": "2026-12-04T11:00:00+00:00",
       "summary": "When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -691,59 +691,26 @@
       "verdict": "Looks promising"
     },
     {
-      "title": "Old Dog, New Tricks: Season 2 | Official Trailer | Netflix",
-      "source": "Netflix",
+      "title": "Probably the worst time to have bewitched him, body and soul. #SlowHorses — Now Streaming",
+      "source": "Apple TV",
       "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=ohRlqzISsqs",
-      "published": "2026-12-02T11:00:00+00:00",
-      "summary": "‘Old Dog, New Tricks’ returns with a new season on January 1, exclusively on Netflix. Watch the official trailer featuring Luis Zahera, Lucía Caraballo, and Álvaro Mel.",
+      "url": "https://www.youtube.com/watch?v=GU_Kbw26Nj8",
+      "published": "2026-12-04T22:59:59+00:00",
+      "summary": "This darkly funny espionage drama follows a team of British intelligence agents led by the notorious Jackson Lamb (Sir Gary Oldman). Slow Horses Season 6 is now streaming on Apple TV. https://apple.co/slowhorses Next time, pick up.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 10,
       "verdict": "Looks promising"
     },
     {
-      "title": "Druski Collecting & Praising with a full choir in NYC 🙏",
-      "source": "Netflix",
+      "title": "Heated Rivalry Season 1 Blooper Reel",
+      "source": "HBO Max",
       "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=BcHZyExiuwM",
-      "published": "2026-12-01T21:30:39+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "url": "https://www.youtube.com/watch?v=CfBOdVEquco",
+      "published": "2026-12-02T21:00:46+00:00",
+      "summary": "No one was run over in the making of this blooper reel. #HeatedRivalry",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "New for December 2026 | Bad Monkey, Timberlake & More | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=jhkd2RRqQ_8",
-      "published": "2026-12-01T17:59:46+00:00",
-      "summary": "End the year on a high note. Featured titles: Bad Monkey - December 2 Timberlake - December 11 Formula 1 MLS Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Studio — Season 2 Official Teaser | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=1KooqnG5C00",
-      "published": "2026-12-01T13:59:46+00:00",
-      "summary": "The Studio returns for season two with Seth Rogen as Matt Remick, a Hollywood studio chief trying to make great movies. Catch up on season one on Apple TV. https://apple.co/_TheStudio Season 2 premieres March 17 on Apple TV.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The cast of Where’s Wanda? take a stab at drawing the Nuppelwocken from memory. #AppleTV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=JYOGUiviD30",
-      "published": "2026-11-30T19:07:09+00:00",
-      "summary": "Normalcy is short-lived when Wanda is caught red-handed standing over a dead body. The Klatts must confront secrets in their town to prove her innocence. https://apple.co/WheresWanda Subscribe to Apple TV’s YouTube channel: https://apple.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
+      "score": 6,
+      "verdict": "Optional"
     }
   ],
   "recommendations": {
@@ -858,7 +825,7 @@
   "stats": {
     "mainCount": 13,
     "youtubeCount": 31,
-    "trailerCount": 24,
-    "sourceCount": 22
+    "trailerCount": 21,
+    "sourceCount": 21
   }
 }

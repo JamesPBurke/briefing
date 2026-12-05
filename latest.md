@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-04T14:00:01.624783Z
+Generated: 2026-12-05T05:00:01.819968Z
 
-Today's sweep leans toward Democracy / press freedom, CS education / AI policy, Games / criticism. The strongest items in this run are DoorDash systems were hacked using ‘automated AI tools’, Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom, and UK government: games industry "must strengthen protections around loot boxes" because it's not been protecting children.
+Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Chamberlain is giving itself a permanent license to your data and may use it to train AI, Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life, and Nvidia's Huang said 'I do not recall' 138 times when questioned by the House.
 
 ## Briefing
 
@@ -33,52 +33,88 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. DoorDash systems were hacked using ‘automated AI tools’ [10/10]
+### 1. Chamberlain is giving itself a permanent license to your data and may use it to train AI [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.
+Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes…
 
-Link: https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+Link: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
 
-### 2. Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom [10/10]
+### 2. Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life [10/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
 
-Ask American students about their futures and most sound confident. In the 2026 Voices of Gen Z study, released in late August by Gallup and the Walton Family Foundation, 80% of K-12 students said they have a great future ahead of them.
+As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.
 
-Link: https://www.the74million.org/article/hope-is-a-skill-that-young-people-can-learn-even-inside-the-classroom/
+Link: https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/
 
-### 3. UK government: games industry "must strengthen protections around loot boxes" because it's not been protecting children [10/10]
+### 3. Nvidia's Huang said 'I do not recall' 138 times when questioned by the House [9/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.
+
+Link: https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony
+
+### 4. TSMC breaks ground on fifth Arizona chipmaking plant [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.
+
+Link: https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+
+### 5. Robo-soldier startup imploding after co-founder firing, missed payrolls [9/10]
+**Source:** Ars Technica  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”
+
+Link: https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
+
+### 6. Crusader Kings 3 game director admits he used AI to help write new scenes that "did not meet our quality standards" [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-The campaign against loot boxes is gathering momentum, it seems.
+Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase.
 
-Link: https://www.eurogamer.net/uk-government-loot-boxes-report
+Link: https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes
 
-### 4. Computer Science Teachers Association Announces 2027 IMPACT Fellowship Cohort [10/10]
-**Source:** CSTA  
+### 7. Missouri Moves Ahead With A-F School Grades Despite Educator Pushback [9/10]
+**Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-15 PreK–12 Educators Selected to Create IMPACT in CS Education The Computer Science Teachers Association (CSTA) is excited to announce...
+Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Department of Elementary and Secondary Education.
 
-Link: https://csteachers.org/computer-science-teachers-association-announces-2027-impact-fellowship-cohort/
+Link: https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/
 
-### 5. Googlebooks now let you remap Caps Lock [10/10]
+### 8. GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City [9/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity.
+
+Link: https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame
+
+### 9. Trump is flip-flopping on Jensen Huang — or is he? [9/10]
 **Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts.
+President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.
 
-Link: https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping
+Link: https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
 
-### 6. AI agents can save you money — but this is what you have to give up [10/10]
+### 10. AI agents can save you money — but this is what you have to give up [9/10]
 **Source:** NPR Tech  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
@@ -87,34 +123,16 @@ Getting the most out of agents requires handing over more privacy to tech compan
 
 Link: https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping
 
-### 7. NSA says AI labs have discovered vulnerabilities in encryption tools [10/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 11. FBI interviews former USAID officials about documents newly posted on agency website [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
 
-The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.
+The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.
 
-Link: https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools
+Link: https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization
 
-### 8. 9 big moments from Jensen Huang’s hearing [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China.
-
-Link: https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments
-
-### 9. The Download: Air-breathing satellites and AI’s drug industry takeover [9/10]
-**Source:** MIT Technology Review  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
-
-Link: https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
-
-### 10. The U.S. Government Wants to Mine the Moon and Make $300 Billion [8/10]
+### 12. The U.S. Government Wants to Mine the Moon and Make $300 Billion [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -123,32 +141,14 @@ A new government report said that the ‘lunar economy’ could generate hundred
 
 Link: https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/
 
-### 11. The (Un)Talented Jensen Huang [8/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Joan Walsh Nvidia’s reinstated CEO tried to spin and charm the Senate Banking Committee. But it didn’t even work with most Republicans. The post The (Un)Talented Jensen Huang appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/jensen-huang-senate-testimony/
-
-### 12. Frozen bits of bats could harbor hints about the next spillover virus [7/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?
-
-Link: https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen
-
-### 13. Gremlins: Mogwai, Mayhem, and a Modern Morality Tale [7/10]
+### 13. An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds [6/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-Director Joe Dante gleefully unleashes monsters on idyllic small-town America. The post Gremlins : Mogwai, Mayhem, and a Modern Morality Tale appeared first on Reactor .
+Never wander into the woods with strangers!!! The post An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds appeared first on Reactor .
 
-Link: https://reactormag.com/gremlins-mogwai-mayhem-and-a-modern-morality-tale/
+Link: https://reactormag.com/the-extra-annie-neugebauer-adaptation/
 
 ## YouTube
 
@@ -170,18 +170,27 @@ Link: https://www.youtube.com/watch?v=rQktQuQajV0
 
 Link: https://www.youtube.com/watch?v=qDpU-JsDfz4
 
-### The Math that Protects Your Data - Computerphile [7/10]
+### AI Math Proofs, The Factorization Analogy- Computerphile [8/10]
 **Creator:** Computerphile  
-**Verdict:** Probably worth watching  
+**Verdict:** Worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=lu3m3ROlnfE
+
+### The Math that Protects Your Data - Computerphile [6/10]
+**Creator:** Computerphile  
+**Verdict:** Summary is enough  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
 
 Link: https://www.youtube.com/watch?v=2EJh6l_JXss
 
-### This is Why Your Bank Security is Just Fine (for now!) - Computerphile [8/10]
+### This is Why Your Bank Security is Just Fine (for now!) - Computerphile [7/10]
 **Creator:** Computerphile  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
@@ -197,27 +206,27 @@ With AI math proofs and discoveries never out of the news, we discuss what it ac
 
 Link: https://www.youtube.com/watch?v=2xupbb_ULxg
 
-### Bank Encryption is Not Broken! - Computerphile [8/10]
-**Creator:** Computerphile  
-**Verdict:** Worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: https://github.
-
-Link: https://www.youtube.com/watch?v=1rQEGKjcVEM
-
-### Where Is Andy Burnham's Accent From? [8/10]
+### Etiquette Expert Fact Checks AI Slop [8/10]
 **Creator:** WIRED  
 **Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.
+
+Link: https://www.youtube.com/watch?v=XVKQ_jcAY_M
+
+### Where Is Andy Burnham's Accent From? [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his most searched questions on Google.
 
 Link: https://www.youtube.com/watch?v=IYNwMQRyUyY
 
-### UK Prime Minister Andy Burnham Answers The Web’s Most Searched Questions [8/10]
+### UK Prime Minister Andy Burnham Answers The Web’s Most Searched Questions [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his most searched questions on Google.
@@ -233,18 +242,36 @@ Etiquette coach William Hanson joins WIRED to answer the internet’s burning qu
 
 Link: https://www.youtube.com/watch?v=T_Avoj6c_EU
 
-### Etiquette Expert Answers Holiday Etiquette Questions [8/10]
-**Creator:** WIRED  
+### Nolan Wells’ parents press for federal investigation into their son’s death [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Nearly five months after 18-year-old Nolan Wells died under mysterious circumstances off the coast of Mississippi, his parents are still trying to figure out what happened.
+
+Link: https://www.youtube.com/watch?v=SKb0-nAhPgY
+
+### Trump administration proposes expensive new school lunch rules [8/10]
+**Creator:** NPR  
 **Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Etiquette coach William Hanson joins WIRED to answer the internet’s burning questions about holiday etiquette.
+The Trump administration has unveiled new nutrition rules for school meals — changes the USDA estimates will add $8 billion in costs to school meals program over 5 years.
 
-Link: https://www.youtube.com/watch?v=2QGqWdcGRQE
+Link: https://www.youtube.com/watch?v=9fG9_6DCocg
 
-### A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border [7/10]
+### Nvidia’s CEO Jensen Huang faces ‘blistering’ questions in Senate hearing [9/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Nvidia CEO Jensen Huang faced “blistering” questions in a public appearance before Republican and Democratic members of the Senate Banking Committee on Thursday.
+
+Link: https://www.youtube.com/watch?v=rbi0z5enxLA
+
+### A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border [6/10]
+**Creator:** NPR  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 A Starbucks recently opened at an observatory in South Korea, despite being within range of North Korea’s missiles and artillery. Reporter: Anthony Kuhn/NPR Producer: Keren Carrión/NPR
@@ -278,36 +305,27 @@ Hundreds of people gathered to watch Wednesday’s Christmas tree lighting cerem
 
 Link: https://www.youtube.com/watch?v=L-1XDSJWyyY
 
-### John Wayne's name removed from California airport over Hollywood star's past comments [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Supervisors in Orange County, Calif.
-
-Link: https://www.youtube.com/watch?v=B6mh1wAYwTI
-
-### Pedro Pascal on the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Pedro Pascal tells NPR’s Leila Fadel how the “subtle humanity” that went into making Tony Gilroy’s “Behemoth!” gives him hope in a divided time.
-
-Link: https://www.youtube.com/watch?v=r1uEPV0cL4Y
-
-### U.S. population likely to drop this year for the first time in the nation’s history [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-The U.S. population is likely to drop slightly this year for the first time in at least a century. The shift comes as the Trump administration ramps up pressure on foreign residents, including many who live in the U.S. legally.
-
-Link: https://www.youtube.com/watch?v=K7hJi6U_XIQ
-
-### Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes [7/10]
+### What Should We Expect From Next-Gen Remasters/Remakes? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=WAHGQdymAE4
+
+### What If Project Helix Only Runs PC Xbox Store/Play Anywhere Games? [9/10]
+**Creator:** Digital Foundry  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=lUsBou8fMiY
+
+### Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -341,50 +359,41 @@ Link: https://www.youtube.com/watch?v=WgGZzhT6Rj0
 
 Link: https://www.youtube.com/watch?v=jJvAvbrrCwQ
 
-### Will "The Power Of The Cloud" Extend This Console Generation? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/T0FpqWP4bZ8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=ZE0WxbS1G5E
-
-### GTA 6 "Plays Best On PS5" According To Sony, But Does It? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=YUykCK-TjO0
-
-### Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast [9/10]
+### Sekiro Boss Rush Challenge | JM8 vs KC [10/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
+
+Link: https://www.youtube.com/watch?v=wjrXc6-D6MA
+
+### Valve Won’t Admit AI Slop Cancelled Steam Next Fest | Unpacked [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
+
+Link: https://www.youtube.com/watch?v=AF3YjpnbPgM
+
+### Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
 
 Link: https://www.youtube.com/watch?v=qYmyACmgOpU
 
-### PAX Unplugged Is Tomorrow! It’s a Chill Q&A Stream Today | RPG Help Desk [9/10]
+### PAX Unplugged Is Tomorrow! It’s a Chill Q&A Stream Today | RPG Help Desk [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
 
 Link: https://www.youtube.com/watch?v=F1L3bxM6gkA
-
-### Sekiro Boss Rush Challenge | JM8 vs KC [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Come watch as JM8 and KC go head-to-head in a Sekiro: Shadows Die Twice boss rush challenge. If you dig our event streams, consider supporting Second Wind on Patreon -- https://www.patreon.
-
-Link: https://www.youtube.com/watch?v=wjrXc6-D6MA
 
 ### For the Love of God, Give Your Franchise an Identity | Semi-Ramblomatic [7/10]
 **Creator:** Second Wind  
@@ -422,15 +431,6 @@ This video is brought to you by Level One Game Shop, Kansas City's most magnific
 
 Link: https://www.youtube.com/watch?v=dwiYJIzcErc
 
-### You Can See Everything, But You Probably Won’t | The Backdrop [6/10]
-**Creator:** Second Wind  
-**Verdict:** Summary is enough  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries. https://store.steampowered.
-
-Link: https://www.youtube.com/watch?v=x4jZHetCTdc
-
 ## Entertainment Recommendations
 
 ### Newer shows that look like a fit
@@ -459,6 +459,15 @@ Link: https://www.youtube.com/watch?v=x4jZHetCTdc
 - **Somebody Somewhere** — A warmer character-driven recommendation if the shared overlap leans more Bear / Good Place than pure detective work.
 
 ## Trailers / Previews
+
+### Spider-Man: Beyond the Spider-Verse - Location Found [8/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.
+
+Link: https://www.youtube.com/watch?v=ngJNVurxa7Y
 
 ### JUMANJI: OPEN WORLD - One Last Adventure [8/10]
 **Source:** Sony Pictures Entertainment  
@@ -496,34 +505,7 @@ A 16-year-old emo teen's vampire fantasies take a bloody turn when she encounter
 
 Link: https://www.youtube.com/watch?v=jtjDrAt270c
 
-### NEW GROUP | Official Trailer | Shudder [9/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A student appears on the playground, crawling on all fours. Days later, others join, forming a human pyramid. It marks the start of a bizarre phenomenon that spreads across the community. NEW GROUP drops November 6 on Shudder.
-
-Link: https://www.youtube.com/watch?v=dhezj9Mjccw
-
-### Tinsman Road | Official Trailer | Shudder [9/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-In the dark backwoods of New Jersey, a young man navigates the serpentine mystery surrounding his long-missing sister and their family home. TINSMAN ROAD premieres November 13 on Shudder. #Shudder #TinsmanRoad Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=wh0bX4gb5rE
-
-### New Group Trailer | J-Horror | Shudder [10/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A bizarre new obsession is sweeping through a Japanese high school, and participation is quickly becoming non-negotiable. From the director of Best Wishes to All, NEW GROUP is streaming now on Shudder. #Shudder Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=ZIz9Q3eACdY
-
-### RIVER | Official Trailer 2 [10/10]
+### RIVER | Official Trailer 2 [9/10]
 **Source:** Blumhouse  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
@@ -550,7 +532,25 @@ Do not store your purse with organic material. Watch Bruiser take on her heavies
 
 Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
-### Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix [10/10]
+### Ray Gunn | 7 Minute Sneak Peek | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+RAY GUNN is now playing in select theaters and select 70mm showings. Check out the first 7 minutes of the film from Brad Bird, the Academy Award winning director of The Incredibles and Ratatouille. RAY GUNN comes to Netflix on December 18.
+
+Link: https://www.youtube.com/watch?v=9MQqV1q2X6o
+
+### The Twin | Official Trailer | Netflix [9/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Suffocating in a loveless marriage to Adam (Jamie Dornan), Nicola’s (Mackenzie Davis) life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee (also Jamie Dornan) comes crashing back into her life, and their tangled…
+
+Link: https://www.youtube.com/watch?v=OCdw-QVXUbU
+
+### Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -559,7 +559,7 @@ Is the love we carry enough to begin again? Across three generations and three c
 
 Link: https://www.youtube.com/watch?v=mJHhUkArDAQ
 
-### Turn of Fate | Official Teaser | Netflix [10/10]
+### Turn of Fate | Official Teaser | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -631,47 +631,20 @@ This brand-new anime series is an adaptation of "ONE PIECE," the globally popula
 
 Link: https://www.youtube.com/watch?v=Dh8wBxUv3Is
 
-### Old Dog, New Tricks: Season 2 | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-‘Old Dog, New Tricks’ returns with a new season on January 1, exclusively on Netflix. Watch the official trailer featuring Luis Zahera, Lucía Caraballo, and Álvaro Mel.
-
-Link: https://www.youtube.com/watch?v=ohRlqzISsqs
-
-### Druski Collecting & Praising with a full choir in NYC 🙏 [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=BcHZyExiuwM
-
-### New for December 2026 | Bad Monkey, Timberlake & More | Apple TV [9/10]
+### Probably the worst time to have bewitched him, body and soul. #SlowHorses — Now Streaming [10/10]
 **Source:** Apple TV  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
 
-End the year on a high note. Featured titles: Bad Monkey - December 2 Timberlake - December 11 Formula 1 MLS Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.
+This darkly funny espionage drama follows a team of British intelligence agents led by the notorious Jackson Lamb (Sir Gary Oldman). Slow Horses Season 6 is now streaming on Apple TV. https://apple.co/slowhorses Next time, pick up.
 
-Link: https://www.youtube.com/watch?v=jhkd2RRqQ_8
+Link: https://www.youtube.com/watch?v=GU_Kbw26Nj8
 
-### The Studio — Season 2 Official Teaser | Apple TV [9/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
+### Heated Rivalry Season 1 Blooper Reel [6/10]
+**Source:** HBO Max  
+**Verdict:** Optional  
 **Why it matters:** Relevant to your current interest graph.
 
-The Studio returns for season two with Seth Rogen as Matt Remick, a Hollywood studio chief trying to make great movies. Catch up on season one on Apple TV. https://apple.co/_TheStudio Season 2 premieres March 17 on Apple TV.
+No one was run over in the making of this blooper reel. #HeatedRivalry
 
-Link: https://www.youtube.com/watch?v=1KooqnG5C00
-
-### The cast of Where’s Wanda? take a stab at drawing the Nuppelwocken from memory. #AppleTV [9/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Normalcy is short-lived when Wanda is caught red-handed standing over a dead body. The Klatts must confront secrets in their town to prove her innocence. https://apple.co/WheresWanda Subscribe to Apple TV’s YouTube channel: https://apple.
-
-Link: https://www.youtube.com/watch?v=JYOGUiviD30
+Link: https://www.youtube.com/watch?v=CfBOdVEquco
