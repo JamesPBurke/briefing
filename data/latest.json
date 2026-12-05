@@ -1,30 +1,70 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-05T05:00:01.819968Z",
-  "generatedAtDisplay": "2026-12-05 12:00 AM EST",
+  "generatedAt": "2026-12-05T14:00:02.777539Z",
+  "generatedAtDisplay": "2026-12-05 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Chamberlain is giving itself a permanent license to your data and may use it to train AI, Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life, and Nvidia's Huang said 'I do not recall' 138 times when questioned by the House.",
+  "summary": "Today's sweep leans toward Games / criticism, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security, From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues, and Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists.",
   "mainItems": [
+    {
+      "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
+      "published": "2026-12-05T12:40:03+00:00",
+      "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+      "published": "2026-12-05T11:40:40+00:00",
+      "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed…",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+      "published": "2026-12-05T12:00:00+00:00",
+      "summary": "You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
+    {
+      "title": "Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/",
+      "published": "2026-12-05T11:30:00+00:00",
+      "summary": "To support New York City’s literacy instruction overhaul, it takes a village.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 9
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "I’m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
     {
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
       "source": "The Verge",
       "category": "Democracy / press freedom",
       "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "published": "2026-12-05T03:41:46+00:00",
+      "published": "2026-12-05T06:21:39+00:00",
       "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes…",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/",
-      "published": "2026-12-04T17:30:00+00:00",
-      "summary": "As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
@@ -37,14 +77,34 @@
       "score": 9
     },
     {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "published": "2026-12-04T22:57:28+00:00",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "title": "Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/",
+      "published": "2026-12-04T17:30:00+00:00",
+      "summary": "As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
       "score": 9
+    },
+    {
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "published": "2026-12-05T12:00:40+00:00",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
+    },
+    {
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
     },
     {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -54,77 +114,17 @@
       "published": "2026-12-04T20:37:49+00:00",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 9
-    },
-    {
-      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-      "published": "2026-12-04T20:08:50+00:00",
-      "summary": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Missouri Moves Ahead With A-F School Grades Despite Educator Pushback",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/",
-      "published": "2026-12-04T19:30:00+00:00",
-      "summary": "Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Department of Elementary and Secondary Education.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-      "published": "2026-12-04T19:12:30+00:00",
-      "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "published": "2026-12-04T18:45:03+00:00",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "AI agents can save you money — but this is what you have to give up",
-      "source": "NPR Tech",
-      "category": "AI / privacy",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-      "published": "2026-12-04T10:00:00+00:00",
-      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 9
-    },
-    {
-      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-      "published": "2026-12-04T17:42:40+00:00",
-      "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
-      "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
     },
     {
-      "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion",
+      "title": "Behind the Blog: You Can Hear Everything",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/",
-      "published": "2026-12-04T13:57:52+00:00",
-      "summary": "A new government report said that the ‘lunar economy’ could generate hundreds of billions of dollars by 2050.",
+      "url": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
+      "published": "2026-12-04T16:29:13+00:00",
+      "summary": "This week, we discuss bad summaries and worse ads.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
+      "score": 7
     },
     {
       "title": "An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds",
@@ -145,17 +145,6 @@
       "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
       "published": "2026-12-03T09:52:34+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "DeepMind Just Showed Us What AI Was Made For",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-      "published": "2026-12-02T09:36:15+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
@@ -212,8 +201,8 @@
       "published": "2026-12-04T17:00:07+00:00",
       "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Where Is Andy Burnham's Accent From?",
@@ -344,8 +333,8 @@
       "published": "2026-12-04T17:00:35+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes",
@@ -399,7 +388,7 @@
       "published": "2026-12-04T23:32:11+00:00",
       "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10,
+      "score": 9,
       "verdict": "Watch it"
     },
     {
@@ -824,8 +813,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 31,
+    "youtubeCount": 30,
     "trailerCount": 21,
-    "sourceCount": 21
+    "sourceCount": 22
   }
 }

@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-05T05:00:01.819968Z
+Generated: 2026-12-05T14:00:02.777539Z
 
-Today's sweep leans toward AI / computing, Games / criticism, Democracy / press freedom. The strongest items in this run are Chamberlain is giving itself a permanent license to your data and may use it to train AI, Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life, and Nvidia's Huang said 'I do not recall' 138 times when questioned by the House.
+Today's sweep leans toward Games / criticism, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security, From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues, and Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists.
 
 ## Briefing
 
@@ -33,7 +33,52 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Chamberlain is giving itself a permanent license to your data and may use it to train AI [10/10]
+### 1. Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security [10/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.
+
+Link: https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security
+
+### 2. From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+"Next time with our games, when the title or logo shows, we're just gonna have someone say the word," laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed…
+
+Link: https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview
+
+### 3. Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair.
+
+Link: https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists
+
+### 4. Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+To support New York City’s literacy instruction overhaul, it takes a village.
+
+Link: https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/
+
+### 5. What are we all playing this weekend? [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+I’m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more
+
+Link: https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411
+
+### 6. Chamberlain is giving itself a permanent license to your data and may use it to train AI [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,16 +87,7 @@ Chamberlain Group, the company behind the vast majority of garage door openers i
 
 Link: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
 
-### 2. Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.
-
-Link: https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/
-
-### 3. Nvidia's Huang said 'I do not recall' 138 times when questioned by the House [9/10]
+### 7. Nvidia's Huang said 'I do not recall' 138 times when questioned by the House [9/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -60,16 +96,34 @@ U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 1
 
 Link: https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony
 
-### 4. TSMC breaks ground on fifth Arizona chipmaking plant [9/10]
-**Source:** The Verge  
+### 8. Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life [9/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.
+
+Link: https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/
+
+### 9. TikTok pushed looksmaxxing, self-harm videos to fake teen accounts [8/10]
+**Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.
+Researchers say one in four recommended videos violated TikTok's own safety policies.
 
-Link: https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+Link: https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
 
-### 5. Robo-soldier startup imploding after co-founder firing, missed payrolls [9/10]
+### 10. 'This is an emergency.' Cities brace for Medicaid cuts with disaster plans [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+"Incident command" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts.
+
+Link: https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command
+
+### 11. Robo-soldier startup imploding after co-founder firing, missed payrolls [8/10]
 **Source:** Ars Technica  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
@@ -78,68 +132,14 @@ Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster
 
 Link: https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
 
-### 6. Crusader Kings 3 game director admits he used AI to help write new scenes that "did not meet our quality standards" [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase.
-
-Link: https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes
-
-### 7. Missouri Moves Ahead With A-F School Grades Despite Educator Pushback [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Department of Elementary and Secondary Education.
-
-Link: https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/
-
-### 8. GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity.
-
-Link: https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame
-
-### 9. Trump is flip-flopping on Jensen Huang — or is he? [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.
-
-Link: https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
-
-### 10. AI agents can save you money — but this is what you have to give up [9/10]
-**Source:** NPR Tech  
-**Category:** AI / privacy  
-**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
-
-Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.
-
-Link: https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping
-
-### 11. FBI interviews former USAID officials about documents newly posted on agency website [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.
-
-Link: https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization
-
-### 12. The U.S. Government Wants to Mine the Moon and Make $300 Billion [8/10]
+### 12. Behind the Blog: You Can Hear Everything [7/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
 
-A new government report said that the ‘lunar economy’ could generate hundreds of billions of dollars by 2050.
+This week, we discuss bad summaries and worse ads.
 
-Link: https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/
+Link: https://www.404media.co/behind-the-blog-you-can-hear-everything/
 
 ### 13. An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds [6/10]
 **Source:** Reactor  
@@ -160,15 +160,6 @@ Link: https://reactormag.com/the-extra-annie-neugebauer-adaptation/
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.
 
 Link: https://www.youtube.com/watch?v=rQktQuQajV0
-
-### DeepMind Just Showed Us What AI Was Made For [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.
-
-Link: https://www.youtube.com/watch?v=qDpU-JsDfz4
 
 ### AI Math Proofs, The Factorization Analogy- Computerphile [8/10]
 **Creator:** Computerphile  
@@ -206,9 +197,9 @@ With AI math proofs and discoveries never out of the news, we discuss what it ac
 
 Link: https://www.youtube.com/watch?v=2xupbb_ULxg
 
-### Etiquette Expert Fact Checks AI Slop [8/10]
+### Etiquette Expert Fact Checks AI Slop [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.
@@ -314,9 +305,9 @@ Link: https://www.youtube.com/watch?v=L-1XDSJWyyY
 
 Link: https://www.youtube.com/watch?v=WAHGQdymAE4
 
-### What If Project Helix Only Runs PC Xbox Store/Play Anywhere Games? [9/10]
+### What If Project Helix Only Runs PC Xbox Store/Play Anywhere Games? [8/10]
 **Creator:** Digital Foundry  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -359,7 +350,7 @@ Link: https://www.youtube.com/watch?v=WgGZzhT6Rj0
 
 Link: https://www.youtube.com/watch?v=jJvAvbrrCwQ
 
-### Sekiro Boss Rush Challenge | JM8 vs KC [10/10]
+### Sekiro Boss Rush Challenge | JM8 vs KC [9/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
