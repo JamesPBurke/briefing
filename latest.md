@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-05T14:00:02.777539Z
+Generated: 2026-12-06T05:00:02.126025Z
 
-Today's sweep leans toward Games / criticism, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security, From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues, and Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists.
+Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are Brooklyn art space faces backlash after hosting Palantir holiday party, Fortnite launches its ‘next era’ with a new way to play, and OpenAI and Anthropic found ‘weaknesses’ in internet cryptography.
 
 ## Briefing
 
@@ -33,7 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security [10/10]
+### 1. Brooklyn art space faces backlash after hosting Palantir holiday party [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+
+### 2. Fortnite launches its ‘next era’ with a new way to play [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change.
+
+Link: https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
+
+### 3. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+
+### 4. How to train your robot, with Odyssey CEO Oliver Cameron [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.
+
+Link: https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+
+### 5. Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security [10/10]
 **Source:** NPR Tech  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,7 +78,16 @@ NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash 
 
 Link: https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security
 
-### 2. From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues [10/10]
+### 6. Understanding the stakes of Jensen Huang's heated appearance before congress [9/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.
+
+Link: https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress
+
+### 7. From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -51,34 +96,7 @@ Link: https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-b
 
 Link: https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview
 
-### 3. Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair.
-
-Link: https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists
-
-### 4. Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-To support New York City’s literacy instruction overhaul, it takes a village.
-
-Link: https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/
-
-### 5. What are we all playing this weekend? [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-I’m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more
-
-Link: https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411
-
-### 6. Chamberlain is giving itself a permanent license to your data and may use it to train AI [9/10]
+### 8. Chamberlain is giving itself a permanent license to your data and may use it to train AI [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -87,25 +105,25 @@ Chamberlain Group, the company behind the vast majority of garage door openers i
 
 Link: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
 
-### 7. Nvidia's Huang said 'I do not recall' 138 times when questioned by the House [9/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 9. This Animal Can Live Longer Than 1,000 Years, Scientists Discover [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.
+A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.
 
-Link: https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony
+Link: https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/
 
-### 8. Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life [9/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+### 10. Hallmark’s PlayStation ornament is a great console replica for just $20 [8/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision.
+As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95.
 
-Link: https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/
+Link: https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
 
-### 9. TikTok pushed looksmaxxing, self-harm videos to fake teen accounts [8/10]
+### 11. How TikTok turns teenage insecurity into an algorithmic rabbit hole [8/10]
 **Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -114,7 +132,16 @@ Researchers say one in four recommended videos violated TikTok's own safety poli
 
 Link: https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
 
-### 10. 'This is an emergency.' Cities brace for Medicaid cuts with disaster plans [8/10]
+### 12. Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push [8/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+To support New York City’s literacy instruction overhaul, it takes a village.
+
+Link: https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/
+
+### 13. 'This is an emergency.' Cities brace for Medicaid cuts with disaster plans [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
@@ -122,33 +149,6 @@ Link: https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-sel
 "Incident command" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts.
 
 Link: https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command
-
-### 11. Robo-soldier startup imploding after co-founder firing, missed payrolls [8/10]
-**Source:** Ars Technica  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”
-
-Link: https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
-
-### 12. Behind the Blog: You Can Hear Everything [7/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-This week, we discuss bad summaries and worse ads.
-
-Link: https://www.404media.co/behind-the-blog-you-can-hear-everything/
-
-### 13. An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds [6/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-Never wander into the woods with strangers!!! The post An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds appeared first on Reactor .
-
-Link: https://reactormag.com/the-extra-annie-neugebauer-adaptation/
 
 ## YouTube
 
@@ -161,9 +161,18 @@ Link: https://reactormag.com/the-extra-annie-neugebauer-adaptation/
 
 Link: https://www.youtube.com/watch?v=rQktQuQajV0
 
-### AI Math Proofs, The Factorization Analogy- Computerphile [8/10]
+### Quantum Computer Bigger than the Observable Universe? - Computerphile [7/10]
 **Creator:** Computerphile  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=wD6PIkC2mBg
+
+### AI Math Proofs, The Factorization Analogy- Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
@@ -224,18 +233,18 @@ Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his mos
 
 Link: https://www.youtube.com/watch?v=2C3Gg7IBxdg
 
-### Don't Make Pour Decisions This Christmas [7/10]
-**Creator:** WIRED  
+### Pantone’s 2027 color of the year is Aqua Splash [7/10]
+**Creator:** NPR  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Etiquette coach William Hanson joins WIRED to answer the internet’s burning questions about holiday etiquette.
+The Pantone Color Institute has named its 2027 color of the year: “Aqua Splash,” a sea-foam blue-green chosen, the company says, to refresh and revive, to motivate and sharpen focus — and a departure from the company’s neutral tone picks…
 
-Link: https://www.youtube.com/watch?v=T_Avoj6c_EU
+Link: https://www.youtube.com/watch?v=QDASbe82v7Q
 
-### Nolan Wells’ parents press for federal investigation into their son’s death [7/10]
+### Nolan Wells’ parents press for federal investigation into their son’s death [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Nearly five months after 18-year-old Nolan Wells died under mysterious circumstances off the coast of Mississippi, his parents are still trying to figure out what happened.
@@ -251,9 +260,9 @@ The Trump administration has unveiled new nutrition rules for school meals — c
 
 Link: https://www.youtube.com/watch?v=9fG9_6DCocg
 
-### Nvidia’s CEO Jensen Huang faces ‘blistering’ questions in Senate hearing [9/10]
+### Nvidia’s CEO Jensen Huang faces ‘blistering’ questions in Senate hearing [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Nvidia CEO Jensen Huang faced “blistering” questions in a public appearance before Republican and Democratic members of the Senate Banking Committee on Thursday.
@@ -296,9 +305,27 @@ Hundreds of people gathered to watch Wednesday’s Christmas tree lighting cerem
 
 Link: https://www.youtube.com/watch?v=L-1XDSJWyyY
 
-### What Should We Expect From Next-Gen Remasters/Remakes? [7/10]
+### Grand Theft Auto 6 Ray Tracing vs Cyberpunk 2077/Alan Wake 2 Path Tracing - Which Looks Better? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=aSXH-kY6r6c
+
+### CDPR Says The Witcher 4 Will Be As Much Of A Leap As GTA 6 [7/10]
+**Creator:** Digital Foundry  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=EdhbCbJ17b0
+
+### What Should We Expect From Next-Gen Remasters/Remakes? [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -332,36 +359,27 @@ Link: https://www.youtube.com/watch?v=0VXYreqlZg4
 
 Link: https://www.youtube.com/watch?v=GhzDGMpBBwA
 
-### No, Grand Theft Auto 6 Hasn't Been Downgraded - We Tested It [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=WgGZzhT6Rj0
-
-### OneXPlayer 3 Is A Stunning Handheld - With Brutally Good Performance [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=jJvAvbrrCwQ
-
-### Sekiro Boss Rush Challenge | JM8 vs KC [9/10]
+### Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic [9/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Post-Ramblomatic is a Patreon-exclusive for our $3 backers and up, but with Grand Theft Auto 6 being the biggest game of the year, we thought it best to make this one available to everyone! Support us on Patreon: https://www.patreon.
+
+Link: https://www.youtube.com/watch?v=7UspJVEVbNA
+
+### Sekiro Boss Rush Challenge | JM8 vs KC [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
 
 Link: https://www.youtube.com/watch?v=wjrXc6-D6MA
 
-### Valve Won’t Admit AI Slop Cancelled Steam Next Fest | Unpacked [9/10]
+### Valve Won’t Admit AI Slop Cancelled Steam Next Fest | Unpacked [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
@@ -394,33 +412,6 @@ Link: https://www.youtube.com/watch?v=F1L3bxM6gkA
 This video is brought to you by 13Z: The Zodiac Trials, a fast-paced, anime-inspired action roguelike. Go solo or team up with up to three friends to conquer mythological trials and claim the title of the 13th Zodiac. https://store.
 
 Link: https://www.youtube.com/watch?v=hK7repl5138
-
-### Solving Retro Anime Murder Mysteries in Kumitantei: Old-School Slaughter w/ KC, Jess, and Marty [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Kumitantei: Old-School Slaughter, an episodic murder-mystery ADV card-battler inspired by retro anime. Play the first two episodes now on Steam. – https://store.steampowered.
-
-Link: https://www.youtube.com/watch?v=bp8uFvunG6k
-
-### Yahtzee Tries... SCRAPSCRAP and Cranked [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
-
-Link: https://www.youtube.com/watch?v=6QYv8OyCXvQ
-
-### Grand Theft Auto 6 | Fully Ramblomatic [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
-
-Link: https://www.youtube.com/watch?v=dwiYJIzcErc
 
 ## Entertainment Recommendations
 
@@ -513,15 +504,6 @@ Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
 Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
-
-### The Rainmaker S2 | The Bag [7/10]
-**Source:** Blumhouse  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Do not store your purse with organic material. Watch Bruiser take on her heaviest case yet in The Rainmaker Season 2, Fridays at 10 pm ET on @usanetwork
-
-Link: https://www.youtube.com/watch?v=Z23cr_4L340
 
 ### Ray Gunn | 7 Minute Sneak Peek | Netflix [10/10]
 **Source:** Netflix  
