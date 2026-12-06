@@ -1,11 +1,31 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-06T05:00:02.126025Z",
-  "generatedAtDisplay": "2026-12-06 12:00 AM EST",
+  "generatedAt": "2026-12-06T14:00:01.748859Z",
+  "generatedAtDisplay": "2026-12-06 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are Brooklyn art space faces backlash after hosting Palantir holiday party, Fortnite launches its ‘next era’ with a new way to play, and OpenAI and Anthropic found ‘weaknesses’ in internet cryptography.",
+  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Games / criticism. The strongest items in this run are People ask AI chatbots for diet advice. It could be making their eating disorders worse, The Sunday Papers, and Brooklyn art space faces backlash after hosting Palantir holiday party.",
   "mainItems": [
+    {
+      "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
+      "source": "NPR Health",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
+      "published": "2026-12-06T13:43:00+00:00",
+      "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "The Sunday Papers",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
+      "published": "2026-12-06T10:00:00+00:00",
+      "summary": "Sundays are for chopping up and responsibly disposing of the company credit card that you’ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you…",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 10
+    },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "source": "The Verge",
@@ -13,16 +33,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "published": "2026-12-05T22:49:05+00:00",
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "published": "2026-12-05T20:33:04+00:00",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
@@ -47,44 +57,54 @@
       "score": 10
     },
     {
-      "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-      "source": "NPR Tech",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
-      "published": "2026-12-05T12:40:03+00:00",
-      "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
-      "published": "2026-12-05T22:41:20+00:00",
-      "summary": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published": "2026-12-06T12:15:42+00:00",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
-      "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
       "source": "Eurogamer",
       "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-      "published": "2026-12-05T11:40:40+00:00",
-      "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed…",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "published": "2026-12-06T12:14:50+00:00",
+      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
       "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "published": "2026-12-05T06:21:39+00:00",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes…",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "published": "2026-12-05T20:33:04+00:00",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
+    },
+    {
+      "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+      "published": "2026-12-06T12:00:00+00:00",
+      "summary": "C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8
+    },
+    {
+      "title": "Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/",
+      "published": "2026-12-06T11:30:00+00:00",
+      "summary": "An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 8
     },
     {
       "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
@@ -97,55 +117,35 @@
       "score": 8
     },
     {
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "published": "2026-12-05T15:49:38+00:00",
-      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+      "published": "2026-12-05T22:41:20+00:00",
+      "summary": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8
     },
     {
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "published": "2026-12-05T12:00:40+00:00",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 8
-    },
-    {
-      "title": "Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/",
-      "published": "2026-12-05T11:30:00+00:00",
-      "summary": "To support New York City’s literacy instruction overhaul, it takes a village.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 8
-    },
-    {
-      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "title": "Mortality gap between Black and white Americans has narrowed, research shows",
       "source": "NPR Health",
       "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-      "published": "2026-12-05T10:00:00+00:00",
-      "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts.",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
+      "published": "2026-12-06T13:35:47+00:00",
+      "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
+      "score": 7
     }
   ],
   "youtube": [
     {
-      "title": "Claude’s New Discovery Is Not What You Think",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-      "published": "2026-12-03T09:52:34+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "The End of \"Set & Forget\" Security - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE",
+      "published": "2026-12-06T13:00:30+00:00",
+      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8,
       "verdict": "Worth watching"
     },
@@ -157,8 +157,8 @@
       "published": "2026-12-05T17:30:13+00:00",
       "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
@@ -189,17 +189,6 @@
       "url": "https://www.youtube.com/watch?v=yqXJsX9E5tk",
       "published": "2026-12-03T14:38:22+00:00",
       "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
-      "published": "2026-12-03T13:09:31+00:00",
-      "summary": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 7,
       "verdict": "Probably worth watching"
@@ -245,8 +234,8 @@
       "published": "2026-12-05T18:00:41+00:00",
       "summary": "The Pantone Color Institute has named its 2027 color of the year: “Aqua Splash,” a sea-foam blue-green chosen, the company says, to refresh and revive, to motivate and sharpen focus — and a departure from the company’s neutral tone picks…",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Nolan Wells’ parents press for federal investigation into their son’s death",
@@ -399,8 +388,8 @@
       "published": "2026-12-05T18:00:19+00:00",
       "summary": "Post-Ramblomatic is a Patreon-exclusive for our $3 backers and up, but with Grand Theft Auto 6 being the biggest game of the year, we thought it best to make this one available to everyone! Support us on Patreon: https://www.patreon.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Sekiro Boss Rush Challenge | JM8 vs KC",
@@ -791,7 +780,7 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 29,
+    "youtubeCount": 28,
     "trailerCount": 20,
     "sourceCount": 20
   }

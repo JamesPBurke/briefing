@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-06T05:00:02.126025Z
+Generated: 2026-12-06T14:00:01.748859Z
 
-Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are Brooklyn art space faces backlash after hosting Palantir holiday party, Fortnite launches its ‘next era’ with a new way to play, and OpenAI and Anthropic found ‘weaknesses’ in internet cryptography.
+Today's sweep leans toward AI / computing, Democracy / press freedom, Games / criticism. The strongest items in this run are People ask AI chatbots for diet advice. It could be making their eating disorders worse, The Sunday Papers, and Brooklyn art space faces backlash after hosting Palantir holiday party.
 
 ## Briefing
 
@@ -33,7 +33,25 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Brooklyn art space faces backlash after hosting Palantir holiday party [10/10]
+### 1. People ask AI chatbots for diet advice. It could be making their eating disorders worse [10/10]
+**Source:** NPR Health  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+The advice people with eating disorders may get from AI chatbots could make their conditions worse.
+
+Link: https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse
+
+### 2. The Sunday Papers [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Sundays are for chopping up and responsibly disposing of the company credit card that you’ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you…
+
+Link: https://www.rockpapershotgun.com/the-sunday-papers-839
+
+### 3. Brooklyn art space faces backlash after hosting Palantir holiday party [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -42,16 +60,7 @@ Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense 
 
 Link: https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
 
-### 2. Fortnite launches its ‘next era’ with a new way to play [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change.
-
-Link: https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
-
-### 3. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography [10/10]
+### 4. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -60,7 +69,7 @@ OpenAI and Anthropic released a joint statement saying they had separately ident
 
 Link: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 
-### 4. How to train your robot, with Odyssey CEO Oliver Cameron [10/10]
+### 5. How to train your robot, with Odyssey CEO Oliver Cameron [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -69,43 +78,52 @@ We have a fun episode of Decoder today — a live taping we did at the AWS re:In
 
 Link: https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
 
-### 5. Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security [10/10]
-**Source:** NPR Tech  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 6. Steam's canceled Next Fest leaves indie developers scrambling to survive [9/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.
+Waiting four more months isn't an option for developers “on the cusp of insolvency."
 
-Link: https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security
+Link: https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
 
-### 6. Understanding the stakes of Jensen Huang's heated appearance before congress [9/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.
-
-Link: https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress
-
-### 7. From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues [9/10]
+### 7. Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-"Next time with our games, when the title or logo shows, we're just gonna have someone say the word," laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed…
+For the last 10 years, it's been my job to watch what Rockstar has been saying about America.
 
-Link: https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview
+Link: https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america
 
-### 8. Chamberlain is giving itself a permanent license to your data and may use it to train AI [9/10]
+### 8. Fortnite launches its ‘next era’ with a new way to play [9/10]
 **Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes…
+Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change.
 
-Link: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+Link: https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
 
-### 9. This Animal Can Live Longer Than 1,000 Years, Scientists Discover [8/10]
+### 9. Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler [8/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes.
+
+Link: https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler
+
+### 10. Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness [8/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year.
+
+Link: https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/
+
+### 11. This Animal Can Live Longer Than 1,000 Years, Scientists Discover [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -114,56 +132,38 @@ A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended
 
 Link: https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/
 
-### 10. Hallmark’s PlayStation ornament is a great console replica for just $20 [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 12. Understanding the stakes of Jensen Huang's heated appearance before congress [8/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95.
+NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.
 
-Link: https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
+Link: https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress
 
-### 11. How TikTok turns teenage insecurity into an algorithmic rabbit hole [8/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Researchers say one in four recommended videos violated TikTok's own safety policies.
-
-Link: https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
-
-### 12. Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push [8/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-To support New York City’s literacy instruction overhaul, it takes a village.
-
-Link: https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/
-
-### 13. 'This is an emergency.' Cities brace for Medicaid cuts with disaster plans [8/10]
+### 13. Mortality gap between Black and white Americans has narrowed, research shows [7/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
 
-"Incident command" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts.
+NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.
 
-Link: https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command
+Link: https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows
 
 ## YouTube
 
-### Claude’s New Discovery Is Not What You Think [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.
-
-Link: https://www.youtube.com/watch?v=rQktQuQajV0
-
-### Quantum Computer Bigger than the Observable Universe? - Computerphile [7/10]
+### The End of "Set & Forget" Security - Computerphile [8/10]
 **Creator:** Computerphile  
-**Verdict:** Probably worth watching  
+**Verdict:** Worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=7ho6vc1HCuE
+
+### Quantum Computer Bigger than the Observable Universe? - Computerphile [6/10]
+**Creator:** Computerphile  
+**Verdict:** Summary is enough  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
@@ -197,15 +197,6 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=yqXJsX9E5tk
 
-### Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London.
-
-Link: https://www.youtube.com/watch?v=2xupbb_ULxg
-
 ### Etiquette Expert Fact Checks AI Slop [7/10]
 **Creator:** WIRED  
 **Verdict:** Probably worth watching  
@@ -233,9 +224,9 @@ Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his mos
 
 Link: https://www.youtube.com/watch?v=2C3Gg7IBxdg
 
-### Pantone’s 2027 color of the year is Aqua Splash [7/10]
+### Pantone’s 2027 color of the year is Aqua Splash [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 The Pantone Color Institute has named its 2027 color of the year: “Aqua Splash,” a sea-foam blue-green chosen, the company says, to refresh and revive, to motivate and sharpen focus — and a departure from the company’s neutral tone picks…
@@ -359,9 +350,9 @@ Link: https://www.youtube.com/watch?v=0VXYreqlZg4
 
 Link: https://www.youtube.com/watch?v=GhzDGMpBBwA
 
-### Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic [9/10]
+### Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 Post-Ramblomatic is a Patreon-exclusive for our $3 backers and up, but with Grand Theft Auto 6 being the biggest game of the year, we thought it best to make this one available to everyone! Support us on Patreon: https://www.patreon.
