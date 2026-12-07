@@ -1,11 +1,71 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-07T05:00:02.196773Z",
-  "generatedAtDisplay": "2026-12-07 12:00 AM EST",
+  "generatedAt": "2026-12-07T14:00:01.775763Z",
+  "generatedAtDisplay": "2026-12-07 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Apple could build an App Store for AI agents, Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written, and People ask AI chatbots for diet advice. It could be making their eating disorders worse.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Games / criticism. The strongest items in this run are Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition, The Download: OpenAI’s chief scientist has an AI slowdown plan, and This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton.",
   "mainItems": [
+    {
+      "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
+      "published": "2026-12-07T13:30:00+00:00",
+      "summary": "The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "published": "2026-12-07T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton",
+      "published": "2026-12-07T13:05:00+00:00",
+      "summary": "Happy this week, all! It's my great pleasure to report that we've started a new megaproject to seal off the Maw, once and for all.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "source": "Ars Technica",
+      "category": "Democracy / press freedom",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "published": "2026-12-07T12:18:49+00:00",
+      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Indiana Rolls Out Banking, Healthcare Apprenticeships for High Schoolers",
+      "source": "The 74",
+      "category": "Democracy / press freedom",
+      "url": "https://www.the74million.org/article/indiana-rolls-out-banking-healthcare-apprenticeships-for-high-schoolers/",
+      "published": "2026-12-07T11:30:00+00:00",
+      "summary": "More than a dozen Indiana high school students gathered behind the ambulance to gawk as EMTs circled the “patient” lying on the ground, some grimacing and covering their eyes as a gaping wound in his abdomen was uncovered.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "published": "2026-12-07T11:21:08+00:00",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
     {
       "title": "Apple could build an App Store for AI agents",
       "source": "The Verge",
@@ -17,123 +77,63 @@
       "score": 10
     },
     {
-      "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
-      "source": "Rock Paper Shotgun",
+      "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+      "source": "Eurogamer",
       "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
-      "published": "2026-12-06T17:00:20+00:00",
-      "summary": "You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable.",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+      "published": "2026-12-07T09:21:20+00:00",
+      "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
+      "score": 9
     },
     {
-      "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
-      "source": "NPR Health",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
-      "published": "2026-12-06T13:43:00+00:00",
-      "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
       "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "published": "2026-12-06T08:42:23+00:00",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Inside a tech rehab center",
-      "source": "NPR Tech",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
-      "published": "2026-12-06T22:49:04+00:00",
-      "summary": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
-      "published": "2026-12-06T18:53:00+00:00",
-      "summary": "Earlier this year, PlayerUnknown Productions, the studio behind Prologue: Go Wayback that was founded by PUBG creator Brendan \"PlayerUnknown\" Greene, laid off an unspecified amount of staff and confirmed that development was ending on the…",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
-      "published": "2026-12-06T18:10:30+00:00",
-      "summary": "Whenever I see Forager I think, \"oh, the main guy from Fez jumped ship, did he?\" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired idle game about…",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "source": "Ars Technica",
       "category": "AI / computing",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "published": "2026-12-06T17:29:12+00:00",
-      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+      "published": "2026-12-07T09:00:02+00:00",
+      "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
-      "title": "YouTube is demonetizing AI music",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "published": "2026-12-06T16:21:15+00:00",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "The Sunday Papers",
-      "source": "Rock Paper Shotgun",
+      "title": "The Medicare for All Fight Has Never Mattered More",
+      "source": "The Nation",
       "category": "Democracy / anti-fascism",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-      "published": "2026-12-06T10:00:00+00:00",
-      "summary": "Sundays are for chopping up and responsibly disposing of the company credit card that you’ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you…",
+      "url": "https://www.thenation.com/article/society/medicare-for-all-democrats-congress/",
+      "published": "2026-12-07T10:00:00+00:00",
+      "summary": "Abdullah Shihipar Centrists are once again trying to sink the push for truly universal healthcare—even as the need for Medicare for All only grows. The post The Medicare for All Fight Has Never Mattered More appeared first on The Nation .",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 9
+      "score": 8
     },
     {
-      "title": "Worries swirl that encryption could be compromised. How urgent is the problem?",
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
       "source": "NPR Tech",
       "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
-      "published": "2026-12-06T22:49:02+00:00",
-      "summary": "NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "published": "2026-12-07T10:00:00+00:00",
+      "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7
+      "score": 8
     },
     {
-      "title": "Mortality gap between Black and white Americans has narrowed, research shows",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
-      "published": "2026-12-06T13:35:47+00:00",
-      "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness",
+      "title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That",
       "source": "The 74",
       "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/",
-      "published": "2026-12-06T11:30:00+00:00",
-      "summary": "An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year.",
+      "url": "https://www.the74million.org/for-gen-z-money-doesnt-feel-real-financial-literacy-can-change-that/",
+      "published": "2026-12-07T13:30:00+00:00",
+      "summary": "For my generation, money has rarely looked like “real” money.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 7
+    },
+    {
+      "title": "Infectious disease specialist discusses the risk for measles in adults",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6065390/infectious-disease-specialist-discusses-the-risk-of-measles-in-adults",
+      "published": "2026-12-07T09:45:21+00:00",
+      "summary": "NPR's Michel Martin speaks with infectious disease specialist and epidemiologist Dr. Celine Gounder about adults that may be at a higher risk for measles.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 7
     }
   ],
@@ -146,8 +146,8 @@
       "published": "2026-12-06T13:00:30+00:00",
       "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
@@ -172,17 +172,6 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "The Math that Protects Your Data - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=2EJh6l_JXss",
-      "published": "2026-12-04T13:00:12+00:00",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
       "title": "Etiquette Expert Fact Checks AI Slop",
       "source": "WIRED",
       "category": "Tech / media",
@@ -201,8 +190,8 @@
       "published": "2026-12-06T17:20:29+00:00",
       "summary": "Birdwatchers have had the very rare opportunity to see a bird from Southern Asia in Colorado this week after one was discovered in a local park.⁠ ⁠ A little bunting was spotted in Denver’s Washington Park.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Pantone’s 2027 color of the year is Aqua Splash",
@@ -247,17 +236,6 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
-    },
-    {
-      "title": "A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=pvrzW5De29E",
-      "published": "2026-12-04T12:30:26+00:00",
-      "summary": "A Starbucks recently opened at an observatory in South Korea, despite being within range of North Korea’s missiles and artillery. Reporter: Anthony Kuhn/NPR Producer: Keren Carrión/NPR",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
     },
     {
       "title": "Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot",
@@ -333,8 +311,8 @@
       "published": "2026-12-06T20:32:39+00:00",
       "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic",
@@ -371,6 +349,39 @@
     }
   ],
   "trailers": [
+    {
+      "title": "Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=O6OTJ5cvVgU",
+      "published": "2026-12-07T08:01:23+00:00",
+      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
+      "published": "2026-12-07T08:01:15+00:00",
+      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=XfoUcZpzOFg",
+      "published": "2026-12-07T08:01:12+00:00",
+      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
     {
       "title": "Spider-Man: Beyond the Spider-Verse - Location Found",
       "source": "Sony Pictures Entertainment",
@@ -447,6 +458,28 @@
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 7,
       "verdict": "Worth a glance"
+    },
+    {
+      "title": "Maestro in Blue: Season 4 | Official Teaser | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=tbiY34SLuts",
+      "published": "2026-12-07T10:00:00+00:00",
+      "summary": "Back to the island for the final chapter. The fourth and final season of Maestro in Blue premieres December 18, exclusively on Netflix. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Yolanthe: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=5Oi6U5dEe5c",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Yolanthe: Season 2 comes to Netflix on 10 December. Watch the official trailer. Yolanthe Cabau is caught up by a life-altering event from her past.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
     },
     {
       "title": "Ray Gunn | 7 Minute Sneak Peek | Netflix",
@@ -545,28 +578,6 @@
       "summary": "Old secrets are resurfacing in Yenibelde. In this town, everyone knows everyone. Or so they think... Hide and See!, only on Netflix on December 17.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "LA BOLA NEGRA | Penélope Cruz as Nené Romero | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=da3kUndWBeg",
-      "published": "2026-12-02T15:30:00+00:00",
-      "summary": "See Penélope Cruz's effervescent performance as Nené Romero in LA BOLA NEGRA. Now playing on Netflix in the US and Canada. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "THE ONE PIECE | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=Dh8wBxUv3Is",
-      "published": "2026-12-02T15:00:03+00:00",
-      "summary": "This brand-new anime series is an adaptation of \"ONE PIECE,\" the globally popular and iconic Japanese comic by Eiichiro Oda, currently serialized in Weekly Shonen Jump by Shueisha, and begins from the introductory East Blue Saga.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
       "verdict": "Looks promising"
     },
     {
@@ -703,8 +714,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 21,
-    "trailerCount": 20,
-    "sourceCount": 18
+    "youtubeCount": 19,
+    "trailerCount": 23,
+    "sourceCount": 21
   }
 }

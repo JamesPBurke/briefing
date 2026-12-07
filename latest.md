@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-07T05:00:02.196773Z
+Generated: 2026-12-07T14:00:01.775763Z
 
-Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Apple could build an App Store for AI agents, Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written, and People ask AI chatbots for diet advice. It could be making their eating disorders worse.
+Today's sweep leans toward Democracy / press freedom, AI / computing, Games / criticism. The strongest items in this run are Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition, The Download: OpenAI’s chief scientist has an AI slowdown plan, and This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton.
 
 ## Briefing
 
@@ -33,7 +33,61 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Apple could build an App Store for AI agents [10/10]
+### 1. Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim.
+
+Link: https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition
+
+### 2. The Download: OpenAI’s chief scientist has an AI slowdown plan [10/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
+
+Link: https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+
+### 3. This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Happy this week, all! It's my great pleasure to report that we've started a new megaproject to seal off the Maw, once and for all.
+
+Link: https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton
+
+### 4. It's been a long wait, but here's the Beyond the Spider-Verse trailer [10/10]
+**Source:** Ars Technica  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+“You always gotta make a choice, Miles, or the choice will make you.”
+
+Link: https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/
+
+### 5. Indiana Rolls Out Banking, Healthcare Apprenticeships for High Schoolers [10/10]
+**Source:** The 74  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+More than a dozen Indiana high school students gathered behind the ambulance to gawk as EMTs circled the “patient” lying on the ground, some grimacing and covering their eyes as a gaping wound in his abdomen was uncovered.
+
+Link: https://www.the74million.org/article/indiana-rolls-out-banking-healthcare-apprenticeships-for-high-schoolers/
+
+### 6. OpenAI’s chief scientist: “We must establish a stopping point” [10/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.
+
+Link: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+
+### 7. Apple could build an App Store for AI agents [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,119 +96,65 @@ We know Apple is racing to turn Siri into a fully agentic AI chatbot and is work
 
 Link: https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
 
-### 2. Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written [10/10]
-**Source:** Rock Paper Shotgun  
+### 8. GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen [9/10]
+**Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable.
+Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on.
 
-Link: https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written
+Link: https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder
 
-### 3. People ask AI chatbots for diet advice. It could be making their eating disorders worse [10/10]
-**Source:** NPR Health  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-The advice people with eating disorders may get from AI chatbots could make their conditions worse.
-
-Link: https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse
-
-### 4. Framework’s Laptop 12 is still flawed but it’s more fun with Linux [10/10]
+### 9. Beyond the Spider-Verse’s first trailer asks what makes Miles a hero [9/10]
 **Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.
-
-Link: https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
-
-### 5. Inside a tech rehab center [9/10]
-**Source:** NPR Tech  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.
-
-Link: https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center
-
-### 6. PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Earlier this year, PlayerUnknown Productions, the studio behind Prologue: Go Wayback that was founded by PUBG creator Brendan "PlayerUnknown" Greene, laid off an unspecified amount of staff and confirmed that development was ending on the…
-
-Link: https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback
-
-### 7. Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Whenever I see Forager I think, "oh, the main guy from Fez jumped ship, did he?" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired idle game about…
-
-Link: https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games
-
-### 8. Prime Video drops Vought Rising trailer at CCXP Brazil [9/10]
-**Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-"We will transform you from tools of the military into symbols of prosperity."
+The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself.
 
-Link: https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/
+Link: https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero
 
-### 9. YouTube is demonetizing AI music [9/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
-
-### 10. The Sunday Papers [9/10]
-**Source:** Rock Paper Shotgun  
+### 10. The Medicare for All Fight Has Never Mattered More [8/10]
+**Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Sundays are for chopping up and responsibly disposing of the company credit card that you’ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you…
+Abdullah Shihipar Centrists are once again trying to sink the push for truly universal healthcare—even as the need for Medicare for All only grows. The post The Medicare for All Fight Has Never Mattered More appeared first on The Nation .
 
-Link: https://www.rockpapershotgun.com/the-sunday-papers-839
+Link: https://www.thenation.com/article/society/medicare-for-all-democrats-congress/
 
-### 11. Worries swirl that encryption could be compromised. How urgent is the problem? [7/10]
+### 11. A California lawmaker wants to stop AI from being used to write the state's laws [8/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.
+"AI is not the 4th branch of government," said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.
 
-Link: https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem
+Link: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban
 
-### 12. Mortality gap between Black and white Americans has narrowed, research shows [7/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.
-
-Link: https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows
-
-### 13. Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness [7/10]
+### 12. Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That [7/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year.
+For my generation, money has rarely looked like “real” money.
 
-Link: https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/
+Link: https://www.the74million.org/for-gen-z-money-doesnt-feel-real-financial-literacy-can-change-that/
+
+### 13. Infectious disease specialist discusses the risk for measles in adults [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+NPR's Michel Martin speaks with infectious disease specialist and epidemiologist Dr. Celine Gounder about adults that may be at a higher risk for measles.
+
+Link: https://www.npr.org/2026/12/07/nx-s1-6065390/infectious-disease-specialist-discusses-the-risk-of-measles-in-adults
 
 ## YouTube
 
-### The End of "Set & Forget" Security - Computerphile [8/10]
+### The End of "Set & Forget" Security - Computerphile [7/10]
 **Creator:** Computerphile  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
@@ -179,15 +179,6 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=lu3m3ROlnfE
 
-### The Math that Protects Your Data - Computerphile [6/10]
-**Creator:** Computerphile  
-**Verdict:** Summary is enough  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
-
-Link: https://www.youtube.com/watch?v=2EJh6l_JXss
-
 ### Etiquette Expert Fact Checks AI Slop [7/10]
 **Creator:** WIRED  
 **Verdict:** Probably worth watching  
@@ -197,9 +188,9 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=XVKQ_jcAY_M
 
-### Little bunting, common in southern Asia, Siberia, spotted in a park in Denver [8/10]
+### Little bunting, common in southern Asia, Siberia, spotted in a park in Denver [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Birdwatchers have had the very rare opportunity to see a bird from Southern Asia in Colorado this week after one was discovered in a local park.⁠ ⁠ A little bunting was spotted in Denver’s Washington Park.
@@ -241,15 +232,6 @@ Link: https://www.youtube.com/watch?v=9fG9_6DCocg
 Nvidia CEO Jensen Huang faced “blistering” questions in a public appearance before Republican and Democratic members of the Senate Banking Committee on Thursday.
 
 Link: https://www.youtube.com/watch?v=rbi0z5enxLA
-
-### A Starbucks recently opened at an observatory in South Korea, overlooking North Korea's border [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-A Starbucks recently opened at an observatory in South Korea, despite being within range of North Korea’s missiles and artillery. Reporter: Anthony Kuhn/NPR Producer: Keren Carrión/NPR
-
-Link: https://www.youtube.com/watch?v=pvrzW5De29E
 
 ### Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot [7/10]
 **Creator:** Digital Foundry  
@@ -305,9 +287,9 @@ Link: https://www.youtube.com/watch?v=WAHGQdymAE4
 
 Link: https://www.youtube.com/watch?v=lUsBou8fMiY
 
-### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [7/10]
+### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [6/10]
 **Creator:** Second Wind  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
@@ -369,6 +351,33 @@ Link: https://www.youtube.com/watch?v=AF3YjpnbPgM
 - **Somebody Somewhere** — A warmer character-driven recommendation if the shared overlap leans more Bear / Good Place than pure detective work.
 
 ## Trailers / Previews
+
+### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [9/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
+
+Link: https://www.youtube.com/watch?v=O6OTJ5cvVgU
+
+### Spider-Man: Beyond the Spider-Verse - Official Trailer [9/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
+
+Link: https://www.youtube.com/watch?v=pDFKv81BxFU
+
+### Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1) [9/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
+
+Link: https://www.youtube.com/watch?v=XfoUcZpzOFg
 
 ### Spider-Man: Beyond the Spider-Verse - Location Found [8/10]
 **Source:** Sony Pictures Entertainment  
@@ -432,6 +441,24 @@ Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
 Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+
+### Maestro in Blue: Season 4 | Official Teaser | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Back to the island for the final chapter. The fourth and final season of Maestro in Blue premieres December 18, exclusively on Netflix. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=tbiY34SLuts
+
+### Yolanthe: Season 2 | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Yolanthe: Season 2 comes to Netflix on 10 December. Watch the official trailer. Yolanthe Cabau is caught up by a life-altering event from her past.
+
+Link: https://www.youtube.com/watch?v=5Oi6U5dEe5c
 
 ### Ray Gunn | 7 Minute Sneak Peek | Netflix [10/10]
 **Source:** Netflix  
@@ -513,24 +540,6 @@ Link: https://www.youtube.com/watch?v=z2GG7kWp5P8
 Old secrets are resurfacing in Yenibelde. In this town, everyone knows everyone. Or so they think... Hide and See!, only on Netflix on December 17.
 
 Link: https://www.youtube.com/watch?v=GLlb-HqVsQY
-
-### LA BOLA NEGRA | Penélope Cruz as Nené Romero | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-See Penélope Cruz's effervescent performance as Nené Romero in LA BOLA NEGRA. Now playing on Netflix in the US and Canada. Watch on Netflix: https://www.netflix.
-
-Link: https://www.youtube.com/watch?v=da3kUndWBeg
-
-### THE ONE PIECE | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-This brand-new anime series is an adaptation of "ONE PIECE," the globally popular and iconic Japanese comic by Eiichiro Oda, currently serialized in Weekly Shonen Jump by Shueisha, and begins from the introductory East Blue Saga.
-
-Link: https://www.youtube.com/watch?v=Dh8wBxUv3Is
 
 ### Probably the worst time to have bewitched him, body and soul. #SlowHorses — Now Streaming [10/10]
 **Source:** Apple TV  
