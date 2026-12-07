@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-06T14:00:01.748859Z
+Generated: 2026-12-07T05:00:02.196773Z
 
-Today's sweep leans toward AI / computing, Democracy / press freedom, Games / criticism. The strongest items in this run are People ask AI chatbots for diet advice. It could be making their eating disorders worse, The Sunday Papers, and Brooklyn art space faces backlash after hosting Palantir holiday party.
+Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Apple could build an App Store for AI agents, Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written, and People ask AI chatbots for diet advice. It could be making their eating disorders worse.
 
 ## Briefing
 
@@ -33,7 +33,25 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. People ask AI chatbots for diet advice. It could be making their eating disorders worse [10/10]
+### 1. Apple could build an App Store for AI agents [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+
+### 2. Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable.
+
+Link: https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written
+
+### 3. People ask AI chatbots for diet advice. It could be making their eating disorders worse [10/10]
 **Source:** NPR Health  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,7 +60,61 @@ The advice people with eating disorders may get from AI chatbots could make thei
 
 Link: https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse
 
-### 2. The Sunday Papers [10/10]
+### 4. Framework’s Laptop 12 is still flawed but it’s more fun with Linux [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.
+
+Link: https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
+
+### 5. Inside a tech rehab center [9/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.
+
+Link: https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center
+
+### 6. PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Earlier this year, PlayerUnknown Productions, the studio behind Prologue: Go Wayback that was founded by PUBG creator Brendan "PlayerUnknown" Greene, laid off an unspecified amount of staff and confirmed that development was ending on the…
+
+Link: https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback
+
+### 7. Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Whenever I see Forager I think, "oh, the main guy from Fez jumped ship, did he?" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired idle game about…
+
+Link: https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games
+
+### 8. Prime Video drops Vought Rising trailer at CCXP Brazil [9/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+"We will transform you from tools of the military into symbols of prosperity."
+
+Link: https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/
+
+### 9. YouTube is demonetizing AI music [9/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+
+### 10. The Sunday Papers [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
@@ -51,97 +123,16 @@ Sundays are for chopping up and responsibly disposing of the company credit card
 
 Link: https://www.rockpapershotgun.com/the-sunday-papers-839
 
-### 3. Brooklyn art space faces backlash after hosting Palantir holiday party [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
-
-### 4. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
-
-### 5. How to train your robot, with Odyssey CEO Oliver Cameron [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.
-
-Link: https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-
-### 6. Steam's canceled Next Fest leaves indie developers scrambling to survive [9/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Waiting four more months isn't an option for developers “on the cusp of insolvency."
-
-Link: https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
-
-### 7. Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-For the last 10 years, it's been my job to watch what Rockstar has been saying about America.
-
-Link: https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america
-
-### 8. Fortnite launches its ‘next era’ with a new way to play [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change.
-
-Link: https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
-
-### 9. Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler [8/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes.
-
-Link: https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler
-
-### 10. Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness [8/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year.
-
-Link: https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/
-
-### 11. This Animal Can Live Longer Than 1,000 Years, Scientists Discover [8/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.
-
-Link: https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/
-
-### 12. Understanding the stakes of Jensen Huang's heated appearance before congress [8/10]
+### 11. Worries swirl that encryption could be compromised. How urgent is the problem? [7/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.
+NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.
 
-Link: https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress
+Link: https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem
 
-### 13. Mortality gap between Black and white Americans has narrowed, research shows [7/10]
+### 12. Mortality gap between Black and white Americans has narrowed, research shows [7/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
@@ -149,6 +140,15 @@ Link: https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-j
 NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.
 
 Link: https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows
+
+### 13. Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness [7/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year.
+
+Link: https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/
 
 ## YouTube
 
@@ -188,15 +188,6 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=2EJh6l_JXss
 
-### This is Why Your Bank Security is Just Fine (for now!) - Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
-
-Link: https://www.youtube.com/watch?v=yqXJsX9E5tk
-
 ### Etiquette Expert Fact Checks AI Slop [7/10]
 **Creator:** WIRED  
 **Verdict:** Probably worth watching  
@@ -206,23 +197,14 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=XVKQ_jcAY_M
 
-### Where Is Andy Burnham's Accent From? [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
+### Little bunting, common in southern Asia, Siberia, spotted in a park in Denver [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his most searched questions on Google.
+Birdwatchers have had the very rare opportunity to see a bird from Southern Asia in Colorado this week after one was discovered in a local park.⁠ ⁠ A little bunting was spotted in Denver’s Washington Park.
 
-Link: https://www.youtube.com/watch?v=IYNwMQRyUyY
-
-### UK Prime Minister Andy Burnham Answers The Web’s Most Searched Questions [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Prime Minister of the United Kingdom Andy Burnham visits WIRED to answer his most searched questions on Google.
-
-Link: https://www.youtube.com/watch?v=2C3Gg7IBxdg
+Link: https://www.youtube.com/watch?v=bENIBpAL7M0
 
 ### Pantone’s 2027 color of the year is Aqua Splash [6/10]
 **Creator:** NPR  
@@ -269,45 +251,36 @@ A Starbucks recently opened at an observatory in South Korea, despite being with
 
 Link: https://www.youtube.com/watch?v=pvrzW5De29E
 
-### Nolan Wells’ parents are seeking answers from the U.S. government about their son's death [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Nearly five months after the body of Nolan Wells was found off the coast of Mississippi, his parents, Christine Wells-Wonsley and Elmore Wonsley have no definitive answers on what led to the death of their 18-year-old son.
-
-Link: https://www.youtube.com/watch?v=EhV1gZSCuFo
-
-### Pedro Pascal plays celebrated cellist Alex Serian in the new film, “Behemoth!” [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-In the film, “Behemoth!” Pedro Pascal plays celebrated cellist Alex Serian, who returns to Los Angeles after a 20-year absence, navigating the aftermath of past choices and relationships.
-
-Link: https://www.youtube.com/watch?v=UTUK-3KPgrk
-
-### DC, NYC usher in the holidays with tree-lighting ceremonies [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Hundreds of people gathered to watch Wednesday’s Christmas tree lighting ceremony at the U.S. Capitol in Washington, D.C. It will be lit from dusk until 11 p.m. each evening through early January.
-
-Link: https://www.youtube.com/watch?v=L-1XDSJWyyY
-
-### Grand Theft Auto 6 Ray Tracing vs Cyberpunk 2077/Alan Wake 2 Path Tracing - Which Looks Better? [7/10]
+### Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
 
-Link: https://www.youtube.com/watch?v=aSXH-kY6r6c
+Link: https://www.youtube.com/watch?v=8clVIdWu9es
 
-### CDPR Says The Witcher 4 Will Be As Much Of A Leap As GTA 6 [7/10]
+### World of Warcraft Forever: Blizzard Reveals New Rendering Tech Info [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Read the Full Interview Here: https://www.digitalfoundry.net/features/the-big-world-of-warcraft-forever-tech-interview ► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.
+
+Link: https://www.youtube.com/watch?v=KJ_GlL_xdeI
+
+### Grand Theft Auto 6 Ray Tracing vs Cyberpunk 2077/Alan Wake 2 Path Tracing - Which Looks Better? [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=aSXH-kY6r6c
+
+### CDPR Says The Witcher 4 Will Be As Much Of A Leap As GTA 6 [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -332,23 +305,14 @@ Link: https://www.youtube.com/watch?v=WAHGQdymAE4
 
 Link: https://www.youtube.com/watch?v=lUsBou8fMiY
 
-### Would Grand Theft Auto 6 Benefit From Dynamic Resolution Scaling? We Think Yes [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=0VXYreqlZg4
-
-### Jensen Returns To Nvidia - So Why Don't We Feel Good About It? [7/10]
-**Creator:** Digital Foundry  
+### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [7/10]
+**Creator:** Second Wind  
 **Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
 
-Link: https://www.youtube.com/watch?v=GhzDGMpBBwA
+Link: https://www.youtube.com/watch?v=V6NecVrOGac
 
 ### Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic [8/10]
 **Creator:** Second Wind  
@@ -376,33 +340,6 @@ Link: https://www.youtube.com/watch?v=wjrXc6-D6MA
 This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
 
 Link: https://www.youtube.com/watch?v=AF3YjpnbPgM
-
-### Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
-
-Link: https://www.youtube.com/watch?v=qYmyACmgOpU
-
-### PAX Unplugged Is Tomorrow! It’s a Chill Q&A Stream Today | RPG Help Desk [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
-
-Link: https://www.youtube.com/watch?v=F1L3bxM6gkA
-
-### For the Love of God, Give Your Franchise an Identity | Semi-Ramblomatic [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by 13Z: The Zodiac Trials, a fast-paced, anime-inspired action roguelike. Go solo or team up with up to three friends to conquer mythological trials and claim the title of the 13th Zodiac. https://store.
-
-Link: https://www.youtube.com/watch?v=hK7repl5138
 
 ## Entertainment Recommendations
 
