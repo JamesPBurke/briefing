@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-07T14:00:01.775763Z
+Generated: 2026-12-08T05:00:01.552384Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Games / criticism. The strongest items in this run are Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition, The Download: OpenAI’s chief scientist has an AI slowdown plan, and This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton.
+Today's sweep leans toward Democracy / press freedom, CS education / AI policy, AI / computing. The strongest items in this run are Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true, In California, Performing Arts Education Is Preparing Kids for the Workforce, and Balancing Precision Learning and Agency in Schools in the Age of AI.
 
 ## Briefing
 
@@ -33,32 +33,32 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim.
-
-Link: https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition
-
-### 2. The Download: OpenAI’s chief scientist has an AI slowdown plan [10/10]
-**Source:** MIT Technology Review  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
-
-Link: https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
-
-### 3. This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton [10/10]
-**Source:** Rock Paper Shotgun  
+### 1. Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true [10/10]
+**Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Happy this week, all! It's my great pleasure to report that we've started a new megaproject to seal off the Maw, once and for all.
+Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's…
 
-Link: https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton
+Link: https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike
+
+### 2. In California, Performing Arts Education Is Preparing Kids for the Workforce [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+Debora Wondercheck has taught music for many years in California, but one of her most rewarding experiences was watching a student with dyslexia blossom while learning to read music and play trumpet.
+
+Link: https://www.the74million.org/article/in-california-performing-arts-education-is-preparing-kids-for-the-workforce/
+
+### 3. Balancing Precision Learning and Agency in Schools in the Age of AI [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the…
+
+Link: https://www.the74million.org/article/balancing-precision-learning-and-agency-in-schools-in-the-age-of-ai/
 
 ### 4. It's been a long wait, but here's the Beyond the Spider-Verse trailer [10/10]
 **Source:** Ars Technica  
@@ -69,61 +69,52 @@ Link: https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-
 
 Link: https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/
 
-### 5. Indiana Rolls Out Banking, Healthcare Apprenticeships for High Schoolers [10/10]
-**Source:** The 74  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-More than a dozen Indiana high school students gathered behind the ambulance to gawk as EMTs circled the “patient” lying on the ground, some grimacing and covering their eyes as a gaping wound in his abdomen was uncovered.
-
-Link: https://www.the74million.org/article/indiana-rolls-out-banking-healthcare-apprenticeships-for-high-schoolers/
-
-### 6. OpenAI’s chief scientist: “We must establish a stopping point” [10/10]
-**Source:** MIT Technology Review  
+### 5. Analogue’s gorgeous DAC finally puts Game Boy on your CRT [9/10]
+**Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.
+Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV.
 
-Link: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+Link: https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video
 
-### 7. Apple could build an App Store for AI agents [10/10]
+### 6. Amazon’s Echo Time is back down to its Black Friday price [9/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.
+Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+Link: https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale
 
-### 8. GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen [9/10]
-**Source:** Eurogamer  
+### 7. Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition [9/10]
+**Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on.
+The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim.
 
-Link: https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder
+Link: https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition
 
-### 9. Beyond the Spider-Verse’s first trailer asks what makes Miles a hero [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 8. Federal court blocks Trump administration's posting of unredacted 'USAID files' [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
 
-The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself.
+That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.
 
-Link: https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero
+Link: https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid
 
-### 10. The Medicare for All Fight Has Never Mattered More [8/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+### 9. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-Abdullah Shihipar Centrists are once again trying to sink the push for truly universal healthcare—even as the need for Medicare for All only grows. The post The Medicare for All Fight Has Never Mattered More appeared first on The Nation .
+The forum for the video game War Thunder is shutting down after more than a decade.
 
-Link: https://www.thenation.com/article/society/medicare-for-all-democrats-congress/
+Link: https://www.404media.co/war-thunder-shutting-down/
 
-### 11. A California lawmaker wants to stop AI from being used to write the state's laws [8/10]
+### 10. 'AI is not the 4th branch of government': A lawmaker wants to set limits [8/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -132,23 +123,32 @@ Link: https://www.thenation.com/article/society/medicare-for-all-democrats-congr
 
 Link: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban
 
-### 12. Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That [7/10]
+### 11. Babylon 5 Rewatch: Crusade’s “The Rules of the Game” [7/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+
+Gideon meets with an ambassador on Babylon 5, and Eilerson runs into his ex-wife... The post Babylon 5 Rewatch: Crusade ’s “The Rules of the Game” appeared first on Reactor .
+
+Link: https://reactormag.com/babylon-5-rewatch-crusades-the-rules-of-the-game/
+
+### 12. Is America’s Authoritarian Moment Over? [7/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Sasha Abramsky Democrats may now be in power in Congress. But Steve Miller and Donald Trump can still wield power. The post Is America’s Authoritarian Moment Over? appeared first on The Nation .
+
+Link: https://www.thenation.com/article/politics/is-americas-authoritarian-moment-over/
+
+### 13. How Can KY Look Into More Child Maltreatment Reports and Save Lives? [7/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-For my generation, money has rarely looked like “real” money.
+Around 3 a.m. on April 16, 2024, a Louisville toddler drank from a cup of “bong water” containing methamphetamine and nearly died.
 
-Link: https://www.the74million.org/for-gen-z-money-doesnt-feel-real-financial-literacy-can-change-that/
-
-### 13. Infectious disease specialist discusses the risk for measles in adults [7/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-NPR's Michel Martin speaks with infectious disease specialist and epidemiologist Dr. Celine Gounder about adults that may be at a higher risk for measles.
-
-Link: https://www.npr.org/2026/12/07/nx-s1-6065390/infectious-disease-specialist-discusses-the-risk-of-measles-in-adults
+Link: https://www.the74million.org/article/how-can-ky-look-into-more-child-maltreatment-reports-advocates-have-ideas/
 
 ## YouTube
 
@@ -170,23 +170,41 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=wD6PIkC2mBg
 
-### AI Math Proofs, The Factorization Analogy- Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
-
-Link: https://www.youtube.com/watch?v=lu3m3ROlnfE
-
-### Etiquette Expert Fact Checks AI Slop [7/10]
+### Never Tip The Waiter After Your Food... [8/10]
 **Creator:** WIRED  
-**Verdict:** Probably worth watching  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.
 
-Link: https://www.youtube.com/watch?v=XVKQ_jcAY_M
+Link: https://www.youtube.com/watch?v=O66CZCdPrC0
+
+### U.S. marks 85th anniversary of the attack on Pearl Harbor [9/10]
+**Creator:** NPR  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Today marks 85 years since Japanese forces attacked the Pearl Harbor Naval Station in Hawaii, launching the U.S. into World War II.
+
+Link: https://www.youtube.com/watch?v=tDJaNodGu2c
+
+### The parents of Nolan Wells continues to search for answers about their son's death [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Since the death of Nolan Wells in July, many observers have questioned whether he may have somehow been less safe as a Black teenager among a group of white friends in Mississippi.
+
+Link: https://www.youtube.com/watch?v=qXJI1VDi3SA
+
+### Chuck Schumer to retire in 2028, setting the stage for a political shuffle [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Sen. Chuck Schumer, of New York, says he won’t run for reelection in 2028. The announcement comes days after his fellow Democratic senators chose him to be majority leader in the next Congress.
+
+Link: https://www.youtube.com/watch?v=vR0JsmJqtFQ
 
 ### Little bunting, common in southern Asia, Siberia, spotted in a park in Denver [7/10]
 **Creator:** NPR  
@@ -206,45 +224,36 @@ The Pantone Color Institute has named its 2027 color of the year: “Aqua Splash
 
 Link: https://www.youtube.com/watch?v=QDASbe82v7Q
 
-### Nolan Wells’ parents press for federal investigation into their son’s death [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Nearly five months after 18-year-old Nolan Wells died under mysterious circumstances off the coast of Mississippi, his parents are still trying to figure out what happened.
-
-Link: https://www.youtube.com/watch?v=SKb0-nAhPgY
-
-### Trump administration proposes expensive new school lunch rules [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-The Trump administration has unveiled new nutrition rules for school meals — changes the USDA estimates will add $8 billion in costs to school meals program over 5 years.
-
-Link: https://www.youtube.com/watch?v=9fG9_6DCocg
-
-### Nvidia’s CEO Jensen Huang faces ‘blistering’ questions in Senate hearing [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Nvidia CEO Jensen Huang faced “blistering” questions in a public appearance before Republican and Democratic members of the Senate Banking Committee on Thursday.
-
-Link: https://www.youtube.com/watch?v=rbi0z5enxLA
-
-### Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot [7/10]
+### Did Targeting 60FPS Hold Back Graphics Quality In This Generation? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
 
-Link: https://www.youtube.com/watch?v=8clVIdWu9es
+Link: https://www.youtube.com/watch?v=_cAL4CMMbc0
 
-### World of Warcraft Forever: Blizzard Reveals New Rendering Tech Info [7/10]
+### After All The Hype, Is Cyberpunk 2077 Better Than Grand Theft Auto 6? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=kw-d0d5ShRw
+
+### Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=8clVIdWu9es
+
+### World of Warcraft Forever: Blizzard Reveals New Rendering Tech Info [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Read the Full Interview Here: https://www.digitalfoundry.net/features/the-big-world-of-warcraft-forever-tech-interview ► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.
@@ -269,23 +278,32 @@ Link: https://www.youtube.com/watch?v=aSXH-kY6r6c
 
 Link: https://www.youtube.com/watch?v=EdhbCbJ17b0
 
-### What Should We Expect From Next-Gen Remasters/Remakes? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+### Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy [10/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
 
-Link: https://www.youtube.com/watch?v=WAHGQdymAE4
+Link: https://www.youtube.com/watch?v=YWIE73VR0jo
 
-### What If Project Helix Only Runs PC Xbox Store/Play Anywhere Games? [8/10]
-**Creator:** Digital Foundry  
+### An Auditory Tour of Sea of Stars (feat. Eric W. Brown) | Storycraft [8/10]
+**Creator:** Second Wind  
 **Verdict:** Worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+In this episode of Storycraft, Jess chats with musician, composer, and audio designer Eric W. Brown about creating the soundscape in Sea of Stars. Photosensitivity warning: This video contains sequences with flashing/strobing lights.
 
-Link: https://www.youtube.com/watch?v=lUsBou8fMiY
+Link: https://www.youtube.com/watch?v=OoY_1yOXfoA
+
+### Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
+
+Link: https://www.youtube.com/watch?v=p8_aqg3vFzk
 
 ### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [6/10]
 **Creator:** Second Wind  
@@ -304,24 +322,6 @@ Link: https://www.youtube.com/watch?v=V6NecVrOGac
 Post-Ramblomatic is a Patreon-exclusive for our $3 backers and up, but with Grand Theft Auto 6 being the biggest game of the year, we thought it best to make this one available to everyone! Support us on Patreon: https://www.patreon.
 
 Link: https://www.youtube.com/watch?v=7UspJVEVbNA
-
-### Sekiro Boss Rush Challenge | JM8 vs KC [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
-
-Link: https://www.youtube.com/watch?v=wjrXc6-D6MA
-
-### Valve Won’t Admit AI Slop Cancelled Steam Next Fest | Unpacked [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
-
-Link: https://www.youtube.com/watch?v=AF3YjpnbPgM
 
 ## Entertainment Recommendations
 
@@ -352,7 +352,7 @@ Link: https://www.youtube.com/watch?v=AF3YjpnbPgM
 
 ## Trailers / Previews
 
-### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [9/10]
+### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [8/10]
 **Source:** Sony Pictures Entertainment  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
@@ -361,7 +361,7 @@ You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #Spider
 
 Link: https://www.youtube.com/watch?v=O6OTJ5cvVgU
 
-### Spider-Man: Beyond the Spider-Verse - Official Trailer [9/10]
+### Spider-Man: Beyond the Spider-Verse - Official Trailer [8/10]
 **Source:** Sony Pictures Entertainment  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
@@ -370,7 +370,7 @@ You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #Spider
 
 Link: https://www.youtube.com/watch?v=pDFKv81BxFU
 
-### Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1) [9/10]
+### Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1) [8/10]
 **Source:** Sony Pictures Entertainment  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
