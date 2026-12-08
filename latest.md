@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-08T05:00:01.552384Z
+Generated: 2026-12-08T14:00:01.707839Z
 
-Today's sweep leans toward Democracy / press freedom, CS education / AI policy, AI / computing. The strongest items in this run are Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true, In California, Performing Arts Education Is Preparing Kids for the Workforce, and Balancing Precision Learning and Agency in Schools in the Age of AI.
+Today's sweep leans toward CS education / AI policy, AI / computing, AI / privacy. The strongest items in this run are The Verge’s 2026 in review, Opinion: Student Voice Is the Missing Piece in School Improvement, and New York Times sues SpaceX over Grok copyright infringement.
 
 ## Briefing
 
@@ -33,70 +33,97 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's…
-
-Link: https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike
-
-### 2. In California, Performing Arts Education Is Preparing Kids for the Workforce [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Debora Wondercheck has taught music for many years in California, but one of her most rewarding experiences was watching a student with dyslexia blossom while learning to read music and play trumpet.
-
-Link: https://www.the74million.org/article/in-california-performing-arts-education-is-preparing-kids-for-the-workforce/
-
-### 3. Balancing Precision Learning and Agency in Schools in the Age of AI [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the…
-
-Link: https://www.the74million.org/article/balancing-precision-learning-and-agency-in-schools-in-the-age-of-ai/
-
-### 4. It's been a long wait, but here's the Beyond the Spider-Verse trailer [10/10]
-**Source:** Ars Technica  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-“You always gotta make a choice, Miles, or the choice will make you.”
-
-Link: https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/
-
-### 5. Analogue’s gorgeous DAC finally puts Game Boy on your CRT [9/10]
+### 1. The Verge’s 2026 in review [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV.
+2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.
 
-Link: https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video
+Link: https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables
 
-### 6. Amazon’s Echo Time is back down to its Black Friday price [9/10]
+### 2. Opinion: Student Voice Is the Missing Piece in School Improvement [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+To assess progress, educational institutions routinely evaluate exam results, attendance records, behavioral reports and completion rates.
+
+Link: https://www.the74million.org/article/student-voice-is-the-missing-piece-in-school-improvement/
+
+### 3. New York Times sues SpaceX over Grok copyright infringement [10/10]
+**Source:** The Verge  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
+
+### 4. Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Security / computing  
+**Why it matters:** Relevant to systems, infrastructure, and technical risk.
+
+It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update .
+
+Link: https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now
+
+### 5. Laptops in 2026 are all about the haves and the have-nots [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.
+It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before.
 
-Link: https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale
+Link: https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia
 
-### 7. Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition [9/10]
+### 6. There Is Power in a Name: Where CS Belongs in ELA [10/10]
+**Source:** CSTA  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+How do we reimagine a space where computer science becomes part of our students’ learning experiences? How can we make... The post There Is Power in a Name: Where CS Belongs in ELA appeared first on Computer Science Teachers Association .
+
+Link: https://csteachers.org/there-is-power-in-a-name-where-cs-belongs-in-ela/
+
+### 7. As Google Ties Search to AI, Districts Search for Ways to Escape [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+In the month since the tech giant Google said it would inextricably link its ubiquitous Search tool to its web browser’s AI functions, educators have been scrambling to figure out whether to forsake Google Search altogether in order to…
+
+Link: https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/
+
+### 8. Marvel's Iron Man Steam page reportedly sees EA disclosure that "generative AI may have been used" fly in, out, and back again like Tony Stark with a broken sat-nav [10/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim.
+A boilerplate disclosure that "generative AI may have been used" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged.
 
-Link: https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition
+Link: https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav
 
-### 8. Federal court blocks Trump administration's posting of unredacted 'USAID files' [8/10]
+### 9. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
+
+The more people interact with AI, the more they dislike it and fear for the future.
+
+Link: https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
+
+### 10. Jensen Huang’s Testimony Needs to Usher in a New Era of Accountability [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Elizabeth Spiers The Nvidia CEO faced serious public scrutiny for one of the first times in his career—and now all the other corruptionists on high must follow suit.
+
+Link: https://www.thenation.com/article/politics/jensen-huang-nvidia-congress-corruption/
+
+### 11. Federal court blocks Trump administration's posting of unredacted 'USAID files' [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
@@ -105,25 +132,16 @@ That's how the Trump administration refers to unredacted emails and other USAID 
 
 Link: https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid
 
-### 9. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down [8/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-The forum for the video game War Thunder is shutting down after more than a decade.
-
-Link: https://www.404media.co/war-thunder-shutting-down/
-
-### 10. 'AI is not the 4th branch of government': A lawmaker wants to set limits [8/10]
+### 12. Inside one company's plans to mass-produce nuclear power [7/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-"AI is not the 4th branch of government," said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.
+Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.
 
-Link: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban
+Link: https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump
 
-### 11. Babylon 5 Rewatch: Crusade’s “The Rules of the Game” [7/10]
+### 13. Babylon 5 Rewatch: Crusade’s “The Rules of the Game” [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -131,24 +149,6 @@ Link: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban
 Gideon meets with an ambassador on Babylon 5, and Eilerson runs into his ex-wife... The post Babylon 5 Rewatch: Crusade ’s “The Rules of the Game” appeared first on Reactor .
 
 Link: https://reactormag.com/babylon-5-rewatch-crusades-the-rules-of-the-game/
-
-### 12. Is America’s Authoritarian Moment Over? [7/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Sasha Abramsky Democrats may now be in power in Congress. But Steve Miller and Donald Trump can still wield power. The post Is America’s Authoritarian Moment Over? appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/is-americas-authoritarian-moment-over/
-
-### 13. How Can KY Look Into More Child Maltreatment Reports and Save Lives? [7/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Around 3 a.m. on April 16, 2024, a Louisville toddler drank from a cup of “bong water” containing methamphetamine and nearly died.
-
-Link: https://www.the74million.org/article/how-can-ky-look-into-more-child-maltreatment-reports-advocates-have-ideas/
 
 ## YouTube
 
@@ -170,18 +170,18 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=wD6PIkC2mBg
 
-### Never Tip The Waiter After Your Food... [8/10]
+### Never Tip The Waiter After Your Food... [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.
 
 Link: https://www.youtube.com/watch?v=O66CZCdPrC0
 
-### U.S. marks 85th anniversary of the attack on Pearl Harbor [9/10]
+### U.S. marks 85th anniversary of the attack on Pearl Harbor [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Today marks 85 years since Japanese forces attacked the Pearl Harbor Naval Station in Hawaii, launching the U.S. into World War II.
@@ -278,7 +278,16 @@ Link: https://www.youtube.com/watch?v=aSXH-kY6r6c
 
 Link: https://www.youtube.com/watch?v=EdhbCbJ17b0
 
-### Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy [10/10]
+### Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
+
+Link: https://www.youtube.com/watch?v=GUS5QAk3ly8
+
+### Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy [9/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -287,18 +296,18 @@ This video is brought to you by Level One Game Shop, Kansas City's most magnific
 
 Link: https://www.youtube.com/watch?v=YWIE73VR0jo
 
-### An Auditory Tour of Sea of Stars (feat. Eric W. Brown) | Storycraft [8/10]
+### An Auditory Tour of Sea of Stars (feat. Eric W. Brown) | Storycraft [7/10]
 **Creator:** Second Wind  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 In this episode of Storycraft, Jess chats with musician, composer, and audio designer Eric W. Brown about creating the soundscape in Sea of Stars. Photosensitivity warning: This video contains sequences with flashing/strobing lights.
 
 Link: https://www.youtube.com/watch?v=OoY_1yOXfoA
 
-### Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast [9/10]
+### Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.

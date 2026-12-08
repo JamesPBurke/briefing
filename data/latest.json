@@ -1,80 +1,110 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-08T05:00:01.552384Z",
-  "generatedAtDisplay": "2026-12-08 12:00 AM EST",
+  "generatedAt": "2026-12-08T14:00:01.707839Z",
+  "generatedAtDisplay": "2026-12-08 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, CS education / AI policy, AI / computing. The strongest items in this run are Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true, In California, Performing Arts Education Is Preparing Kids for the Workforce, and Balancing Precision Learning and Agency in Schools in the Age of AI.",
+  "summary": "Today's sweep leans toward CS education / AI policy, AI / computing, AI / privacy. The strongest items in this run are The Verge’s 2026 in review, Opinion: Student Voice Is the Missing Piece in School Improvement, and New York Times sues SpaceX over Grok copyright infringement.",
   "mainItems": [
     {
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "published": "2026-12-07T23:53:58+00:00",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's…",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "In California, Performing Arts Education Is Preparing Kids for the Workforce",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/in-california-performing-arts-education-is-preparing-kids-for-the-workforce/",
-      "published": "2026-12-07T19:30:00+00:00",
-      "summary": "Debora Wondercheck has taught music for many years in California, but one of her most rewarding experiences was watching a student with dyslexia blossom while learning to read music and play trumpet.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Balancing Precision Learning and Agency in Schools in the Age of AI",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/balancing-precision-learning-and-agency-in-schools-in-the-age-of-ai/",
-      "published": "2026-12-07T17:37:12+00:00",
-      "summary": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the…",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-      "source": "Ars Technica",
-      "category": "Democracy / press freedom",
-      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-      "published": "2026-12-07T12:18:49+00:00",
-      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "title": "The Verge’s 2026 in review",
       "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "published": "2026-12-07T20:54:50+00:00",
-      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV.",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "published": "2026-12-08T13:35:49+00:00",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
+      "score": 10
     },
     {
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "title": "Opinion: Student Voice Is the Missing Piece in School Improvement",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/student-voice-is-the-missing-piece-in-school-improvement/",
+      "published": "2026-12-08T13:30:00+00:00",
+      "summary": "To assess progress, educational institutions routinely evaluate exam results, attendance records, behavioral reports and completion rates.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "source": "The Verge",
+      "category": "AI / privacy",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "published": "2026-12-08T13:09:28+00:00",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 10
+    },
+    {
+      "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
+      "source": "Rock Paper Shotgun",
+      "category": "Security / computing",
+      "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+      "published": "2026-12-08T12:35:20+00:00",
+      "summary": "It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update .",
+      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
+      "score": 10
+    },
+    {
+      "title": "Laptops in 2026 are all about the haves and the have-nots",
       "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "published": "2026-12-07T20:22:14+00:00",
-      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.",
+      "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+      "published": "2026-12-08T12:05:17+00:00",
+      "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
+      "score": 10
     },
     {
-      "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
+      "title": "There Is Power in a Name: Where CS Belongs in ELA",
+      "source": "CSTA",
+      "category": "Education / pedagogy",
+      "url": "https://csteachers.org/there-is-power-in-a-name-where-cs-belongs-in-ela/",
+      "published": "2026-12-08T12:00:00+00:00",
+      "summary": "How do we reimagine a space where computer science becomes part of our students’ learning experiences? How can we make... The post There Is Power in a Name: Where CS Belongs in ELA appeared first on Computer Science Teachers Association .",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "As Google Ties Search to AI, Districts Search for Ways to Escape",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/",
+      "published": "2026-12-08T11:30:00+00:00",
+      "summary": "In the month since the tech giant Google said it would inextricably link its ubiquitous Search tool to its web browser’s AI functions, educators have been scrambling to figure out whether to forsake Google Search altogether in order to…",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
       "source": "Rock Paper Shotgun",
       "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
-      "published": "2026-12-07T13:30:00+00:00",
-      "summary": "The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim.",
+      "url": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
+      "published": "2026-12-08T11:26:50+00:00",
+      "summary": "A boilerplate disclosure that \"generative AI may have been used\" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
+      "score": 10
+    },
+    {
+      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+      "published": "2026-12-08T13:31:38+00:00",
+      "summary": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Jensen Huang’s Testimony Needs to Usher in a New Era of Accountability",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/jensen-huang-nvidia-congress-corruption/",
+      "published": "2026-12-08T10:30:00+00:00",
+      "summary": "Elizabeth Spiers The Nvidia CEO faced serious public scrutiny for one of the first times in his career—and now all the other corruptionists on high must follow suit.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
     },
     {
       "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
@@ -87,24 +117,14 @@
       "score": 8
     },
     {
-      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/war-thunder-shutting-down/",
-      "published": "2026-12-07T20:52:13+00:00",
-      "summary": "The forum for the video game War Thunder is shutting down after more than a decade.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+      "title": "Inside one company's plans to mass-produce nuclear power",
       "source": "NPR Tech",
       "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-      "published": "2026-12-07T10:00:00+00:00",
-      "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "published": "2026-12-08T10:00:00+00:00",
+      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8
+      "score": 7
     },
     {
       "title": "Babylon 5 Rewatch: Crusade’s “The Rules of the Game”",
@@ -114,26 +134,6 @@
       "published": "2026-12-07T18:00:00+00:00",
       "summary": "Gideon meets with an ambassador on Babylon 5, and Eilerson runs into his ex-wife... The post Babylon 5 Rewatch: Crusade ’s “The Rules of the Game” appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 7
-    },
-    {
-      "title": "Is America’s Authoritarian Moment Over?",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/is-americas-authoritarian-moment-over/",
-      "published": "2026-12-07T17:00:00+00:00",
-      "summary": "Sasha Abramsky Democrats may now be in power in Congress. But Steve Miller and Donald Trump can still wield power. The post Is America’s Authoritarian Moment Over? appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 7
-    },
-    {
-      "title": "How Can KY Look Into More Child Maltreatment Reports and Save Lives?",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/how-can-ky-look-into-more-child-maltreatment-reports-advocates-have-ideas/",
-      "published": "2026-12-07T15:30:00+00:00",
-      "summary": "Around 3 a.m. on April 16, 2024, a Louisville toddler drank from a cup of “bong water” containing methamphetamine and nearly died.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 7
     }
   ],
@@ -168,8 +168,8 @@
       "published": "2026-12-07T19:40:03+00:00",
       "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "U.S. marks 85th anniversary of the attack on Pearl Harbor",
@@ -179,8 +179,8 @@
       "published": "2026-12-07T20:00:59+00:00",
       "summary": "Today marks 85 years since Japanese forces attacked the Pearl Harbor Naval Station in Hawaii, launching the U.S. into World War II.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "The parents of Nolan Wells continues to search for answers about their son's death",
@@ -293,6 +293,17 @@
       "verdict": "Summary is enough"
     },
     {
+      "title": "Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=GUS5QAk3ly8",
+      "published": "2026-12-08T13:04:48+00:00",
+      "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
       "title": "Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy",
       "source": "Second Wind",
       "category": "Games / criticism",
@@ -300,7 +311,7 @@
       "published": "2026-12-08T02:11:41+00:00",
       "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10,
+      "score": 9,
       "verdict": "Watch it"
     },
     {
@@ -311,8 +322,8 @@
       "published": "2026-12-07T21:00:18+00:00",
       "summary": "In this episode of Storycraft, Jess chats with musician, composer, and audio designer Eric W. Brown about creating the soundscape in Sea of Stars. Photosensitivity warning: This video contains sequences with flashing/strobing lights.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast",
@@ -322,8 +333,8 @@
       "published": "2026-12-07T19:19:18+00:00",
       "summary": "This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday",
@@ -714,7 +725,7 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 19,
+    "youtubeCount": 20,
     "trailerCount": 23,
     "sourceCount": 21
   }
