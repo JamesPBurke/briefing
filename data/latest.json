@@ -1,11 +1,91 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-09T05:00:02.028982Z",
-  "generatedAtDisplay": "2026-12-09 12:00 AM EST",
+  "generatedAt": "2026-12-09T14:00:01.846829Z",
+  "generatedAtDisplay": "2026-12-09 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are How ChatGPT helped Canadian school shooter plan an attack and avoid detection, Brand-new PS5 games can ship on disc in 2028, and Anthropic blocks Claude from cybersecurity research that could crack encryption.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up, The Download: AI maps the world, and reverse game theory, and After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year.",
   "mainItems": [
+    {
+      "title": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
+      "published": "2026-12-09T13:30:00+00:00",
+      "summary": "Do you think Geoff Keighley gives himself a lashing anytime something gets leaked ahead of The Game Awards.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "published": "2026-12-09T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+      "source": "Rock Paper Shotgun",
+      "category": "AI / privacy",
+      "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+      "published": "2026-12-09T12:30:00+00:00",
+      "summary": "Valve sure have been in the news a lot for reasons I'm sure they're not entirely happy about, huh? And here they are once again, this time over a lawsuit.",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 10
+    },
+    {
+      "title": "NEA: Governors Should Reject Federal Scholarship Tax Credit Program",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/nea-governors-should-reject-federal-scholarship-tax-credit-program/",
+      "published": "2026-12-09T12:01:00+00:00",
+      "summary": "The nation’s largest teachers union is calling for governors to reject participation in the Trump administration’s Federal Scholarship Tax Credit program, citing what it calls murky regulations and a lack of accountability.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Missing School Delivers ‘a Punch’ for Both Absent and Non-Absent Students",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/missing-school-delivers-a-punch-for-both-absent-and-non-absent-students/",
+      "published": "2026-12-09T11:30:00+00:00",
+      "summary": "Missing a lot of school not only hurts the academic performance of students who are frequently absent; it also drags down the test scores of their classmates, new data shows.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "published": "2026-12-09T11:21:14+00:00",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "The Legal War Against Campus Palestine Activism",
+      "source": "The Nation",
+      "category": "CS education / AI policy",
+      "url": "https://www.thenation.com/article/activism/palestine-campus-activism-lawfare-conspiracy-ihra-nspm7/",
+      "published": "2026-12-09T10:00:00+00:00",
+      "summary": "National Students for Justice in Palestine The government’s lawfare strategy is landing organizers in legal trouble. Some are now facing conspiracy charges with decades-long prison sentences.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+      "published": "2026-12-09T09:31:00+00:00",
+      "summary": "Sony has reportedly given publishers and developers until 1st December 2027 to order discs for new PlayStation games, after which, games are expected to be available digitally only. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
     {
       "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
       "source": "NPR Tech",
@@ -17,113 +97,33 @@
       "score": 10
     },
     {
-      "title": "Brand-new PS5 games can ship on disc in 2028",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-      "published": "2026-12-08T21:31:54+00:00",
-      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "published": "2026-12-08T21:31:00+00:00",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "published": "2026-12-08T20:23:37+00:00",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Opinion: How Grand Theft Auto VI Can Show Students the Road to Future STEM Careers",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/how-grand-theft-auto-vi-can-show-students-the-road-to-future-stem-careers/",
-      "published": "2026-12-08T19:30:00+00:00",
-      "summary": "When the much-anticipated Grand Theft Auto VI arrived in November, it wasn’t just the gaming community that paid attention. Some schools even prepared for mass absences.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-      "published": "2026-12-08T19:23:46+00:00",
-      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
-      "published": "2026-12-08T19:11:30+00:00",
-      "summary": "Last week, the director of Crusader Kings 3 admitted to using AI to help write the game's latest DLC .",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
-      "source": "Rock Paper Shotgun",
-      "category": "Security / computing",
-      "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-      "published": "2026-12-08T12:35:20+00:00",
-      "summary": "It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update .",
-      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
-      "score": 9
-    },
-    {
-      "title": "There Is Power in a Name: Where CS Belongs in ELA",
-      "source": "CSTA",
-      "category": "Education / pedagogy",
-      "url": "https://csteachers.org/there-is-power-in-a-name-where-cs-belongs-in-ela/",
-      "published": "2026-12-08T12:00:00+00:00",
-      "summary": "How do we reimagine a space where computer science becomes part of our students’ learning experiences? How can we make... The post There Is Power in a Name: Where CS Belongs in ELA appeared first on Computer Science Teachers Association .",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-      "published": "2026-12-09T00:00:54+00:00",
-      "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
+      "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-      "published": "2026-12-08T20:00:32+00:00",
-      "summary": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
+      "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+      "published": "2026-12-09T12:00:00+00:00",
+      "summary": "As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
     },
     {
-      "title": "An Open Letter to Frontier AI Lab Engineers and Researchers",
+      "title": "America Was Founded in Revolt Against Empire. Trump Wants to Build One.",
       "source": "The Nation",
       "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/",
-      "published": "2026-12-08T20:00:00+00:00",
-      "summary": "Ira Helfand, Philip Webber Nobel laureate Dmitry Muratov, AI pioneer Dr. Stuart Russell, and over 40 disarmament leaders call on frontier lab workers to draw a line before their leverage disappears.",
+      "url": "https://www.thenation.com/article/world/trump-oil-wars-american-anti-imperialism/",
+      "published": "2026-12-09T10:00:00+00:00",
+      "summary": "Sina Toossi Opposition to Trump’s wars must be grounded in more than their material costs to Americans. We must reject the imperial conception of our country’s place in the world. The post America Was Founded in Revolt Against Empire.",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
+    },
+    {
+      "title": "Study finds retraining the brain could help those with chronic pain",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+      "published": "2026-12-09T09:43:01+00:00",
+      "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be more flexible may help.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
     },
     {
@@ -150,17 +150,6 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "The End of \"Set & Forget\" Security - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE",
-      "published": "2026-12-06T13:00:30+00:00",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
       "title": "Sperm Whales & Blowholes",
       "source": "WIRED",
       "category": "Tech / media",
@@ -168,8 +157,8 @@
       "published": "2026-12-09T00:00:02+00:00",
       "summary": "Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Marine Biologist Answers Deep Sea Questions",
@@ -179,8 +168,8 @@
       "published": "2026-12-08T17:02:02+00:00",
       "summary": "Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Never Tip The Waiter After Your Food...",
@@ -201,8 +190,8 @@
       "published": "2026-12-09T00:30:34+00:00",
       "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched from Florida’s Kennedy Space Center last August. Roman is designed to take really big, sharp pictures.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Iran allows women to legally drive motorcycles again",
@@ -212,8 +201,8 @@
       "published": "2026-12-08T23:00:40+00:00",
       "summary": "Following months of political debate, women in Iran are now allowed to get a motorcycle license and legally drive them for the first time in nearly 50 years — but the new permits come with conditions.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Trump wants to use TikTok settlement money to pay for his arch in D.C.",
@@ -223,8 +212,8 @@
       "published": "2026-12-08T17:00:38+00:00",
       "summary": "Legal watchdogs say the Trump administration’s plans to use $300 million from a settlement with TikTok to pay for its triumphal arch in Washington, D.C., are illegal. The settlement was about guarding children’s online privacy.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Alexandria Ocasio-Cortez says she’ll run for Senate",
@@ -333,8 +322,8 @@
       "published": "2026-12-08T21:27:04+00:00",
       "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy",
@@ -493,6 +482,28 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Chasing Shadows | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=Ee-BNzBw77E",
+      "published": "2026-12-09T09:00:00+00:00",
+      "summary": "#ChasingShadows An intense chase between a con artist who operates hiding behind multiple fake identities, and a determined cop who is willing to bring him down at any cost.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The von Fersens | First Look | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=kYbfy6tL7kY",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Prepare to meet Sweden's most seductive siblings, Sophie (Alva Bratt) and Axel von Fersen (Christian Fandango) in the breathtaking period romance The von Fersens, coming in 2027 to Netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Dad’s House | Official Trailer | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -500,7 +511,7 @@
       "published": "2026-12-08T18:30:00+00:00",
       "summary": "In small-town suburban Australia, twelve year old child of divorce, Sean, spends every second weekend with his laidback, but well meaning dad, Ian.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -598,28 +609,6 @@
       "url": "https://www.youtube.com/watch?v=OCdw-QVXUbU",
       "published": "2026-12-04T14:00:00+00:00",
       "summary": "Suffocating in a loveless marriage to Adam (Jamie Dornan), Nicola’s (Mackenzie Davis) life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee (also Jamie Dornan) comes crashing back into her life, and their tangled…",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=mJHhUkArDAQ",
-      "published": "2026-12-04T12:00:00+00:00",
-      "summary": "Is the love we carry enough to begin again? Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Turn of Fate | Official Teaser | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=GJSG6BbZ_3I",
-      "published": "2026-12-04T11:00:00+00:00",
-      "summary": "When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
@@ -747,7 +736,7 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 22,
+    "youtubeCount": 21,
     "trailerCount": 23,
     "sourceCount": 21
   }

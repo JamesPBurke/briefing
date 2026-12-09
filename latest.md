@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-09T05:00:02.028982Z
+Generated: 2026-12-09T14:00:01.846829Z
 
-Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are How ChatGPT helped Canadian school shooter plan an attack and avoid detection, Brand-new PS5 games can ship on disc in 2028, and Anthropic blocks Claude from cybersecurity research that could crack encryption.
+Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up, The Download: AI maps the world, and reverse game theory, and After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year.
 
 ## Briefing
 
@@ -33,7 +33,79 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. How ChatGPT helped Canadian school shooter plan an attack and avoid detection [10/10]
+### 1. Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Do you think Geoff Keighley gives himself a lashing anytime something gets leaked ahead of The Game Awards.
+
+Link: https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up
+
+### 2. The Download: AI maps the world, and reverse game theory [10/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
+
+Link: https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/
+
+### 3. After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+Valve sure have been in the news a lot for reasons I'm sure they're not entirely happy about, huh? And here they are once again, this time over a lawsuit.
+
+Link: https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year
+
+### 4. NEA: Governors Should Reject Federal Scholarship Tax Credit Program [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+The nation’s largest teachers union is calling for governors to reject participation in the Trump administration’s Federal Scholarship Tax Credit program, citing what it calls murky regulations and a lack of accountability.
+
+Link: https://www.the74million.org/article/nea-governors-should-reject-federal-scholarship-tax-credit-program/
+
+### 5. Missing School Delivers ‘a Punch’ for Both Absent and Non-Absent Students [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+Missing a lot of school not only hurts the academic performance of students who are frequently absent; it also drags down the test scores of their classmates, new data shows.
+
+Link: https://www.the74million.org/article/missing-school-delivers-a-punch-for-both-absent-and-non-absent-students/
+
+### 6. New York governor says she made ‘over 500’ reforms with the help of AI [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms
+
+### 7. The Legal War Against Campus Palestine Activism [10/10]
+**Source:** The Nation  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+National Students for Justice in Palestine The government’s lawfare strategy is landing organizers in legal trouble. Some are now facing conspiracy charges with decades-long prison sentences.
+
+Link: https://www.thenation.com/article/activism/palestine-campus-activism-lawfare-conspiracy-ihra-nspm7/
+
+### 8. Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Sony has reportedly given publishers and developers until 1st December 2027 to order discs for new PlayStation games, after which, games are expected to be available digitally only. Read more
+
+Link: https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away
+
+### 9. How ChatGPT helped Canadian school shooter plan an attack and avoid detection [10/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -42,104 +114,32 @@ Despite internal warnings, the company failed to alert the authorities to the sh
 
 Link: https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting
 
-### 2. Brand-new PS5 games can ship on disc in 2028 [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports.
-
-Link: https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline
-
-### 3. Anthropic blocks Claude from cybersecurity research that could crack encryption [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
-
-### 4. DOJ links Megaspeed to alleged Nvidia chip smuggling [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.
-
-Link: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
-
-### 5. Opinion: How Grand Theft Auto VI Can Show Students the Road to Future STEM Careers [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-When the much-anticipated Grand Theft Auto VI arrived in November, it wasn’t just the gaming community that paid attention. Some schools even prepared for mass absences.
-
-Link: https://www.the74million.org/article/how-grand-theft-auto-vi-can-show-students-the-road-to-future-stem-careers/
-
-### 6. Vampire Survivors is joining Netflix’s TV games lineup [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller.
-
-Link: https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game
-
-### 7. Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Last week, the director of Crusader Kings 3 admitted to using AI to help write the game's latest DLC .
-
-Link: https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it
-
-### 8. Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Security / computing  
-**Why it matters:** Relevant to systems, infrastructure, and technical risk.
-
-It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update .
-
-Link: https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now
-
-### 9. There Is Power in a Name: Where CS Belongs in ELA [9/10]
-**Source:** CSTA  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-How do we reimagine a space where computer science becomes part of our students’ learning experiences? How can we make... The post There Is Power in a Name: Where CS Belongs in ELA appeared first on Computer Science Teachers Association .
-
-Link: https://csteachers.org/there-is-power-in-a-name-where-cs-belongs-in-ela/
-
-### 10. It's the first study to gauge what actually happened with HIV deaths after USAID cuts [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.
-
-Link: https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia
-
-### 11. Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project [8/10]
+### 10. How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
 
-404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”
+As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.
 
-Link: https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/
+Link: https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/
 
-### 12. An Open Letter to Frontier AI Lab Engineers and Researchers [8/10]
+### 11. America Was Founded in Revolt Against Empire. Trump Wants to Build One. [8/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Ira Helfand, Philip Webber Nobel laureate Dmitry Muratov, AI pioneer Dr. Stuart Russell, and over 40 disarmament leaders call on frontier lab workers to draw a line before their leverage disappears.
+Sina Toossi Opposition to Trump’s wars must be grounded in more than their material costs to Americans. We must reject the imperial conception of our country’s place in the world. The post America Was Founded in Revolt Against Empire.
 
-Link: https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/
+Link: https://www.thenation.com/article/world/trump-oil-wars-american-anti-imperialism/
+
+### 12. Study finds retraining the brain could help those with chronic pain [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+A study in Science Advances suggests that those with chronic back pain may gravitate towards a "punishment-learning" brain state, and that treatments that encourage the brain to be more flexible may help.
+
+Link: https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain
 
 ### 13. Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London [8/10]
 **Source:** Reactor  
@@ -161,27 +161,18 @@ Link: https://reactormag.com/blue-eye-samurai-season-2-trailer-takes-mizus-reven
 
 Link: https://www.youtube.com/watch?v=9cAkSBXcPUk
 
-### The End of "Set & Forget" Security - Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
-
-Link: https://www.youtube.com/watch?v=7ho6vc1HCuE
-
-### Sperm Whales & Blowholes [8/10]
+### Sperm Whales & Blowholes [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.
 
 Link: https://www.youtube.com/watch?v=PU_n0CR3-es
 
-### Marine Biologist Answers Deep Sea Questions [9/10]
+### Marine Biologist Answers Deep Sea Questions [8/10]
 **Creator:** WIRED  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.
@@ -197,27 +188,27 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=O66CZCdPrC0
 
-### NASA releases its first images from the Roman Space Telescope [8/10]
+### NASA releases its first images from the Roman Space Telescope [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched from Florida’s Kennedy Space Center last August. Roman is designed to take really big, sharp pictures.
 
 Link: https://www.youtube.com/watch?v=AbcV6rJjLI4
 
-### Iran allows women to legally drive motorcycles again [9/10]
+### Iran allows women to legally drive motorcycles again [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Following months of political debate, women in Iran are now allowed to get a motorcycle license and legally drive them for the first time in nearly 50 years — but the new permits come with conditions.
 
 Link: https://www.youtube.com/watch?v=Iz9HaeoqTXQ
 
-### Trump wants to use TikTok settlement money to pay for his arch in D.C. [9/10]
+### Trump wants to use TikTok settlement money to pay for his arch in D.C. [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Legal watchdogs say the Trump administration’s plans to use $300 million from a settlement with TikTok to pay for its triumphal arch in Washington, D.C., are illegal. The settlement was about guarding children’s online privacy.
@@ -305,9 +296,9 @@ Link: https://www.youtube.com/watch?v=8clVIdWu9es
 
 Link: https://www.youtube.com/watch?v=KJ_GlL_xdeI
 
-### Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast [8/10]
+### Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast [7/10]
 **Creator:** Second Wind  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
@@ -469,7 +460,25 @@ Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usane
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
 
-### Dad’s House | Official Trailer | Netflix [10/10]
+### Chasing Shadows | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+#ChasingShadows An intense chase between a con artist who operates hiding behind multiple fake identities, and a determined cop who is willing to bring him down at any cost.
+
+Link: https://www.youtube.com/watch?v=Ee-BNzBw77E
+
+### The von Fersens | First Look | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Prepare to meet Sweden's most seductive siblings, Sophie (Alva Bratt) and Axel von Fersen (Christian Fandango) in the breathtaking period romance The von Fersens, coming in 2027 to Netflix.
+
+Link: https://www.youtube.com/watch?v=kYbfy6tL7kY
+
+### Dad’s House | Official Trailer | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -558,24 +567,6 @@ Link: https://www.youtube.com/watch?v=9MQqV1q2X6o
 Suffocating in a loveless marriage to Adam (Jamie Dornan), Nicola’s (Mackenzie Davis) life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee (also Jamie Dornan) comes crashing back into her life, and their tangled…
 
 Link: https://www.youtube.com/watch?v=OCdw-QVXUbU
-
-### Jo Bachay Hain Sang Samait Lo | Now Playing | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Is the love we carry enough to begin again? Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.
-
-Link: https://www.youtube.com/watch?v=mJHhUkArDAQ
-
-### Turn of Fate | Official Teaser | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.
-
-Link: https://www.youtube.com/watch?v=GJSG6BbZ_3I
 
 ### Heated Rivalry Season 1 Blooper Reel [6/10]
 **Source:** HBO Max  
