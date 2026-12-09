@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-08T14:00:01.707839Z
+Generated: 2026-12-09T05:00:02.028982Z
 
-Today's sweep leans toward CS education / AI policy, AI / computing, AI / privacy. The strongest items in this run are The Verge’s 2026 in review, Opinion: Student Voice Is the Missing Piece in School Improvement, and New York Times sues SpaceX over Grok copyright infringement.
+Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are How ChatGPT helped Canadian school shooter plan an attack and avoid detection, Brand-new PS5 games can ship on disc in 2028, and Anthropic blocks Claude from cybersecurity research that could crack encryption.
 
 ## Briefing
 
@@ -33,34 +33,70 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. The Verge’s 2026 in review [10/10]
+### 1. How ChatGPT helped Canadian school shooter plan an attack and avoid detection [10/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.
+
+Link: https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting
+
+### 2. Brand-new PS5 games can ship on disc in 2028 [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.
+Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports.
 
-Link: https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables
+Link: https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline
 
-### 2. Opinion: Student Voice Is the Missing Piece in School Improvement [10/10]
+### 3. Anthropic blocks Claude from cybersecurity research that could crack encryption [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+
+### 4. DOJ links Megaspeed to alleged Nvidia chip smuggling [10/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.
+
+Link: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+
+### 5. Opinion: How Grand Theft Auto VI Can Show Students the Road to Future STEM Careers [10/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
 
-To assess progress, educational institutions routinely evaluate exam results, attendance records, behavioral reports and completion rates.
+When the much-anticipated Grand Theft Auto VI arrived in November, it wasn’t just the gaming community that paid attention. Some schools even prepared for mass absences.
 
-Link: https://www.the74million.org/article/student-voice-is-the-missing-piece-in-school-improvement/
+Link: https://www.the74million.org/article/how-grand-theft-auto-vi-can-show-students-the-road-to-future-stem-careers/
 
-### 3. New York Times sues SpaceX over Grok copyright infringement [10/10]
+### 6. Vampire Survivors is joining Netflix’s TV games lineup [10/10]
 **Source:** The Verge  
-**Category:** AI / privacy  
-**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.
+Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
+Link: https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game
 
-### 4. Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now [10/10]
+### 7. Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Last week, the director of Crusader Kings 3 admitted to using AI to help write the game's latest DLC .
+
+Link: https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it
+
+### 8. Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Security / computing  
 **Why it matters:** Relevant to systems, infrastructure, and technical risk.
@@ -69,16 +105,7 @@ It seems there'll be no routine testing done by Atlas or P-body for the time bei
 
 Link: https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now
 
-### 5. Laptops in 2026 are all about the haves and the have-nots [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before.
-
-Link: https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia
-
-### 6. There Is Power in a Name: Where CS Belongs in ELA [10/10]
+### 9. There Is Power in a Name: Where CS Belongs in ELA [9/10]
 **Source:** CSTA  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -87,70 +114,52 @@ How do we reimagine a space where computer science becomes part of our students�
 
 Link: https://csteachers.org/there-is-power-in-a-name-where-cs-belongs-in-ela/
 
-### 7. As Google Ties Search to AI, Districts Search for Ways to Escape [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-In the month since the tech giant Google said it would inextricably link its ubiquitous Search tool to its web browser’s AI functions, educators have been scrambling to figure out whether to forsake Google Search altogether in order to…
-
-Link: https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/
-
-### 8. Marvel's Iron Man Steam page reportedly sees EA disclosure that "generative AI may have been used" fly in, out, and back again like Tony Stark with a broken sat-nav [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-A boilerplate disclosure that "generative AI may have been used" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged.
-
-Link: https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav
-
-### 9. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It [8/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-The more people interact with AI, the more they dislike it and fear for the future.
-
-Link: https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
-
-### 10. Jensen Huang’s Testimony Needs to Usher in a New Era of Accountability [8/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Elizabeth Spiers The Nvidia CEO faced serious public scrutiny for one of the first times in his career—and now all the other corruptionists on high must follow suit.
-
-Link: https://www.thenation.com/article/politics/jensen-huang-nvidia-congress-corruption/
-
-### 11. Federal court blocks Trump administration's posting of unredacted 'USAID files' [8/10]
+### 10. It's the first study to gauge what actually happened with HIV deaths after USAID cuts [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
 
-That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.
+After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.
 
-Link: https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid
+Link: https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia
 
-### 12. Inside one company's plans to mass-produce nuclear power [7/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 11. Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.
+404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”
 
-Link: https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump
+Link: https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/
 
-### 13. Babylon 5 Rewatch: Crusade’s “The Rules of the Game” [7/10]
+### 12. An Open Letter to Frontier AI Lab Engineers and Researchers [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Ira Helfand, Philip Webber Nobel laureate Dmitry Muratov, AI pioneer Dr. Stuart Russell, and over 40 disarmament leaders call on frontier lab workers to draw a line before their leverage disappears.
+
+Link: https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/
+
+### 13. Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London [8/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-Gideon meets with an ambassador on Babylon 5, and Eilerson runs into his ex-wife... The post Babylon 5 Rewatch: Crusade ’s “The Rules of the Game” appeared first on Reactor .
+The second and final season will start streaming on Netflix on January 19, 2027 The post Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London appeared first on Reactor .
 
-Link: https://reactormag.com/babylon-5-rewatch-crusades-the-rules-of-the-game/
+Link: https://reactormag.com/blue-eye-samurai-season-2-trailer-takes-mizus-revenge-to-london/
 
 ## YouTube
+
+### This Free AI Just Made AI Subscriptions Look Ridiculous [8/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.
+
+Link: https://www.youtube.com/watch?v=9cAkSBXcPUk
 
 ### The End of "Set & Forget" Security - Computerphile [7/10]
 **Creator:** Computerphile  
@@ -161,14 +170,23 @@ Computerphile is supported by Jane Street. Learn more about them (and exciting c
 
 Link: https://www.youtube.com/watch?v=7ho6vc1HCuE
 
-### Quantum Computer Bigger than the Observable Universe? - Computerphile [6/10]
-**Creator:** Computerphile  
-**Verdict:** Summary is enough  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### Sperm Whales & Blowholes [8/10]
+**Creator:** WIRED  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
 
-Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.
 
-Link: https://www.youtube.com/watch?v=wD6PIkC2mBg
+Link: https://www.youtube.com/watch?v=PU_n0CR3-es
+
+### Marine Biologist Answers Deep Sea Questions [9/10]
+**Creator:** WIRED  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.
+
+Link: https://www.youtube.com/watch?v=UinjqyICyZ0
 
 ### Never Tip The Waiter After Your Food... [7/10]
 **Creator:** WIRED  
@@ -179,6 +197,42 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=O66CZCdPrC0
 
+### NASA releases its first images from the Roman Space Telescope [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched from Florida’s Kennedy Space Center last August. Roman is designed to take really big, sharp pictures.
+
+Link: https://www.youtube.com/watch?v=AbcV6rJjLI4
+
+### Iran allows women to legally drive motorcycles again [9/10]
+**Creator:** NPR  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Following months of political debate, women in Iran are now allowed to get a motorcycle license and legally drive them for the first time in nearly 50 years — but the new permits come with conditions.
+
+Link: https://www.youtube.com/watch?v=Iz9HaeoqTXQ
+
+### Trump wants to use TikTok settlement money to pay for his arch in D.C. [9/10]
+**Creator:** NPR  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Legal watchdogs say the Trump administration’s plans to use $300 million from a settlement with TikTok to pay for its triumphal arch in Washington, D.C., are illegal. The settlement was about guarding children’s online privacy.
+
+Link: https://www.youtube.com/watch?v=E5tEArD5rlQ
+
+### Alexandria Ocasio-Cortez says she’ll run for Senate [6/10]
+**Creator:** NPR  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to your current interest graph.
+
+Democratic Congresswoman Alexandria Ocasio-Cortez has announced that she’s running for Chuck Schumer’s Senate seat. Schumer plans to retire when his term ends in 2028.
+
+Link: https://www.youtube.com/watch?v=W382MZTtr1s
+
 ### U.S. marks 85th anniversary of the attack on Pearl Harbor [8/10]
 **Creator:** NPR  
 **Verdict:** Worth watching  
@@ -188,9 +242,9 @@ Today marks 85 years since Japanese forces attacked the Pearl Harbor Naval Stati
 
 Link: https://www.youtube.com/watch?v=tDJaNodGu2c
 
-### The parents of Nolan Wells continues to search for answers about their son's death [7/10]
+### The parents of Nolan Wells continues to search for answers about their son's death [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Since the death of Nolan Wells in July, many observers have questioned whether he may have somehow been less safe as a Black teenager among a group of white friends in Mississippi.
@@ -206,36 +260,27 @@ Sen. Chuck Schumer, of New York, says he won’t run for reelection in 2028. The
 
 Link: https://www.youtube.com/watch?v=vR0JsmJqtFQ
 
-### Little bunting, common in southern Asia, Siberia, spotted in a park in Denver [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Birdwatchers have had the very rare opportunity to see a bird from Southern Asia in Colorado this week after one was discovered in a local park.⁠ ⁠ A little bunting was spotted in Denver’s Washington Park.
-
-Link: https://www.youtube.com/watch?v=bENIBpAL7M0
-
-### Pantone’s 2027 color of the year is Aqua Splash [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-The Pantone Color Institute has named its 2027 color of the year: “Aqua Splash,” a sea-foam blue-green chosen, the company says, to refresh and revive, to motivate and sharpen focus — and a departure from the company’s neutral tone picks…
-
-Link: https://www.youtube.com/watch?v=QDASbe82v7Q
-
-### Did Targeting 60FPS Hold Back Graphics Quality In This Generation? [7/10]
+### New Halo Developer Studio Revealed - And Why The Challenge Ahead Is Huge [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=B60yNwbeAnk
+
+### Did Targeting 60FPS Hold Back Graphics Quality In This Generation? [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
 
 Link: https://www.youtube.com/watch?v=_cAL4CMMbc0
 
-### After All The Hype, Is Cyberpunk 2077 Better Than Grand Theft Auto 6? [7/10]
+### After All The Hype, Is Cyberpunk 2077 Better Than Grand Theft Auto 6? [6/10]
 **Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -260,24 +305,6 @@ Link: https://www.youtube.com/watch?v=8clVIdWu9es
 
 Link: https://www.youtube.com/watch?v=KJ_GlL_xdeI
 
-### Grand Theft Auto 6 Ray Tracing vs Cyberpunk 2077/Alan Wake 2 Path Tracing - Which Looks Better? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=aSXH-kY6r6c
-
-### CDPR Says The Witcher 4 Will Be As Much Of A Leap As GTA 6 [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=EdhbCbJ17b0
-
 ### Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast [8/10]
 **Creator:** Second Wind  
 **Verdict:** Worth watching  
@@ -287,9 +314,9 @@ This video is brought to you by Hark the Ghoul, a first-person dungeon crawler s
 
 Link: https://www.youtube.com/watch?v=GUS5QAk3ly8
 
-### Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy [9/10]
+### Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
@@ -322,15 +349,6 @@ Link: https://www.youtube.com/watch?v=p8_aqg3vFzk
 This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
 
 Link: https://www.youtube.com/watch?v=V6NecVrOGac
-
-### Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Post-Ramblomatic is a Patreon-exclusive for our $3 backers and up, but with Grand Theft Auto 6 being the biggest game of the year, we thought it best to make this one available to everyone! Support us on Patreon: https://www.patreon.
-
-Link: https://www.youtube.com/watch?v=7UspJVEVbNA
 
 ## Entertainment Recommendations
 
@@ -451,6 +469,60 @@ Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usane
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
 
+### Dad’s House | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+In small-town suburban Australia, twelve year old child of divorce, Sean, spends every second weekend with his laidback, but well meaning dad, Ian.
+
+Link: https://www.youtube.com/watch?v=WEFmvuKflno
+
+### The Body at the Mansion | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+In July 2011, Rebecca Zahau's body was found hanging from the balcony of a mansion in Coronado, California, with her hands and ankles bound and a mysterious message left at the scene.
+
+Link: https://www.youtube.com/watch?v=p2dpI0IVHnQ
+
+### The Later Daters: Season 2 | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Five icons are ready to find love again — and this time, they’re bringing their famous friends and family along for the ride. In The Later Daters Season 2, celebrities Christie Brinkley, Margaret Cho, Vivica A.
+
+Link: https://www.youtube.com/watch?v=r63W-zN3dg4
+
+### Jon Rudnitsky: Special Boy | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+When Jon Rudnitsky landed a spot on Saturday Night Live, he thought he’d made it. One season later, he was out of a job.
+
+Link: https://www.youtube.com/watch?v=EDmmEab-xmk
+
+### Poser | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+When two former best friends reunite, their friendship becomes a twisted game of jealousy, secrets and revenge. POSER, a new limited series, exposes the raw truths of female friendship, core wounds, and the unrelenting longing to belong.
+
+Link: https://www.youtube.com/watch?v=AKnmFr9_ExA
+
+### Blue Eye Samurai: Season 2 | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Mizu's vow leads straight to London. BLUE EYE SAMURAI returns JANUARY 19, 2027. Starring Maya Erskine, Darren Barnet, Brenda Song & Kenneth Branagh. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=fW6mHTk-XAk
+
 ### Maestro in Blue: Season 4 | Official Teaser | Netflix [10/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
@@ -504,60 +576,6 @@ Link: https://www.youtube.com/watch?v=mJHhUkArDAQ
 When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.
 
 Link: https://www.youtube.com/watch?v=GJSG6BbZ_3I
-
-### Kennedy | First Look | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Meet the Kennedys. The new series about the most iconic dynasty in modern history, one that helped create the world we live in today, arrives on Netflix March 25. Watch on Netflix: https://www.netflix.
-
-Link: https://www.youtube.com/watch?v=c7ajLOTAgyc
-
-### Mark Rober’s Schooled! | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Forget everything you know about school. At Mark Rober’s new school, making a mess is educational, pranks are encouraged, and blowing things up might just get you to the top of the class.
-
-Link: https://www.youtube.com/watch?v=pJ6gLdpL8lM
-
-### Netflix House Vegas Opening Summer 2027 [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-your Vegas trip is about to get a plot twist.
-
-Link: https://www.youtube.com/watch?v=ZKKoFS9oXnU
-
-### Untold: One Giant Upset | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-New York Giants players and coaches recall their rocky 2007 season and the unlikely run that led them to one of the most iconic Super Bowls ever. Watch on Netflix: https://www.netflix.
-
-Link: https://www.youtube.com/watch?v=z2GG7kWp5P8
-
-### Hide and See! | Official Trailer | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Old secrets are resurfacing in Yenibelde. In this town, everyone knows everyone. Or so they think... Hide and See!, only on Netflix on December 17.
-
-Link: https://www.youtube.com/watch?v=GLlb-HqVsQY
-
-### Probably the worst time to have bewitched him, body and soul. #SlowHorses — Now Streaming [10/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-This darkly funny espionage drama follows a team of British intelligence agents led by the notorious Jackson Lamb (Sir Gary Oldman). Slow Horses Season 6 is now streaming on Apple TV. https://apple.co/slowhorses Next time, pick up.
-
-Link: https://www.youtube.com/watch?v=GU_Kbw26Nj8
 
 ### Heated Rivalry Season 1 Blooper Reel [6/10]
 **Source:** HBO Max  

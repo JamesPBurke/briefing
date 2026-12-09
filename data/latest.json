@@ -1,40 +1,80 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-08T14:00:01.707839Z",
-  "generatedAtDisplay": "2026-12-08 09:00 AM EST",
+  "generatedAt": "2026-12-09T05:00:02.028982Z",
+  "generatedAtDisplay": "2026-12-09 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward CS education / AI policy, AI / computing, AI / privacy. The strongest items in this run are The Verge’s 2026 in review, Opinion: Student Voice Is the Missing Piece in School Improvement, and New York Times sues SpaceX over Grok copyright infringement.",
+  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Science / computing. The strongest items in this run are How ChatGPT helped Canadian school shooter plan an attack and avoid detection, Brand-new PS5 games can ship on disc in 2028, and Anthropic blocks Claude from cybersecurity research that could crack encryption.",
   "mainItems": [
     {
-      "title": "The Verge’s 2026 in review",
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+      "published": "2026-12-09T01:05:27+00:00",
+      "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 10
+    },
+    {
+      "title": "Brand-new PS5 games can ship on disc in 2028",
       "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "published": "2026-12-08T13:35:49+00:00",
-      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "published": "2026-12-08T21:31:54+00:00",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
-      "title": "Opinion: Student Voice Is the Missing Piece in School Improvement",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published": "2026-12-08T21:31:00+00:00",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "published": "2026-12-08T20:23:37+00:00",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Opinion: How Grand Theft Auto VI Can Show Students the Road to Future STEM Careers",
       "source": "The 74",
       "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/student-voice-is-the-missing-piece-in-school-improvement/",
-      "published": "2026-12-08T13:30:00+00:00",
-      "summary": "To assess progress, educational institutions routinely evaluate exam results, attendance records, behavioral reports and completion rates.",
+      "url": "https://www.the74million.org/article/how-grand-theft-auto-vi-can-show-students-the-road-to-future-stem-careers/",
+      "published": "2026-12-08T19:30:00+00:00",
+      "summary": "When the much-anticipated Grand Theft Auto VI arrived in November, it wasn’t just the gaming community that paid attention. Some schools even prepared for mass absences.",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
       "score": 10
     },
     {
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
       "source": "The Verge",
-      "category": "AI / privacy",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "published": "2026-12-08T13:09:28+00:00",
-      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "published": "2026-12-08T19:23:46+00:00",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
+    },
+    {
+      "title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+      "published": "2026-12-08T19:11:30+00:00",
+      "summary": "Last week, the director of Crusader Kings 3 admitted to using AI to help write the game's latest DLC .",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
     },
     {
       "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
@@ -44,17 +84,7 @@
       "published": "2026-12-08T12:35:20+00:00",
       "summary": "It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update .",
       "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
-      "score": 10
-    },
-    {
-      "title": "Laptops in 2026 are all about the haves and the have-nots",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-      "published": "2026-12-08T12:05:17+00:00",
-      "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "There Is Power in a Name: Where CS Belongs in ELA",
@@ -64,80 +94,61 @@
       "published": "2026-12-08T12:00:00+00:00",
       "summary": "How do we reimagine a space where computer science becomes part of our students’ learning experiences? How can we make... The post There Is Power in a Name: Where CS Belongs in ELA appeared first on Computer Science Teachers Association .",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
+      "score": 9
     },
     {
-      "title": "As Google Ties Search to AI, Districts Search for Ways to Escape",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/",
-      "published": "2026-12-08T11:30:00+00:00",
-      "summary": "In the month since the tech giant Google said it would inextricably link its ubiquitous Search tool to its web browser’s AI functions, educators have been scrambling to figure out whether to forsake Google Search altogether in order to…",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-      "published": "2026-12-08T11:26:50+00:00",
-      "summary": "A boilerplate disclosure that \"generative AI may have been used\" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
-      "published": "2026-12-08T13:31:38+00:00",
-      "summary": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "published": "2026-12-09T00:00:54+00:00",
+      "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
     },
     {
-      "title": "Jensen Huang’s Testimony Needs to Usher in a New Era of Accountability",
+      "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
+      "published": "2026-12-08T20:00:32+00:00",
+      "summary": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "An Open Letter to Frontier AI Lab Engineers and Researchers",
       "source": "The Nation",
       "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/jensen-huang-nvidia-congress-corruption/",
-      "published": "2026-12-08T10:30:00+00:00",
-      "summary": "Elizabeth Spiers The Nvidia CEO faced serious public scrutiny for one of the first times in his career—and now all the other corruptionists on high must follow suit.",
+      "url": "https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/",
+      "published": "2026-12-08T20:00:00+00:00",
+      "summary": "Ira Helfand, Philip Webber Nobel laureate Dmitry Muratov, AI pioneer Dr. Stuart Russell, and over 40 disarmament leaders call on frontier lab workers to draw a line before their leverage disappears.",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 8
     },
     {
-      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-      "published": "2026-12-07T22:59:54+00:00",
-      "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Inside one company's plans to mass-produce nuclear power",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-      "published": "2026-12-08T10:00:00+00:00",
-      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7
-    },
-    {
-      "title": "Babylon 5 Rewatch: Crusade’s “The Rules of the Game”",
+      "title": "Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London",
       "source": "Reactor",
       "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/babylon-5-rewatch-crusades-the-rules-of-the-game/",
-      "published": "2026-12-07T18:00:00+00:00",
-      "summary": "Gideon meets with an ambassador on Babylon 5, and Eilerson runs into his ex-wife... The post Babylon 5 Rewatch: Crusade ’s “The Rules of the Game” appeared first on Reactor .",
+      "url": "https://reactormag.com/blue-eye-samurai-season-2-trailer-takes-mizus-revenge-to-london/",
+      "published": "2026-12-08T19:26:16+00:00",
+      "summary": "The second and final season will start streaming on Netflix on January 19, 2027 The post Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 7
+      "score": 8
     }
   ],
   "youtube": [
+    {
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "published": "2026-12-08T14:23:44+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
     {
       "title": "The End of \"Set & Forget\" Security - Computerphile",
       "source": "Computerphile",
@@ -150,15 +161,26 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=wD6PIkC2mBg",
-      "published": "2026-12-05T17:30:13+00:00",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "Sperm Whales & Blowholes",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=PU_n0CR3-es",
+      "published": "2026-12-09T00:00:02+00:00",
+      "summary": "Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Marine Biologist Answers Deep Sea Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=UinjqyICyZ0",
+      "published": "2026-12-08T17:02:02+00:00",
+      "summary": "Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "Never Tip The Waiter After Your Food...",
@@ -170,6 +192,50 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
+    },
+    {
+      "title": "NASA releases its first images from the Roman Space Telescope",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=AbcV6rJjLI4",
+      "published": "2026-12-09T00:30:34+00:00",
+      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched from Florida’s Kennedy Space Center last August. Roman is designed to take really big, sharp pictures.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Iran allows women to legally drive motorcycles again",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=Iz9HaeoqTXQ",
+      "published": "2026-12-08T23:00:40+00:00",
+      "summary": "Following months of political debate, women in Iran are now allowed to get a motorcycle license and legally drive them for the first time in nearly 50 years — but the new permits come with conditions.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Trump wants to use TikTok settlement money to pay for his arch in D.C.",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=E5tEArD5rlQ",
+      "published": "2026-12-08T17:00:38+00:00",
+      "summary": "Legal watchdogs say the Trump administration’s plans to use $300 million from a settlement with TikTok to pay for its triumphal arch in Washington, D.C., are illegal. The settlement was about guarding children’s online privacy.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez says she’ll run for Senate",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=W382MZTtr1s",
+      "published": "2026-12-08T15:40:20+00:00",
+      "summary": "Democratic Congresswoman Alexandria Ocasio-Cortez has announced that she’s running for Chuck Schumer’s Senate seat. Schumer plans to retire when his term ends in 2028.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "U.S. marks 85th anniversary of the attack on Pearl Harbor",
@@ -190,8 +256,8 @@
       "published": "2026-12-07T17:00:23+00:00",
       "summary": "Since the death of Nolan Wells in July, many observers have questioned whether he may have somehow been less safe as a Black teenager among a group of white friends in Mississippi.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Chuck Schumer to retire in 2028, setting the stage for a political shuffle",
@@ -205,26 +271,15 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Little bunting, common in southern Asia, Siberia, spotted in a park in Denver",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=bENIBpAL7M0",
-      "published": "2026-12-06T17:20:29+00:00",
-      "summary": "Birdwatchers have had the very rare opportunity to see a bird from Southern Asia in Colorado this week after one was discovered in a local park.⁠ ⁠ A little bunting was spotted in Denver’s Washington Park.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "New Halo Developer Studio Revealed - And Why The Challenge Ahead Is Huge",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=B60yNwbeAnk",
+      "published": "2026-12-08T17:00:32+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
       "score": 7,
       "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Pantone’s 2027 color of the year is Aqua Splash",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=QDASbe82v7Q",
-      "published": "2026-12-05T18:00:41+00:00",
-      "summary": "The Pantone Color Institute has named its 2027 color of the year: “Aqua Splash,” a sea-foam blue-green chosen, the company says, to refresh and revive, to motivate and sharpen focus — and a departure from the company’s neutral tone picks…",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
     },
     {
       "title": "Did Targeting 60FPS Hold Back Graphics Quality In This Generation?",
@@ -234,8 +289,8 @@
       "published": "2026-12-07T18:00:06+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "After All The Hype, Is Cyberpunk 2077 Better Than Grand Theft Auto 6?",
@@ -245,8 +300,8 @@
       "published": "2026-12-07T17:00:26+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot",
@@ -271,33 +326,11 @@
       "verdict": "Summary is enough"
     },
     {
-      "title": "Grand Theft Auto 6 Ray Tracing vs Cyberpunk 2077/Alan Wake 2 Path Tracing - Which Looks Better?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=aSXH-kY6r6c",
-      "published": "2026-12-05T17:00:11+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "CDPR Says The Witcher 4 Will Be As Much Of A Leap As GTA 6",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=EdhbCbJ17b0",
-      "published": "2026-12-05T16:00:26+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
       "title": "Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast",
       "source": "Second Wind",
       "category": "Games / criticism",
       "url": "https://www.youtube.com/watch?v=GUS5QAk3ly8",
-      "published": "2026-12-08T13:04:48+00:00",
+      "published": "2026-12-08T21:27:04+00:00",
       "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8,
@@ -311,8 +344,8 @@
       "published": "2026-12-08T02:11:41+00:00",
       "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "An Auditory Tour of Sea of Stars (feat. Eric W. Brown) | Storycraft",
@@ -346,17 +379,6 @@
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 6,
       "verdict": "Summary is enough"
-    },
-    {
-      "title": "Yahtzee and Marty's Extended Thoughts on Grand Theft Auto 6 | Post-Ramblomatic",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=7UspJVEVbNA",
-      "published": "2026-12-05T18:00:19+00:00",
-      "summary": "Post-Ramblomatic is a Patreon-exclusive for our $3 backers and up, but with Grand Theft Auto 6 being the biggest game of the year, we thought it best to make this one available to everyone! Support us on Patreon: https://www.patreon.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
     }
   ],
   "trailers": [
@@ -471,6 +493,72 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Dad’s House | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=WEFmvuKflno",
+      "published": "2026-12-08T18:30:00+00:00",
+      "summary": "In small-town suburban Australia, twelve year old child of divorce, Sean, spends every second weekend with his laidback, but well meaning dad, Ian.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Body at the Mansion | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=p2dpI0IVHnQ",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "In July 2011, Rebecca Zahau's body was found hanging from the balcony of a mansion in Coronado, California, with her hands and ankles bound and a mysterious message left at the scene.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Later Daters: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=r63W-zN3dg4",
+      "published": "2026-12-08T17:30:00+00:00",
+      "summary": "Five icons are ready to find love again — and this time, they’re bringing their famous friends and family along for the ride. In The Later Daters Season 2, celebrities Christie Brinkley, Margaret Cho, Vivica A.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Jon Rudnitsky: Special Boy | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=EDmmEab-xmk",
+      "published": "2026-12-08T16:30:00+00:00",
+      "summary": "When Jon Rudnitsky landed a spot on Saturday Night Live, he thought he’d made it. One season later, he was out of a job.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Poser | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=AKnmFr9_ExA",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "When two former best friends reunite, their friendship becomes a twisted game of jealousy, secrets and revenge. POSER, a new limited series, exposes the raw truths of female friendship, core wounds, and the unrelenting longing to belong.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Blue Eye Samurai: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=fW6mHTk-XAk",
+      "published": "2026-12-08T14:00:00+00:00",
+      "summary": "Mizu's vow leads straight to London. BLUE EYE SAMURAI returns JANUARY 19, 2027. Starring Maya Erskine, Darren Barnet, Brenda Song & Kenneth Branagh. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Maestro in Blue: Season 4 | Official Teaser | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -534,72 +622,6 @@
       "summary": "When the wealthy Tommaso Moresco (Pierfrancesco Favino) is accused of murdering his wife, Gloria (Elodie), lawyer Daria Potenza (Barbara Ronchi) takes on his defense. But the deeper she digs, the more she uncovers unexpected truths.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Kennedy | First Look | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=c7ajLOTAgyc",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Meet the Kennedys. The new series about the most iconic dynasty in modern history, one that helped create the world we live in today, arrives on Netflix March 25. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Mark Rober’s Schooled! | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=pJ6gLdpL8lM",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "Forget everything you know about school. At Mark Rober’s new school, making a mess is educational, pranks are encouraged, and blowing things up might just get you to the top of the class.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Netflix House Vegas Opening Summer 2027",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=ZKKoFS9oXnU",
-      "published": "2026-12-03T14:30:00+00:00",
-      "summary": "your Vegas trip is about to get a plot twist.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Untold: One Giant Upset | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "New York Giants players and coaches recall their rocky 2007 season and the unlikely run that led them to one of the most iconic Super Bowls ever. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Hide and See! | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=GLlb-HqVsQY",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Old secrets are resurfacing in Yenibelde. In this town, everyone knows everyone. Or so they think... Hide and See!, only on Netflix on December 17.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Probably the worst time to have bewitched him, body and soul. #SlowHorses — Now Streaming",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=GU_Kbw26Nj8",
-      "published": "2026-12-04T22:59:59+00:00",
-      "summary": "This darkly funny espionage drama follows a team of British intelligence agents led by the notorious Jackson Lamb (Sir Gary Oldman). Slow Horses Season 6 is now streaming on Apple TV. https://apple.co/slowhorses Next time, pick up.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
       "verdict": "Looks promising"
     },
     {
@@ -725,7 +747,7 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 20,
+    "youtubeCount": 22,
     "trailerCount": 23,
     "sourceCount": 21
   }
