@@ -1,40 +1,100 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-09T14:00:01.846829Z",
-  "generatedAtDisplay": "2026-12-09 09:00 AM EST",
+  "generatedAt": "2026-12-10T05:00:03.365584Z",
+  "generatedAtDisplay": "2026-12-10 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Education / pedagogy, AI / computing. The strongest items in this run are Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up, The Download: AI maps the world, and reverse game theory, and After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Science / computing, AI / computing. The strongest items in this run are Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker, Microsoft finally addresses years of complaints about Windows Search, and Here are the shipping deadlines to send your holiday gifts on time.",
   "mainItems": [
     {
-      "title": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
-      "published": "2026-12-09T13:30:00+00:00",
-      "summary": "Do you think Geoff Keighley gives himself a lashing anytime something gets leaked ahead of The Game Awards.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+      "published": "2026-12-09T23:47:39+00:00",
+      "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 10
     },
     {
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "source": "MIT Technology Review",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "source": "Ars Technica",
       "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "published": "2026-12-09T13:10:00+00:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "published": "2026-12-09T22:18:23+00:00",
+      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
-      "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
-      "source": "Rock Paper Shotgun",
-      "category": "AI / privacy",
-      "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-      "published": "2026-12-09T12:30:00+00:00",
-      "summary": "Valve sure have been in the news a lot for reasons I'm sure they're not entirely happy about, huh? And here they are once again, this time over a lawsuit.",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "published": "2026-12-09T19:56:16+00:00",
+      "summary": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
+    },
+    {
+      "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+      "published": "2026-12-09T19:00:00+00:00",
+      "summary": "It's a lovely day in the village, and you are a horrible owl. Although you don't mean to be horrible. You're just somewhat at the mercy of your own momentum, I think.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Here's everything announced in December's big Day of the Devs showcase",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+      "published": "2026-12-09T18:45:00+00:00",
+      "summary": "Well hi there! As we teeter on the brink of another glitzy, excessively bombastic Game Awards, Day of the Devs returns like the calm before the storm; a laidback showcase of promising new indie games coming in the next year or so.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+      "published": "2026-12-09T18:33:10+00:00",
+      "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Opinion: Under AI Bans, Students with Disabilities Could Suffer",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/under-ai-bans-students-with-disabilities-could-suffer/",
+      "published": "2026-12-09T17:30:00+00:00",
+      "summary": "This fall, my high school government students researched left- and right-wing extremism, and I asked them to summarize their ideology. This is a routine civics assignment in most classrooms.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+      "source": "Ars Technica",
+      "category": "AI / privacy",
+      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+      "published": "2026-12-09T20:25:04+00:00",
+      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 9
+    },
+    {
+      "title": "Slayground Trailer Finally Reveals the Premise of Green Room Director’s New Horror Movie",
+      "source": "Reactor",
+      "category": "Sci-fi / horror",
+      "url": "https://reactormag.com/jeremy-saulnier-slayground-trailer/",
+      "published": "2026-12-09T16:05:16+00:00",
+      "summary": "Don't get in any trucks with scarecrows in the back, mmmkay? The post Slayground Trailer Finally Reveals the Premise of Green Room Director’s New Horror Movie appeared first on Reactor .",
+      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "score": 9
     },
     {
       "title": "NEA: Governors Should Reject Federal Scholarship Tax Credit Program",
@@ -44,96 +104,36 @@
       "published": "2026-12-09T12:01:00+00:00",
       "summary": "The nation’s largest teachers union is calling for governors to reject participation in the Trump administration’s Federal Scholarship Tax Credit program, citing what it calls murky regulations and a lack of accountability.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
-    },
-    {
-      "title": "Missing School Delivers ‘a Punch’ for Both Absent and Non-Absent Students",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/missing-school-delivers-a-punch-for-both-absent-and-non-absent-students/",
-      "published": "2026-12-09T11:30:00+00:00",
-      "summary": "Missing a lot of school not only hurts the academic performance of students who are frequently absent; it also drags down the test scores of their classmates, new data shows.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "published": "2026-12-09T11:21:14+00:00",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "The Legal War Against Campus Palestine Activism",
-      "source": "The Nation",
-      "category": "CS education / AI policy",
-      "url": "https://www.thenation.com/article/activism/palestine-campus-activism-lawfare-conspiracy-ihra-nspm7/",
-      "published": "2026-12-09T10:00:00+00:00",
-      "summary": "National Students for Justice in Palestine The government’s lawfare strategy is landing organizers in legal trouble. Some are now facing conspiracy charges with decades-long prison sentences.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
-      "published": "2026-12-09T09:31:00+00:00",
-      "summary": "Sony has reportedly given publishers and developers until 1st December 2027 to order discs for new PlayStation games, after which, games are expected to be available digitally only. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-      "published": "2026-12-09T01:05:27+00:00",
-      "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 10
-    },
-    {
-      "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
-      "published": "2026-12-09T12:00:00+00:00",
-      "summary": "As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "America Was Founded in Revolt Against Empire. Trump Wants to Build One.",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/world/trump-oil-wars-american-anti-imperialism/",
-      "published": "2026-12-09T10:00:00+00:00",
-      "summary": "Sina Toossi Opposition to Trump’s wars must be grounded in more than their material costs to Americans. We must reject the imperial conception of our country’s place in the world. The post America Was Founded in Revolt Against Empire.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 8
+      "score": 9
     },
     {
       "title": "Study finds retraining the brain could help those with chronic pain",
       "source": "NPR Health",
       "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-      "published": "2026-12-09T09:43:01+00:00",
-      "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be more flexible may help.",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+      "published": "2026-12-09T21:40:10+00:00",
+      "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may help.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
     },
     {
-      "title": "Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London",
-      "source": "Reactor",
-      "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/blue-eye-samurai-season-2-trailer-takes-mizus-revenge-to-london/",
-      "published": "2026-12-08T19:26:16+00:00",
-      "summary": "The second and final season will start streaming on Netflix on January 19, 2027 The post Blue Eye Samurai Season 2 Trailer Takes Mizu’s Revenge to London appeared first on Reactor .",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "title": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+      "published": "2026-12-09T17:53:14+00:00",
+      "summary": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "source": "MIT Technology Review",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "published": "2026-12-09T14:22:13+00:00",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 8
     }
   ],
@@ -146,8 +146,30 @@
       "published": "2026-12-08T14:23:44+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.",
       "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "How Alan Ritchson Fought a 7'2 400lbs Guy",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=CVCFjwL28Co",
+      "published": "2026-12-09T23:30:02+00:00",
+      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
+    },
+    {
+      "title": "Alan Ritchson Answers The Internet’s Best Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=rKwH5GKkvkU",
+      "published": "2026-12-09T17:03:28+00:00",
+      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "Sperm Whales & Blowholes",
@@ -181,6 +203,39 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Pink Floyd’s \"The Dark Side of the Moon\" hits 1,000 weeks on the \"Billboard 200\" albums chart",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=C6HV-mktUBQ",
+      "published": "2026-12-10T00:30:34+00:00",
+      "summary": "Pink Floyd’s legendary album “The Dark Side of the Moon” came out in 1973, but it broke a new record this week, reaching its 1,000th week on the “Billboard 200\" albums chart.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Ukrainians adapt to Russian attacks on railway system",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=PjueHDA2BGo",
+      "published": "2026-12-09T18:00:00+00:00",
+      "summary": "Planes can no longer fly in Ukraine so people must rely on trains. But last year, Russia began targeting moving trains in attacks.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "14 deaths by suicide on Navy carrier strike groups so far this year",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=1ktM8sI1yJY",
+      "published": "2026-12-09T17:00:51+00:00",
+      "summary": "There have been 14 deaths by suicide among Navy carrier strike groups since in the beginning of the war with Iran, according to Navy data released to Congress.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "NASA releases its first images from the Roman Space Telescope",
@@ -227,37 +282,26 @@
       "verdict": "Summary is enough"
     },
     {
-      "title": "U.S. marks 85th anniversary of the attack on Pearl Harbor",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=tDJaNodGu2c",
-      "published": "2026-12-07T20:00:59+00:00",
-      "summary": "Today marks 85 years since Japanese forces attacked the Pearl Harbor Naval Station in Hawaii, launching the U.S. into World War II.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "The parents of Nolan Wells continues to search for answers about their son's death",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=qXJI1VDi3SA",
-      "published": "2026-12-07T17:00:23+00:00",
-      "summary": "Since the death of Nolan Wells in July, many observers have questioned whether he may have somehow been less safe as a Black teenager among a group of white friends in Mississippi.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Chuck Schumer to retire in 2028, setting the stage for a political shuffle",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=vR0JsmJqtFQ",
-      "published": "2026-12-07T16:05:27+00:00",
-      "summary": "Sen. Chuck Schumer, of New York, says he won’t run for reelection in 2028. The announcement comes days after his fellow Democratic senators chose him to be majority leader in the next Congress.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "The Making Of Grand Theft Auto 3: The Technical Director Interviewed!",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=QZ_l2CW6lfk",
+      "published": "2026-12-09T18:00:29+00:00",
+      "summary": "► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
       "score": 7,
       "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Nvidia Next-Gen \"Rubin\" RTX 6000 - First Plausible Leak Assessed",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=G2LS3vYsTjI",
+      "published": "2026-12-09T17:00:39+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "New Halo Developer Studio Revealed - And Why The Challenge Ahead Is Huge",
@@ -267,8 +311,8 @@
       "published": "2026-12-08T17:00:32+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Did Targeting 60FPS Hold Back Graphics Quality In This Generation?",
@@ -293,26 +337,37 @@
       "verdict": "Summary is enough"
     },
     {
-      "title": "Grand Theft Auto 6, Persona 5 Royal or The Last of Us Part 1? Oliver Is Put On The Spot",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=8clVIdWu9es",
-      "published": "2026-12-06T17:00:08+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "Yahtzee Tries... Waltz & Jam and Pool of Madness",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=f13BLzNkKIA",
+      "published": "2026-12-09T23:10:43+00:00",
+      "summary": "This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
-      "title": "World of Warcraft Forever: Blizzard Reveals New Rendering Tech Info",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=KJ_GlL_xdeI",
-      "published": "2026-12-06T16:00:19+00:00",
-      "summary": "► Read the Full Interview Here: https://www.digitalfoundry.net/features/the-big-world-of-warcraft-forever-tech-interview ► Watch the Full Video Here: https://youtu.be/9p7c4ajth6E ► Visit the Digital Foundry website: https://www.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "The Game Awards 2026 Watchalong w/ Second Wind",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=1II5vehJ3bc",
+      "published": "2026-12-09T22:36:01+00:00",
+      "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time Remake | Fully Ramblomatic",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=A7AAC-464VU",
+      "published": "2026-12-09T17:00:27+00:00",
+      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast",
@@ -357,17 +412,6 @@
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8,
       "verdict": "Worth watching"
-    },
-    {
-      "title": "Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=V6NecVrOGac",
-      "published": "2026-12-06T20:32:39+00:00",
-      "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6,
-      "verdict": "Summary is enough"
     }
   ],
   "trailers": [
@@ -427,6 +471,17 @@
       "verdict": "Looks promising"
     },
     {
+      "title": "Slayground | Official Trailer HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+      "published": "2026-12-09T13:45:14+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Paper Tiger - Final Trailer - Now Playing In Theaters",
       "source": "NEON",
       "category": "Film / trailer",
@@ -435,28 +490,6 @@
       "summary": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Artificial - Official Trailer - In Select Theaters Christmas Day, Everywhere January 8",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
-      "published": "2026-11-18T17:00:10+00:00",
-      "summary": "From Luca Guadagnino comes the story of OpenAI and a two decade artificial intelligence arms race.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Red Snow | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=jtjDrAt270c",
-      "published": "2026-11-18T17:28:46+00:00",
-      "summary": "A 16-year-old emo teen's vampire fantasies take a bloody turn when she encounters Martti, a beer-bellied, balding bloodsucker who dons a Santa suit to terrorize unsuspecting families. RED SNOW premieres December 11 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -482,6 +515,39 @@
       "verdict": "Worth a glance"
     },
     {
+      "title": "Who will claim victory? TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=HrU-l654bio",
+      "published": "2026-12-09T16:55:39+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Beyond Society | Official Trailer #2 | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=u-PxiKn-Woc",
+      "published": "2026-12-09T16:00:00+00:00",
+      "summary": "The story didn’t end when they were rescued, coming home was only the beginning of another story.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "HASAN VS RONNY | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=3Cr3102NSyI",
+      "published": "2026-12-09T14:30:00+00:00",
+      "summary": "Ex-Daily Show colleagues and arch nemeses Hasan Minhaj and Ronny Chieng finally destroy one another in a dual-headlining stand-up special. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Chasing Shadows | Official Trailer | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -489,7 +555,7 @@
       "published": "2026-12-09T09:00:00+00:00",
       "summary": "#ChasingShadows An intense chase between a con artist who operates hiding behind multiple fake identities, and a determined cop who is willing to bring him down at any cost.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -500,7 +566,7 @@
       "published": "2026-12-09T08:00:00+00:00",
       "summary": "Prepare to meet Sweden's most seductive siblings, Sophie (Alva Bratt) and Axel von Fersen (Christian Fandango) in the breathtaking period romance The von Fersens, coming in 2027 to Netflix.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -570,45 +636,23 @@
       "verdict": "Looks promising"
     },
     {
-      "title": "Maestro in Blue: Season 4 | Official Teaser | Netflix",
-      "source": "Netflix",
+      "title": "Neuromancer — Vitals | Official Teaser | Apple TV",
+      "source": "Apple TV",
       "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=tbiY34SLuts",
-      "published": "2026-12-07T10:00:00+00:00",
-      "summary": "Back to the island for the final chapter. The fourth and final season of Maestro in Blue premieres December 18, exclusively on Netflix. Watch on Netflix: https://www.netflix.",
+      "url": "https://www.youtube.com/watch?v=jH0_d4i72WQ",
+      "published": "2026-12-09T14:59:46+00:00",
+      "summary": "Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 10,
       "verdict": "Looks promising"
     },
     {
-      "title": "Yolanthe: Season 2 | Official Trailer | Netflix",
-      "source": "Netflix",
+      "title": "The Wanted Man — Official Trailer | Apple TV",
+      "source": "Apple TV",
       "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=5Oi6U5dEe5c",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "Yolanthe: Season 2 comes to Netflix on 10 December. Watch the official trailer. Yolanthe Cabau is caught up by a life-altering event from her past.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Ray Gunn | 7 Minute Sneak Peek | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=9MQqV1q2X6o",
-      "published": "2026-12-04T16:00:00+00:00",
-      "summary": "RAY GUNN is now playing in select theaters and select 70mm showings. Check out the first 7 minutes of the film from Brad Bird, the Academy Award winning director of The Incredibles and Ratatouille. RAY GUNN comes to Netflix on December 18.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Twin | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=OCdw-QVXUbU",
-      "published": "2026-12-04T14:00:00+00:00",
-      "summary": "Suffocating in a loveless marriage to Adam (Jamie Dornan), Nicola’s (Mackenzie Davis) life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee (also Jamie Dornan) comes crashing back into her life, and their tangled…",
+      "url": "https://www.youtube.com/watch?v=70C764ig6I8",
+      "published": "2026-12-09T13:59:46+00:00",
+      "summary": "Starring Hugh Laurie, The Wanted Man follows crime boss Felix Carmichael as he plots his prison break to seek vengeance and restore his criminal empire. If he doesn’t escape, he’ll lose everything.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
@@ -736,8 +780,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 21,
+    "youtubeCount": 25,
     "trailerCount": 23,
-    "sourceCount": 21
+    "sourceCount": 22
   }
 }
