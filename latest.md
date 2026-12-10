@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-10T05:00:03.365584Z
+Generated: 2026-12-10T14:00:01.349416Z
 
-Today's sweep leans toward Democracy / press freedom, Science / computing, AI / computing. The strongest items in this run are Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker, Microsoft finally addresses years of complaints about Windows Search, and Here are the shipping deadlines to send your holiday gifts on time.
+Today's sweep leans toward Games / criticism, Education / pedagogy, AI / computing. The strongest items in this run are CD Projekt Red reportedly developing "AI-based tools" to improve efficiency, but everything the player sees "is created by people for people", Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes, and Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs.
 
 ## Briefing
 
@@ -33,7 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker [10/10]
+### 1. CD Projekt Red reportedly developing "AI-based tools" to improve efficiency, but everything the player sees "is created by people for people" [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency.
+
+Link: https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people
+
+### 2. Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+In 2024, I was chatting with the principal of a dual language immersion charter school in Southern California.
+
+Link: https://www.the74million.org/article/worried-about-plummeting-enrollment-consider-offering-more-bilingual-classes/
+
+### 3. Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it.
+
+Link: https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
+
+### 4. Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+I have watched about half of the first season of Twin Peaks, and have come to understand three things 1) FBI special agent Dale Cooper is a loveable kook, just a real neat little guy 2) coffee, cherry pie and doughnuts are the food of the…
+
+Link: https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge
+
+### 5. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker [10/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -42,16 +78,7 @@ In a regulatory filing, the company said Huang also forfeited $189 million in sh
 
 Link: https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary
 
-### 2. Microsoft finally addresses years of complaints about Windows Search [10/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.
-
-Link: https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/
-
-### 3. Here are the shipping deadlines to send your holiday gifts on time [10/10]
+### 6. Here are the shipping deadlines to send your holiday gifts on time [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -60,43 +87,7 @@ Let’s face it, the same thing happens year after year. Things get busy with wo
 
 Link: https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex
 
-### 4. The makers of Monument Valley announce Hoot, an "owl taxi service" game set in magnificent French countryside, also feat. rat-burning [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-It's a lovely day in the village, and you are a horrible owl. Although you don't mean to be horrible. You're just somewhat at the mercy of your own momentum, I think.
-
-Link: https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning
-
-### 5. Here's everything announced in December's big Day of the Devs showcase [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Well hi there! As we teeter on the brink of another glitzy, excessively bombastic Game Awards, Day of the Devs returns like the calm before the storm; a laidback showcase of promising new indie games coming in the next year or so.
-
-Link: https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026
-
-### 6. SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th.
-
-Link: https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale
-
-### 7. Opinion: Under AI Bans, Students with Disabilities Could Suffer [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-This fall, my high school government students researched left- and right-wing extremism, and I asked them to summarize their ideology. This is a routine civics assignment in most classrooms.
-
-Link: https://www.the74million.org/article/under-ai-bans-students-with-disabilities-could-suffer/
-
-### 8. Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations [9/10]
+### 7. Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations [9/10]
 **Source:** Ars Technica  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
@@ -104,6 +95,15 @@ Link: https://www.the74million.org/article/under-ai-bans-students-with-disabilit
 Court says 1988 video privacy law applies even when consumers don't buy a video.
 
 Link: https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/
+
+### 8. Opinion: Under AI Bans, Students with Disabilities Could Suffer [9/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+This fall, my high school government students researched left- and right-wing extremism, and I asked them to summarize their ideology. This is a routine civics assignment in most classrooms.
+
+Link: https://www.the74million.org/article/under-ai-bans-students-with-disabilities-could-suffer/
 
 ### 9. Slayground Trailer Finally Reveals the Premise of Green Room Director’s New Horror Movie [9/10]
 **Source:** Reactor  
@@ -114,14 +114,14 @@ Don't get in any trucks with scarecrows in the back, mmmkay? The post Slayground
 
 Link: https://reactormag.com/jeremy-saulnier-slayground-trailer/
 
-### 10. NEA: Governors Should Reject Federal Scholarship Tax Credit Program [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+### 10. The Democrats Finally Did Something About Their Gerontocracy Problem [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-The nation’s largest teachers union is calling for governors to reject participation in the Trump administration’s Federal Scholarship Tax Credit program, citing what it calls murky regulations and a lack of accountability.
+Chris Lehmann The decision to impose term limits on committee chairs is a sign that the party is coming to grips with its status as a seniority-first, results-second stronghold.
 
-Link: https://www.the74million.org/article/nea-governors-should-reject-federal-scholarship-tax-credit-program/
+Link: https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/
 
 ### 11. Study finds retraining the brain could help those with chronic pain [8/10]
 **Source:** NPR Health  
@@ -141,16 +141,25 @@ Crypto bros want you to think that Cloudflare has been hacked or is working for 
 
 Link: https://www.404media.co/cloudflare-hacked-crypto-bitcoin/
 
-### 13. Fraud prevention as a catalyst for growth [8/10]
-**Source:** MIT Technology Review  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+### 13. The best gift for serious bread bakers: a pro-level proofer : Take your bread to the next level. [7/10]
+**Source:** King Arthur Baking  
+**Category:** Bread / food craft  
+**Why it matters:** Lower-stakes, but high fit for the maker/craft side of your brain.
 
-At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.
+There’s no beating around the bush: the Brod & Taylor Proofer Pro is a splurge gift. But for the serious home bread baker, it’s the kind of upgrade that can change the way you bake.
 
-Link: https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/
+Link: https://www.kingarthurbaking.com/blog/2026/12/09/best-bread-proofer
 
 ## YouTube
+
+### NVIDIA's AI Just Made Game Physics Insanely Fast [10/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.
+
+Link: https://www.youtube.com/watch?v=BsfkD3cw1fU
 
 ### This Free AI Just Made AI Subscriptions Look Ridiculous [7/10]
 **Creator:** Two Minute Papers  
@@ -161,18 +170,18 @@ Link: https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-
 
 Link: https://www.youtube.com/watch?v=9cAkSBXcPUk
 
-### How Alan Ritchson Fought a 7'2 400lbs Guy [8/10]
+### How Alan Ritchson Fought a 7'2 400lbs Guy [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.
 
 Link: https://www.youtube.com/watch?v=CVCFjwL28Co
 
-### Alan Ritchson Answers The Internet’s Best Questions [9/10]
+### Alan Ritchson Answers The Internet’s Best Questions [8/10]
 **Creator:** WIRED  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.
@@ -206,27 +215,27 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=O66CZCdPrC0
 
-### Pink Floyd’s "The Dark Side of the Moon" hits 1,000 weeks on the "Billboard 200" albums chart [7/10]
+### Pink Floyd’s "The Dark Side of the Moon" hits 1,000 weeks on the "Billboard 200" albums chart [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Pink Floyd’s legendary album “The Dark Side of the Moon” came out in 1973, but it broke a new record this week, reaching its 1,000th week on the “Billboard 200" albums chart.
 
 Link: https://www.youtube.com/watch?v=C6HV-mktUBQ
 
-### Ukrainians adapt to Russian attacks on railway system [8/10]
+### Ukrainians adapt to Russian attacks on railway system [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Planes can no longer fly in Ukraine so people must rely on trains. But last year, Russia began targeting moving trains in attacks.
 
 Link: https://www.youtube.com/watch?v=PjueHDA2BGo
 
-### 14 deaths by suicide on Navy carrier strike groups so far this year [8/10]
+### 14 deaths by suicide on Navy carrier strike groups so far this year [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 There have been 14 deaths by suicide among Navy carrier strike groups since in the beginning of the war with Iran, according to Navy data released to Congress.
@@ -251,24 +260,6 @@ Following months of political debate, women in Iran are now allowed to get a mot
 
 Link: https://www.youtube.com/watch?v=Iz9HaeoqTXQ
 
-### Trump wants to use TikTok settlement money to pay for his arch in D.C. [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Legal watchdogs say the Trump administration’s plans to use $300 million from a settlement with TikTok to pay for its triumphal arch in Washington, D.C., are illegal. The settlement was about guarding children’s online privacy.
-
-Link: https://www.youtube.com/watch?v=E5tEArD5rlQ
-
-### Alexandria Ocasio-Cortez says she’ll run for Senate [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Democratic Congresswoman Alexandria Ocasio-Cortez has announced that she’s running for Chuck Schumer’s Senate seat. Schumer plans to retire when his term ends in 2028.
-
-Link: https://www.youtube.com/watch?v=W382MZTtr1s
-
 ### The Making Of Grand Theft Auto 3: The Technical Director Interviewed! [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
@@ -278,9 +269,9 @@ Link: https://www.youtube.com/watch?v=W382MZTtr1s
 
 Link: https://www.youtube.com/watch?v=QZ_l2CW6lfk
 
-### Nvidia Next-Gen "Rubin" RTX 6000 - First Plausible Leak Assessed [8/10]
+### Nvidia Next-Gen "Rubin" RTX 6000 - First Plausible Leak Assessed [7/10]
 **Creator:** Digital Foundry  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -314,18 +305,18 @@ Link: https://www.youtube.com/watch?v=_cAL4CMMbc0
 
 Link: https://www.youtube.com/watch?v=kw-d0d5ShRw
 
-### Yahtzee Tries... Waltz & Jam and Pool of Madness [9/10]
+### Yahtzee Tries... Waltz & Jam and Pool of Madness [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
 
 Link: https://www.youtube.com/watch?v=f13BLzNkKIA
 
-### The Game Awards 2026 Watchalong w/ Second Wind [8/10]
+### The Game Awards 2026 Watchalong w/ Second Wind [7/10]
 **Creator:** Second Wind  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
@@ -486,6 +477,15 @@ Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
 Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+
+### Fight for ’84 | Official Teaser | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+After the US Olympic Boxing Team is tragically killed in a plane crash in 1980, a new coach is brought in to rebuild the team from scratch and lead them to victory at the ’84 Olympics, winning the most medals in Olympic boxing history.
+
+Link: https://www.youtube.com/watch?v=iB5QV7QWHrM
 
 ### Who will claim victory? TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix [9/10]
 **Source:** Netflix  

@@ -1,11 +1,51 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-10T05:00:03.365584Z",
-  "generatedAtDisplay": "2026-12-10 12:00 AM EST",
+  "generatedAt": "2026-12-10T14:00:01.349416Z",
+  "generatedAtDisplay": "2026-12-10 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Science / computing, AI / computing. The strongest items in this run are Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker, Microsoft finally addresses years of complaints about Windows Search, and Here are the shipping deadlines to send your holiday gifts on time.",
+  "summary": "Today's sweep leans toward Games / criticism, Education / pedagogy, AI / computing. The strongest items in this run are CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\", Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes, and Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs.",
   "mainItems": [
+    {
+      "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+      "published": "2026-12-10T13:53:10+00:00",
+      "summary": "CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/worried-about-plummeting-enrollment-consider-offering-more-bilingual-classes/",
+      "published": "2026-12-10T13:30:00+00:00",
+      "summary": "In 2024, I was chatting with the principal of a dual language immersion charter school in Southern California.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "published": "2026-12-10T12:39:45+00:00",
+      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
+      "published": "2026-12-10T11:20:00+00:00",
+      "summary": "I have watched about half of the first season of Twin Peaks, and have come to understand three things 1) FBI special agent Dale Cooper is a loveable kook, just a real neat little guy 2) coffee, cherry pie and doughnuts are the food of the…",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
     {
       "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
       "source": "NPR Tech",
@@ -14,16 +54,6 @@
       "published": "2026-12-09T23:47:39+00:00",
       "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 10
-    },
-    {
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "published": "2026-12-09T22:18:23+00:00",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
@@ -37,34 +67,14 @@
       "score": 10
     },
     {
-      "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
-      "published": "2026-12-09T19:00:00+00:00",
-      "summary": "It's a lovely day in the village, and you are a horrible owl. Although you don't mean to be horrible. You're just somewhat at the mercy of your own momentum, I think.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Here's everything announced in December's big Day of the Devs showcase",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
-      "published": "2026-12-09T18:45:00+00:00",
-      "summary": "Well hi there! As we teeter on the brink of another glitzy, excessively bombastic Game Awards, Day of the Devs returns like the calm before the storm; a laidback showcase of promising new indie games coming in the next year or so.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-      "published": "2026-12-09T18:33:10+00:00",
-      "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+      "source": "Ars Technica",
+      "category": "AI / privacy",
+      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+      "published": "2026-12-09T20:25:04+00:00",
+      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 9
     },
     {
       "title": "Opinion: Under AI Bans, Students with Disabilities Could Suffer",
@@ -74,16 +84,6 @@
       "published": "2026-12-09T17:30:00+00:00",
       "summary": "This fall, my high school government students researched left- and right-wing extremism, and I asked them to summarize their ideology. This is a routine civics assignment in most classrooms.",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-      "source": "Ars Technica",
-      "category": "AI / privacy",
-      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-      "published": "2026-12-09T20:25:04+00:00",
-      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
       "score": 9
     },
     {
@@ -97,14 +97,14 @@
       "score": 9
     },
     {
-      "title": "NEA: Governors Should Reject Federal Scholarship Tax Credit Program",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/nea-governors-should-reject-federal-scholarship-tax-credit-program/",
-      "published": "2026-12-09T12:01:00+00:00",
-      "summary": "The nation’s largest teachers union is calling for governors to reject participation in the Trump administration’s Federal Scholarship Tax Credit program, citing what it calls murky regulations and a lack of accountability.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
+      "title": "The Democrats Finally Did Something About Their Gerontocracy Problem",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/",
+      "published": "2026-12-10T10:30:00+00:00",
+      "summary": "Chris Lehmann The decision to impose term limits on committee chairs is a sign that the party is coming to grips with its status as a seniority-first, results-second stronghold.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
     },
     {
       "title": "Study finds retraining the brain could help those with chronic pain",
@@ -127,17 +127,28 @@
       "score": 8
     },
     {
-      "title": "Fraud prevention as a catalyst for growth",
-      "source": "MIT Technology Review",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "published": "2026-12-09T14:22:13+00:00",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 8
+      "title": "The best gift for serious bread bakers: a pro-level proofer : Take your bread to the next level.",
+      "source": "King Arthur Baking",
+      "category": "Bread / food craft",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/09/best-bread-proofer",
+      "published": "2026-12-09T15:00:00+00:00",
+      "summary": "There’s no beating around the bush: the Brod & Taylor Proofer Pro is a splurge gift. But for the serious home bread baker, it’s the kind of upgrade that can change the way you bake.",
+      "whyItMatters": "Lower-stakes, but high fit for the maker/craft side of your brain.",
+      "score": 7
     }
   ],
   "youtube": [
+    {
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "published": "2026-12-10T09:22:15+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Watch it"
+    },
     {
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
       "source": "Two Minute Papers",
@@ -157,8 +168,8 @@
       "published": "2026-12-09T23:30:02+00:00",
       "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Alan Ritchson Answers The Internet’s Best Questions",
@@ -168,8 +179,8 @@
       "published": "2026-12-09T17:03:28+00:00",
       "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Sperm Whales & Blowholes",
@@ -212,8 +223,8 @@
       "published": "2026-12-10T00:30:34+00:00",
       "summary": "Pink Floyd’s legendary album “The Dark Side of the Moon” came out in 1973, but it broke a new record this week, reaching its 1,000th week on the “Billboard 200\" albums chart.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Ukrainians adapt to Russian attacks on railway system",
@@ -223,8 +234,8 @@
       "published": "2026-12-09T18:00:00+00:00",
       "summary": "Planes can no longer fly in Ukraine so people must rely on trains. But last year, Russia began targeting moving trains in attacks.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "14 deaths by suicide on Navy carrier strike groups so far this year",
@@ -234,8 +245,8 @@
       "published": "2026-12-09T17:00:51+00:00",
       "summary": "There have been 14 deaths by suicide among Navy carrier strike groups since in the beginning of the war with Iran, according to Navy data released to Congress.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "NASA releases its first images from the Roman Space Telescope",
@@ -260,28 +271,6 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "Trump wants to use TikTok settlement money to pay for his arch in D.C.",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=E5tEArD5rlQ",
-      "published": "2026-12-08T17:00:38+00:00",
-      "summary": "Legal watchdogs say the Trump administration’s plans to use $300 million from a settlement with TikTok to pay for its triumphal arch in Washington, D.C., are illegal. The settlement was about guarding children’s online privacy.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez says she’ll run for Senate",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=W382MZTtr1s",
-      "published": "2026-12-08T15:40:20+00:00",
-      "summary": "Democratic Congresswoman Alexandria Ocasio-Cortez has announced that she’s running for Chuck Schumer’s Senate seat. Schumer plans to retire when his term ends in 2028.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
       "title": "The Making Of Grand Theft Auto 3: The Technical Director Interviewed!",
       "source": "Digital Foundry",
       "category": "Games / hardware",
@@ -300,8 +289,8 @@
       "published": "2026-12-09T17:00:39+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "New Halo Developer Studio Revealed - And Why The Challenge Ahead Is Huge",
@@ -344,8 +333,8 @@
       "published": "2026-12-09T23:10:43+00:00",
       "summary": "This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "The Game Awards 2026 Watchalong w/ Second Wind",
@@ -355,8 +344,8 @@
       "published": "2026-12-09T22:36:01+00:00",
       "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "The Legend of Zelda: Ocarina of Time Remake | Fully Ramblomatic",
@@ -513,6 +502,17 @@
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 7,
       "verdict": "Worth a glance"
+    },
+    {
+      "title": "Fight for ’84 | Official Teaser | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=iB5QV7QWHrM",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "After the US Olympic Boxing Team is tragically killed in a plane crash in 1980, a new coach is brought in to rebuild the team from scratch and lead them to victory at the ’84 Olympics, winning the most medals in Olympic boxing history.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
     },
     {
       "title": "Who will claim victory? TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix",
@@ -780,8 +780,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 25,
-    "trailerCount": 23,
-    "sourceCount": 22
+    "youtubeCount": 24,
+    "trailerCount": 24,
+    "sourceCount": 23
   }
 }
