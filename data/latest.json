@@ -1,78 +1,68 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-11T05:00:03.350383Z",
-  "generatedAtDisplay": "2026-12-11 12:00 AM EST",
+  "generatedAt": "2026-12-11T14:00:02.335766Z",
+  "generatedAtDisplay": "2026-12-11 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Games / criticism, AI / computing, Education / pedagogy. The strongest items in this run are The Game Awards 2026: All the biggest news and trailers, Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival, and Back 4 Blood 2 officially unveiled at The Game Awards 2026.",
+  "summary": "Today's sweep leans toward Education / pedagogy, Democracy / press freedom, AI / computing. The strongest items in this run are The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan, Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work, and The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books.",
   "mainItems": [
     {
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "source": "The Verge",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "source": "MIT Technology Review",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "published": "2026-12-11T04:29:36+00:00",
-      "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "published": "2026-12-11T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
-      "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-      "published": "2026-12-11T03:43:40+00:00",
-      "summary": "Following its big Summer Game Fest unveiling earlier this year, Sony's sun-kissed horror sequel Until Dawn 2 has shared fresh gameplay ahead of its 28th January arrival on PlayStation 5. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Back 4 Blood 2 officially unveiled at The Game Awards 2026",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
-      "published": "2026-12-11T02:55:40+00:00",
-      "summary": "Turtle Rock, the studio behind 2021's Left 4 Dead spiritual successor Back 4 Blood , and 2015's Evolve , has officially announced its next project: Back 4 Blood 2.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
-      "published": "2026-12-11T02:47:10+00:00",
-      "summary": "Another slick looking trailer has been shown off at The Game Awards, this time for Tomb Raider: Legacy of Atlantis.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
-      "published": "2026-12-11T02:08:30+00:00",
-      "summary": "The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Former Teacher Jahana Hayes Wins Race to Chair House Education Committee",
+      "title": "Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work",
       "source": "The 74",
       "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/former-teacher-jahana-hayes-wins-race-to-chair-house-education-committee/",
-      "published": "2026-12-10T22:47:24+00:00",
-      "summary": "The first national Teacher of the Year to win a seat in Congress will now lead the House education committee. Rep. Jahana Hayes, a Democrat from Connecticut and a former high school social studies teacher, beat out Oregon Rep.",
+      "url": "https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/",
+      "published": "2026-12-11T13:01:00+00:00",
+      "summary": "Molly Legeza knew she should take college classes while she was a junior two years ago at Avon High School west of Cleveland, Ohio. They are free for all Ohio students, after all. But Legeza had no idea what classes were right for her.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 10
     },
     {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "title": "The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books",
+      "published": "2026-12-11T13:00:00+00:00",
+      "summary": "The spheres are conjuncting! The spheres are conjuncting! The spheres of Witcher fandom and Lady Gaga fandom, which I imagine weren't totally separate prior to last night, have conjuncted in a manner which will solidly moor them to each…",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Opinion: Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
+      "source": "The 74",
+      "category": "Democracy / press freedom",
+      "url": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
+      "published": "2026-12-11T11:30:00+00:00",
+      "summary": "Can an AI app teach a child to read? After spending time at an expensive private school in Texas called Alpha School, my tentative answer is a qualified yes. I first wrote about Alpha for The 74 in January.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Trump administration turns to AI to screen civil rights complaints",
+      "source": "NPR Education",
+      "category": "Education / pedagogy",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+      "published": "2026-12-11T10:00:00+00:00",
+      "summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
       "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "published": "2026-12-10T21:59:56+00:00",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "published": "2026-12-11T09:07:13+00:00",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain…",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
@@ -84,16 +74,6 @@
       "published": "2026-12-10T19:30:00+00:00",
       "summary": "Ivan Dubovyi, a 15-year-old Delaware high school freshman and a Ukrainian refugee, reached out to me by email after reading a story I wrote in October reporting that nearly 25% of students who qualify for eighth-grade algebra don’t take it.",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "source": "Ars Technica",
-      "category": "Security / computing",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "published": "2026-12-10T21:02:53+00:00",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
       "score": 9
     },
     {
@@ -107,33 +87,53 @@
       "score": 9
     },
     {
-      "title": "Next Christmas You’ll Be Able to Add a Heated Rivalry Spinoff Movie to Your Seasonal Viewing",
+      "title": "The Messy Geopolitics of the Jensen Huang Scandal",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/world/jensen-huang-china-nvidia/",
+      "published": "2026-12-11T10:00:00+00:00",
+      "summary": "James K. Galbraith As his second term winds down, Trump has a chance to make peace. But the fight over AI chip sales is interfering. The post The Messy Geopolitics of the Jensen Huang Scandal appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
+    },
+    {
+      "title": "What does CVS breakup say about the state of U.S. healthcare?",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+      "published": "2026-12-11T09:41:41+00:00",
+      "summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "source": "Ars Technica",
+      "category": "Security / computing",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "published": "2026-12-10T21:02:53+00:00",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
+      "score": 8
+    },
+    {
+      "title": "A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere",
       "source": "Reactor",
       "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/heated-rivalry-a-kingfisher-christmas/",
-      "published": "2026-12-10T18:59:49+00:00",
-      "summary": "Rude to offer this news at Christmas but make you wait an indeterminate amount of time The post Next Christmas You’ll Be Able to Add a Heated Rivalry Spinoff Movie to Your Seasonal Viewing appeared first on Reactor .",
+      "url": "https://reactormag.com/a-knight-of-the-seven-kingdoms-season-two-teaser/",
+      "published": "2026-12-10T17:30:13+00:00",
+      "summary": "Most of knighting is boring... The post A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
       "score": 8
     },
     {
-      "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-      "published": "2026-12-10T22:00:00+00:00",
-      "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "The Beautifully Incomplete Life of Sarah Chihaya",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/culture/sarah-chihaya-obituary/",
-      "published": "2026-12-10T17:10:00+00:00",
-      "summary": "Dan Sinykin The critic, “Nation” contributor, and author of “Bibliophobia” insisted on the unruly, transformative power of books, ideas, and friendship.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "title": "Australia's social media ban shows modest effects",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
+      "published": "2026-12-11T09:39:15+00:00",
+      "summary": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 7
     }
   ],
@@ -146,8 +146,8 @@
       "published": "2026-12-10T09:22:15+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
@@ -157,6 +157,17 @@
       "published": "2026-12-08T14:23:44+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.",
       "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Memory Safe Languages are NOT a Silver Bullet 🛡️❌ - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=-mv11Y4VGIU",
+      "published": "2026-12-11T13:00:14+00:00",
+      "summary": "See why memory safety isn't enough in the full video. Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 7,
       "verdict": "Probably worth watching"
     },
@@ -234,7 +245,7 @@
       "published": "2026-12-10T23:30:31+00:00",
       "summary": "The Library of Congress announced another 25 films have been added to the National Film Registry. This year’s list has some heavy hitters, from 2012's “The Avengers” to the Eddie Murphy comedy “Coming to America” and Dolly Parton’s “9 to 5.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Watch it"
     },
     {
@@ -245,8 +256,8 @@
       "published": "2026-12-10T22:15:06+00:00",
       "summary": "Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis",
@@ -256,8 +267,8 @@
       "published": "2026-12-10T22:00:13+00:00",
       "summary": "Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M",
@@ -267,8 +278,8 @@
       "published": "2026-12-10T17:40:40+00:00",
       "summary": "A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Stephen A. Smith is spending more of his time these days talking politics",
@@ -300,8 +311,8 @@
       "published": "2026-12-10T18:00:26+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Xbox's Enhanced Performance Compiler And New Dev Kit Strategy Announced",
@@ -366,8 +377,8 @@
       "published": "2026-12-10T20:23:35+00:00",
       "summary": "Jack and Jess are going to show off some Queen's Domain. https://store.steampowered.com/app/1799840/Queens_Domain/ If you dig watching us check out indies, considering supporting us over at Patreon -- https://www.patreon.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Silksong’s Sea of Sorrow Expansion Gives Me DLC Anxiety | Second Screen",
@@ -566,7 +577,7 @@
       "published": "2026-12-10T18:34:33+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -577,7 +588,7 @@
       "published": "2026-12-10T18:21:24+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -857,8 +868,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 25,
+    "youtubeCount": 26,
     "trailerCount": 30,
-    "sourceCount": 22
+    "sourceCount": 25
   }
 }

@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-11T05:00:03.350383Z
+Generated: 2026-12-11T14:00:02.335766Z
 
-Today's sweep leans toward Games / criticism, AI / computing, Education / pedagogy. The strongest items in this run are The Game Awards 2026: All the biggest news and trailers, Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival, and Back 4 Blood 2 officially unveiled at The Game Awards 2026.
+Today's sweep leans toward Education / pedagogy, Democracy / press freedom, AI / computing. The strongest items in this run are The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan, Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work, and The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books.
 
 ## Briefing
 
@@ -33,70 +33,61 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. The Game Awards 2026: All the biggest news and trailers [10/10]
-**Source:** The Verge  
+### 1. The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan [10/10]
+**Source:** MIT Technology Review  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one.
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.
 
-Link: https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
+Link: https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/
 
-### 2. Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Following its big Summer Game Fest unveiling earlier this year, Sony's sun-kissed horror sequel Until Dawn 2 has shared fresh gameplay ahead of its 28th January arrival on PlayStation 5. Read more
-
-Link: https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026
-
-### 3. Back 4 Blood 2 officially unveiled at The Game Awards 2026 [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Turtle Rock, the studio behind 2021's Left 4 Dead spiritual successor Back 4 Blood , and 2015's Evolve , has officially announced its next project: Back 4 Blood 2.
-
-Link: https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026
-
-### 4. Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Another slick looking trailer has been shown off at The Game Awards, this time for Tomb Raider: Legacy of Atlantis.
-
-Link: https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer
-
-### 5. A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo.
-
-Link: https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg
-
-### 6. Former Teacher Jahana Hayes Wins Race to Chair House Education Committee [10/10]
+### 2. Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work [10/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-The first national Teacher of the Year to win a seat in Congress will now lead the House education committee. Rep. Jahana Hayes, a Democrat from Connecticut and a former high school social studies teacher, beat out Oregon Rep.
+Molly Legeza knew she should take college classes while she was a junior two years ago at Avon High School west of Cleveland, Ohio. They are free for all Ohio students, after all. But Legeza had no idea what classes were right for her.
 
-Link: https://www.the74million.org/article/former-teacher-jahana-hayes-wins-race-to-chair-house-education-committee/
+Link: https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/
 
-### 7. The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude [10/10]
+### 3. The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+The spheres are conjuncting! The spheres are conjuncting! The spheres of Witcher fandom and Lady Gaga fandom, which I imagine weren't totally separate prior to last night, have conjuncted in a manner which will solidly moor them to each…
+
+Link: https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books
+
+### 4. Opinion: Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes [10/10]
+**Source:** The 74  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Can an AI app teach a child to read? After spending time at an expensive private school in Texas called Alpha School, my tentative answer is a qualified yes. I first wrote about Alpha for The 74 in January.
+
+Link: https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/
+
+### 5. Trump administration turns to AI to screen civil rights complaints [10/10]
+**Source:** NPR Education  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.
+
+Link: https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence
+
+### 6. After outcry, Chamberlain decides it doesn’t own your data [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.
+On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain…
 
-Link: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+Link: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
 
-### 8. 15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers [10/10]
+### 7. 15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers [9/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
@@ -105,16 +96,7 @@ Ivan Dubovyi, a 15-year-old Delaware high school freshman and a Ukrainian refuge
 
 Link: https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/
 
-### 9. Critical Windows vulnerability is under mass exploitation by a hacker free-for-all [9/10]
-**Source:** Ars Technica  
-**Category:** Security / computing  
-**Why it matters:** Relevant to systems, infrastructure, and technical risk.
-
-Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.
-
-Link: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
-
-### 10. TIME's Person of the Year Is a Piracy Kingpin [9/10]
+### 8. TIME's Person of the Year Is a Piracy Kingpin [9/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -123,38 +105,56 @@ At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally 
 
 Link: https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/
 
-### 11. Next Christmas You’ll Be Able to Add a Heated Rivalry Spinoff Movie to Your Seasonal Viewing [8/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-Rude to offer this news at Christmas but make you wait an indeterminate amount of time The post Next Christmas You’ll Be Able to Add a Heated Rivalry Spinoff Movie to Your Seasonal Viewing appeared first on Reactor .
-
-Link: https://reactormag.com/heated-rivalry-a-kingfisher-christmas/
-
-### 12. 'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death [7/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.
-
-Link: https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy
-
-### 13. The Beautifully Incomplete Life of Sarah Chihaya [7/10]
+### 9. The Messy Geopolitics of the Jensen Huang Scandal [8/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Dan Sinykin The critic, “Nation” contributor, and author of “Bibliophobia” insisted on the unruly, transformative power of books, ideas, and friendship.
+James K. Galbraith As his second term winds down, Trump has a chance to make peace. But the fight over AI chip sales is interfering. The post The Messy Geopolitics of the Jensen Huang Scandal appeared first on The Nation .
 
-Link: https://www.thenation.com/article/culture/sarah-chihaya-obituary/
+Link: https://www.thenation.com/article/world/jensen-huang-china-nvidia/
+
+### 10. What does CVS breakup say about the state of U.S. healthcare? [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?
+
+Link: https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare
+
+### 11. Critical Windows vulnerability is under mass exploitation by a hacker free-for-all [8/10]
+**Source:** Ars Technica  
+**Category:** Security / computing  
+**Why it matters:** Relevant to systems, infrastructure, and technical risk.
+
+Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.
+
+Link: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
+
+### 12. A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere [8/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+
+Most of knighting is boring... The post A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere appeared first on Reactor .
+
+Link: https://reactormag.com/a-knight-of-the-seven-kingdoms-season-two-teaser/
+
+### 13. Australia's social media ban shows modest effects [7/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.
+
+Link: https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects
 
 ## YouTube
 
-### NVIDIA's AI Just Made Game Physics Insanely Fast [9/10]
+### NVIDIA's AI Just Made Game Physics Insanely Fast [8/10]
 **Creator:** Two Minute Papers  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.
@@ -169,6 +169,15 @@ Link: https://www.youtube.com/watch?v=BsfkD3cw1fU
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.
 
 Link: https://www.youtube.com/watch?v=9cAkSBXcPUk
+
+### Memory Safe Languages are NOT a Silver Bullet 🛡️❌ - Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+See why memory safety isn't enough in the full video. Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=-mv11Y4VGIU
 
 ### Microsoft's ASP.net vulnerability: NemesIIS - Computerphile [9/10]
 **Creator:** Computerphile  
@@ -224,7 +233,7 @@ Marine biologist David Gruber joins WIRED to answer the internet’s burning que
 
 Link: https://www.youtube.com/watch?v=UinjqyICyZ0
 
-### "9 to 5," "The Avengers," "Blair Witch Project" among the movies added to the National Film Registry [10/10]
+### "9 to 5," "The Avengers," "Blair Witch Project" among the movies added to the National Film Registry [9/10]
 **Creator:** NPR  
 **Verdict:** Watch it  
 **Why it matters:** Relevant to your current interest graph.
@@ -233,27 +242,27 @@ The Library of Congress announced another 25 films have been added to the Nation
 
 Link: https://www.youtube.com/watch?v=WcWvNcKyqXo
 
-### Former NPR host Diane Rehm advocates for what she calls medical aid in dying [8/10]
+### Former NPR host Diane Rehm advocates for what she calls medical aid in dying [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.
 
 Link: https://www.youtube.com/watch?v=AwjS-RggiAs
 
-### Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis [7/10]
+### Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.
 
 Link: https://www.youtube.com/watch?v=YT5gjyD40E8
 
-### Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M [8/10]
+### Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.
@@ -278,9 +287,9 @@ Republican Sen. Mitch McConnell briefly addressed colleagues on the Senate floor
 
 Link: https://www.youtube.com/watch?v=HNFjRgqOojk
 
-### Is GTA The Generation's Greatest Game - And Can Expensive Next-Gen Consoles Justify A Sequel? [8/10]
+### Is GTA The Generation's Greatest Game - And Can Expensive Next-Gen Consoles Justify A Sequel? [7/10]
 **Creator:** Digital Foundry  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -332,9 +341,9 @@ This video is brought to you by Hark the Ghoul, a first-person dungeon crawler s
 
 Link: https://www.youtube.com/watch?v=1II5vehJ3bc
 
-### Battling Walking Fishmen in Queen's Domain w/ Jack and Jess [8/10]
+### Battling Walking Fishmen in Queen's Domain w/ Jack and Jess [7/10]
 **Creator:** Second Wind  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 Jack and Jess are going to show off some Queen's Domain. https://store.steampowered.com/app/1799840/Queens_Domain/ If you dig watching us check out indies, considering supporting us over at Patreon -- https://www.patreon.
@@ -523,7 +532,7 @@ Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usane
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
 
-### THE FINAL FACE-OFF. TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix [10/10]
+### THE FINAL FACE-OFF. TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -532,7 +541,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=DqvqTHf-OvE
 
-### Deontay Wilder and Martin Bakole face-off before tomorrow's co-main fight #furyvsjoshua [10/10]
+### Deontay Wilder and Martin Bakole face-off before tomorrow's co-main fight #furyvsjoshua [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
