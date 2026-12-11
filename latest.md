@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-10T14:00:01.349416Z
+Generated: 2026-12-11T05:00:03.350383Z
 
-Today's sweep leans toward Games / criticism, Education / pedagogy, AI / computing. The strongest items in this run are CD Projekt Red reportedly developing "AI-based tools" to improve efficiency, but everything the player sees "is created by people for people", Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes, and Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs.
+Today's sweep leans toward Games / criticism, AI / computing, Education / pedagogy. The strongest items in this run are The Game Awards 2026: All the biggest news and trailers, Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival, and Back 4 Blood 2 officially unveiled at The Game Awards 2026.
 
 ## Briefing
 
@@ -33,126 +33,126 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. CD Projekt Red reportedly developing "AI-based tools" to improve efficiency, but everything the player sees "is created by people for people" [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency.
-
-Link: https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people
-
-### 2. Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-In 2024, I was chatting with the principal of a dual language immersion charter school in Southern California.
-
-Link: https://www.the74million.org/article/worried-about-plummeting-enrollment-consider-offering-more-bilingual-classes/
-
-### 3. Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs [10/10]
+### 1. The Game Awards 2026: All the biggest news and trailers [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it.
+Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one.
 
-Link: https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
+Link: https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
 
-### 4. Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge [10/10]
-**Source:** Rock Paper Shotgun  
+### 2. Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival [10/10]
+**Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-I have watched about half of the first season of Twin Peaks, and have come to understand three things 1) FBI special agent Dale Cooper is a loveable kook, just a real neat little guy 2) coffee, cherry pie and doughnuts are the food of the…
+Following its big Summer Game Fest unveiling earlier this year, Sony's sun-kissed horror sequel Until Dawn 2 has shared fresh gameplay ahead of its 28th January arrival on PlayStation 5. Read more
 
-Link: https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge
+Link: https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026
 
-### 5. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker [10/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 3. Back 4 Blood 2 officially unveiled at The Game Awards 2026 [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.
+Turtle Rock, the studio behind 2021's Left 4 Dead spiritual successor Back 4 Blood , and 2015's Evolve , has officially announced its next project: Back 4 Blood 2.
 
-Link: https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary
+Link: https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026
 
-### 6. Here are the shipping deadlines to send your holiday gifts on time [10/10]
+### 4. Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Another slick looking trailer has been shown off at The Game Awards, this time for Tomb Raider: Legacy of Atlantis.
+
+Link: https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer
+
+### 5. A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo.
+
+Link: https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg
+
+### 6. Former Teacher Jahana Hayes Wins Race to Chair House Education Committee [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+The first national Teacher of the Year to win a seat in Congress will now lead the House education committee. Rep. Jahana Hayes, a Democrat from Connecticut and a former high school social studies teacher, beat out Oregon Rep.
+
+Link: https://www.the74million.org/article/former-teacher-jahana-hayes-wins-race-to-chair-house-education-committee/
+
+### 7. The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location.
+Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.
 
-Link: https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex
+Link: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
 
-### 7. Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations [9/10]
-**Source:** Ars Technica  
-**Category:** AI / privacy  
-**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
-
-Court says 1988 video privacy law applies even when consumers don't buy a video.
-
-Link: https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/
-
-### 8. Opinion: Under AI Bans, Students with Disabilities Could Suffer [9/10]
+### 8. 15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers [10/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
 
-This fall, my high school government students researched left- and right-wing extremism, and I asked them to summarize their ideology. This is a routine civics assignment in most classrooms.
+Ivan Dubovyi, a 15-year-old Delaware high school freshman and a Ukrainian refugee, reached out to me by email after reading a story I wrote in October reporting that nearly 25% of students who qualify for eighth-grade algebra don’t take it.
 
-Link: https://www.the74million.org/article/under-ai-bans-students-with-disabilities-could-suffer/
+Link: https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/
 
-### 9. Slayground Trailer Finally Reveals the Premise of Green Room Director’s New Horror Movie [9/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+### 9. Critical Windows vulnerability is under mass exploitation by a hacker free-for-all [9/10]
+**Source:** Ars Technica  
+**Category:** Security / computing  
+**Why it matters:** Relevant to systems, infrastructure, and technical risk.
 
-Don't get in any trucks with scarecrows in the back, mmmkay? The post Slayground Trailer Finally Reveals the Premise of Green Room Director’s New Horror Movie appeared first on Reactor .
+Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.
 
-Link: https://reactormag.com/jeremy-saulnier-slayground-trailer/
+Link: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
 
-### 10. The Democrats Finally Did Something About Their Gerontocracy Problem [8/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Chris Lehmann The decision to impose term limits on committee chairs is a sign that the party is coming to grips with its status as a seniority-first, results-second stronghold.
-
-Link: https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/
-
-### 11. Study finds retraining the brain could help those with chronic pain [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-A study in Science Advances suggests that those with chronic back pain may gravitate toward a "punishment-learning" state, and that treatments encouraging brain flexibility may help.
-
-Link: https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain
-
-### 12. Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think [8/10]
+### 10. TIME's Person of the Year Is a Piracy Kingpin [9/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
 
-Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.
+At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.
 
-Link: https://www.404media.co/cloudflare-hacked-crypto-bitcoin/
+Link: https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/
 
-### 13. The best gift for serious bread bakers: a pro-level proofer : Take your bread to the next level. [7/10]
-**Source:** King Arthur Baking  
-**Category:** Bread / food craft  
-**Why it matters:** Lower-stakes, but high fit for the maker/craft side of your brain.
+### 11. Next Christmas You’ll Be Able to Add a Heated Rivalry Spinoff Movie to Your Seasonal Viewing [8/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-There’s no beating around the bush: the Brod & Taylor Proofer Pro is a splurge gift. But for the serious home bread baker, it’s the kind of upgrade that can change the way you bake.
+Rude to offer this news at Christmas but make you wait an indeterminate amount of time The post Next Christmas You’ll Be Able to Add a Heated Rivalry Spinoff Movie to Your Seasonal Viewing appeared first on Reactor .
 
-Link: https://www.kingarthurbaking.com/blog/2026/12/09/best-bread-proofer
+Link: https://reactormag.com/heated-rivalry-a-kingfisher-christmas/
+
+### 12. 'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.
+
+Link: https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy
+
+### 13. The Beautifully Incomplete Life of Sarah Chihaya [7/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Dan Sinykin The critic, “Nation” contributor, and author of “Bibliophobia” insisted on the unruly, transformative power of books, ideas, and friendship.
+
+Link: https://www.thenation.com/article/culture/sarah-chihaya-obituary/
 
 ## YouTube
 
-### NVIDIA's AI Just Made Game Physics Insanely Fast [10/10]
+### NVIDIA's AI Just Made Game Physics Insanely Fast [9/10]
 **Creator:** Two Minute Papers  
 **Verdict:** Watch it  
 **Why it matters:** Relevant to your current interest graph.
@@ -169,6 +169,24 @@ Link: https://www.youtube.com/watch?v=BsfkD3cw1fU
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.
 
 Link: https://www.youtube.com/watch?v=9cAkSBXcPUk
+
+### Microsoft's ASP.net vulnerability: NemesIIS - Computerphile [9/10]
+**Creator:** Computerphile  
+**Verdict:** Watch it  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE).
+
+Link: https://www.youtube.com/watch?v=Id6T3Bv5BKc
+
+### 'Obsession' Director Curry Barker Answers The Web’s Most Searched Questions [8/10]
+**Creator:** WIRED  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+_Obsession_ director Curry Barker visits WIRED to answer his most searched questions on Google.
+
+Link: https://www.youtube.com/watch?v=q9B5MO-cqOo
 
 ### How Alan Ritchson Fought a 7'2 400lbs Guy [7/10]
 **Creator:** WIRED  
@@ -206,63 +224,81 @@ Marine biologist David Gruber joins WIRED to answer the internet’s burning que
 
 Link: https://www.youtube.com/watch?v=UinjqyICyZ0
 
-### Never Tip The Waiter After Your Food... [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Etiquette Coach William Hanson as we fact check the internet, etiquette edition.
-
-Link: https://www.youtube.com/watch?v=O66CZCdPrC0
-
-### Pink Floyd’s "The Dark Side of the Moon" hits 1,000 weeks on the "Billboard 200" albums chart [6/10]
+### "9 to 5," "The Avengers," "Blair Witch Project" among the movies added to the National Film Registry [10/10]
 **Creator:** NPR  
-**Verdict:** Summary is enough  
+**Verdict:** Watch it  
 **Why it matters:** Relevant to your current interest graph.
 
-Pink Floyd’s legendary album “The Dark Side of the Moon” came out in 1973, but it broke a new record this week, reaching its 1,000th week on the “Billboard 200" albums chart.
+The Library of Congress announced another 25 films have been added to the National Film Registry. This year’s list has some heavy hitters, from 2012's “The Avengers” to the Eddie Murphy comedy “Coming to America” and Dolly Parton’s “9 to 5.
 
-Link: https://www.youtube.com/watch?v=C6HV-mktUBQ
+Link: https://www.youtube.com/watch?v=WcWvNcKyqXo
 
-### Ukrainians adapt to Russian attacks on railway system [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Planes can no longer fly in Ukraine so people must rely on trains. But last year, Russia began targeting moving trains in attacks.
-
-Link: https://www.youtube.com/watch?v=PjueHDA2BGo
-
-### 14 deaths by suicide on Navy carrier strike groups so far this year [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-There have been 14 deaths by suicide among Navy carrier strike groups since in the beginning of the war with Iran, according to Navy data released to Congress.
-
-Link: https://www.youtube.com/watch?v=1ktM8sI1yJY
-
-### NASA releases its first images from the Roman Space Telescope [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched from Florida’s Kennedy Space Center last August. Roman is designed to take really big, sharp pictures.
-
-Link: https://www.youtube.com/watch?v=AbcV6rJjLI4
-
-### Iran allows women to legally drive motorcycles again [8/10]
+### Former NPR host Diane Rehm advocates for what she calls medical aid in dying [8/10]
 **Creator:** NPR  
 **Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Following months of political debate, women in Iran are now allowed to get a motorcycle license and legally drive them for the first time in nearly 50 years — but the new permits come with conditions.
+Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.
 
-Link: https://www.youtube.com/watch?v=Iz9HaeoqTXQ
+Link: https://www.youtube.com/watch?v=AwjS-RggiAs
 
-### The Making Of Grand Theft Auto 3: The Technical Director Interviewed! [7/10]
+### Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.
+
+Link: https://www.youtube.com/watch?v=YT5gjyD40E8
+
+### Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.
+
+Link: https://www.youtube.com/watch?v=a4gO1DV4lGE
+
+### Stephen A. Smith is spending more of his time these days talking politics [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Stephen A. Smith is spending more of his time these days talking politics, a topic he says is outside his expertise.
+
+Link: https://www.youtube.com/watch?v=B1f3nTJKh6M
+
+### McConnell speaks on the Senate floor for the first time since his months-long abscence [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Republican Sen. Mitch McConnell briefly addressed colleagues on the Senate floor Wednesday for the first time since he was hospitalized over the summer.
+
+Link: https://www.youtube.com/watch?v=HNFjRgqOojk
+
+### Is GTA The Generation's Greatest Game - And Can Expensive Next-Gen Consoles Justify A Sequel? [8/10]
+**Creator:** Digital Foundry  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=q9lcRFBJARI
+
+### Xbox's Enhanced Performance Compiler And New Dev Kit Strategy Announced [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=Ub2IbuMPppY
+
+### The Making Of Grand Theft Auto 3: The Technical Director Interviewed! [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.
@@ -287,23 +323,32 @@ Link: https://www.youtube.com/watch?v=G2LS3vYsTjI
 
 Link: https://www.youtube.com/watch?v=B60yNwbeAnk
 
-### Did Targeting 60FPS Hold Back Graphics Quality In This Generation? [6/10]
-**Creator:** Digital Foundry  
+### The Game Awards 2026 Watchalong w/ Second Wind [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
+
+Link: https://www.youtube.com/watch?v=1II5vehJ3bc
+
+### Battling Walking Fishmen in Queen's Domain w/ Jack and Jess [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Jack and Jess are going to show off some Queen's Domain. https://store.steampowered.com/app/1799840/Queens_Domain/ If you dig watching us check out indies, considering supporting us over at Patreon -- https://www.patreon.
+
+Link: https://www.youtube.com/watch?v=BPHFCaW5ENU
+
+### Silksong’s Sea of Sorrow Expansion Gives Me DLC Anxiety | Second Screen [6/10]
+**Creator:** Second Wind  
 **Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+In this episode of Second Screen, Marty takes a look at Silksong's Sea of Sorrow expansion, and wonders whether he's the only one who gets this kind of DLC anxiety.
 
-Link: https://www.youtube.com/watch?v=_cAL4CMMbc0
-
-### After All The Hype, Is Cyberpunk 2077 Better Than Grand Theft Auto 6? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/RrVtdHvKaZE ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=kw-d0d5ShRw
+Link: https://www.youtube.com/watch?v=96oUhegGkt4
 
 ### Yahtzee Tries... Waltz & Jam and Pool of Madness [8/10]
 **Creator:** Second Wind  
@@ -314,18 +359,9 @@ This video is brought to you by Ghost Justice, a strategy game inspired by real-
 
 Link: https://www.youtube.com/watch?v=f13BLzNkKIA
 
-### The Game Awards 2026 Watchalong w/ Second Wind [7/10]
+### The Legend of Zelda: Ocarina of Time Remake | Fully Ramblomatic [8/10]
 **Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
-
-Link: https://www.youtube.com/watch?v=1II5vehJ3bc
-
-### The Legend of Zelda: Ocarina of Time Remake | Fully Ramblomatic [9/10]
-**Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
@@ -340,33 +376,6 @@ Link: https://www.youtube.com/watch?v=A7AAC-464VU
 This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
 
 Link: https://www.youtube.com/watch?v=GUS5QAk3ly8
-
-### Firing Off So Many Bullets in Void/Breaker | Hot Monday Energy [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
-
-Link: https://www.youtube.com/watch?v=YWIE73VR0jo
-
-### An Auditory Tour of Sea of Stars (feat. Eric W. Brown) | Storycraft [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-In this episode of Storycraft, Jess chats with musician, composer, and audio designer Eric W. Brown about creating the soundscape in Sea of Stars. Photosensitivity warning: This video contains sequences with flashing/strobing lights.
-
-Link: https://www.youtube.com/watch?v=OoY_1yOXfoA
-
-### Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
-
-Link: https://www.youtube.com/watch?v=p8_aqg3vFzk
 
 ## Entertainment Recommendations
 
@@ -396,6 +405,24 @@ Link: https://www.youtube.com/watch?v=p8_aqg3vFzk
 - **Somebody Somewhere** — A warmer character-driven recommendation if the shared overlap leans more Bear / Good Place than pure detective work.
 
 ## Trailers / Previews
+
+### Violent Night 2 | Going Green During the Holidays [9/10]
+**Source:** Universal Pictures  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+The stars of #ViolentNight2 share some simple ways to make the holiday season a little easier on us all and on the planet we share. #GreenerLight If you’re nice, you get presents from the Big Guy. If you’re naughty, you get justice.
+
+Link: https://www.youtube.com/watch?v=pi_HBgNAChM
+
+### River | A Look Inside [9/10]
+**Source:** Universal Pictures  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+RIVER will haunt you forever. Experience it only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.
+
+Link: https://www.youtube.com/watch?v=IEIR_iCTw7I
 
 ### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [8/10]
 **Source:** Sony Pictures Entertainment  
@@ -442,6 +469,15 @@ The band is back together for one last adventure. The final countdown begins. #J
 
 Link: https://www.youtube.com/watch?v=5BH9EGBpx9c
 
+### The Land of Nod | Official Teaser HD | A24 [6/10]
+**Source:** A24  
+**Verdict:** Optional  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.
+
+Link: https://www.youtube.com/watch?v=h5yNXyg_wU4
+
 ### Slayground | Official Trailer HD | A24 [8/10]
 **Source:** A24  
 **Verdict:** Looks promising  
@@ -459,6 +495,15 @@ Link: https://www.youtube.com/watch?v=J1rximt1bEQ
 In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true.
 
 Link: https://www.youtube.com/watch?v=dUxQ3ltEEwU
+
+### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
+
+Link: https://www.youtube.com/watch?v=7xbfPnly2Js
 
 ### RIVER | Official Trailer 2 [9/10]
 **Source:** Blumhouse  
@@ -478,7 +523,34 @@ Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usane
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
 
-### Fight for ’84 | Official Teaser | Netflix [10/10]
+### THE FINAL FACE-OFF. TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
+
+Link: https://www.youtube.com/watch?v=DqvqTHf-OvE
+
+### Deontay Wilder and Martin Bakole face-off before tomorrow's co-main fight #furyvsjoshua [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
+
+Link: https://www.youtube.com/watch?v=gxbJrIkIccE
+
+### Gabriel Iglesias: Lone Star Fluffy | Official Trailer | Netflix [9/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Everything’s Fluffier in Texas! Gabriel “Fluffy” Iglesias’ 10th standup special, Lone Star Fluffy, premieres globally on Netflix on Dec 24.
+
+Link: https://www.youtube.com/watch?v=JrpxiPmiE9w
+
+### Fight for ’84 | Official Teaser | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -568,23 +640,23 @@ When Jon Rudnitsky landed a spot on Saturday Night Live, he thought he’d made 
 
 Link: https://www.youtube.com/watch?v=EDmmEab-xmk
 
-### Poser | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
+### Fraggle Rock: A Holiday Gift — "There's A Promise" by Nicole Scherzinger | Lyric Video | Apple TV [9/10]
+**Source:** Apple TV  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
 
-When two former best friends reunite, their friendship becomes a twisted game of jealousy, secrets and revenge. POSER, a new limited series, exposes the raw truths of female friendship, core wounds, and the unrelenting longing to belong.
+A little holiday magic, courtesy of Nicole Scherzinger. Sing along with Nicole Scherzinger to “There's a Promise” from Fraggle Rock: Joy To The Rock. Fraggle Rock: A Holidy Gift — Now Streaming #FraggleRock #Trailer #AppleTV
 
-Link: https://www.youtube.com/watch?v=AKnmFr9_ExA
+Link: https://www.youtube.com/watch?v=eErpOoD3jnI
 
-### Blue Eye Samurai: Season 2 | Official Trailer | Netflix [10/10]
-**Source:** Netflix  
+### A Miniature Winter Village Inspired by Widow’s Bay, Severance & More | Apple TV [10/10]
+**Source:** Apple TV  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
 
-Mizu's vow leads straight to London. BLUE EYE SAMURAI returns JANUARY 19, 2027. Starring Maya Erskine, Darren Barnet, Brenda Song & Kenneth Branagh. Watch on Netflix: https://www.netflix.
+A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.
 
-Link: https://www.youtube.com/watch?v=fW6mHTk-XAk
+Link: https://www.youtube.com/watch?v=og7VtYH-_b4
 
 ### Neuromancer — Vitals | Official Teaser | Apple TV [10/10]
 **Source:** Apple TV  
@@ -603,12 +675,3 @@ Link: https://www.youtube.com/watch?v=jH0_d4i72WQ
 Starring Hugh Laurie, The Wanted Man follows crime boss Felix Carmichael as he plots his prison break to seek vengeance and restore his criminal empire. If he doesn’t escape, he’ll lose everything.
 
 Link: https://www.youtube.com/watch?v=70C764ig6I8
-
-### Heated Rivalry Season 1 Blooper Reel [6/10]
-**Source:** HBO Max  
-**Verdict:** Optional  
-**Why it matters:** Relevant to your current interest graph.
-
-No one was run over in the making of this blooper reel. #HeatedRivalry
-
-Link: https://www.youtube.com/watch?v=CfBOdVEquco
