@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-12T05:00:02.624896Z
+Generated: 2026-12-12T14:00:01.886311Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are OpenAI says GPT-6.3 Astra now natively understands video and audio, NYC Charter Schools Receive Less Funding Than District Schools, and myQ revises terms of service after seeking “irrevocable” rights to users’ footage.
+Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Hackers target state services like payroll and unemployment as AI exposes flaws, Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it "misleading", and Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare.
 
 ## Briefing
 
@@ -33,7 +33,79 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. OpenAI says GPT-6.3 Astra now natively understands video and audio [10/10]
+### 1. Hackers target state services like payroll and unemployment as AI exposes flaws [10/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.
+
+Link: https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws
+
+### 2. Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it "misleading" [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was "misleading" players. Read more
+
+Link: https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic
+
+### 3. Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge.
+
+Link: https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare
+
+### 4. Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover [10/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
+
+Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.
+
+Link: https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/
+
+### 5. When people with eating disorders turn to AI chatbots, 'sick choices' can happen [10/10]
+**Source:** NPR Health  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.
+
+Link: https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude
+
+### 6. What we've been playing - "If there's not a big update coming to them after launch, that'll be a real bummer" [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.
+
+Link: https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch
+
+### 7. More Than 80% of Third Graders in Mississippi Pass State Reading Assessment [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+For another year, Mississippi third graders didn’t get much worse or much better at reading. About four out of five third graders ultimately passed the state reading assessment for the 2025-26 school year.
+
+Link: https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/
+
+### 8. The best microSD Express card for the Switch 2 is the cheapest one you can find [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games.
+
+Link: https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
+
+### 9. OpenAI says GPT-6.3 Astra now natively understands video and audio [9/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -42,70 +114,7 @@ OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model t
 
 Link: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
 
-### 2. NYC Charter Schools Receive Less Funding Than District Schools [10/10]
-**Source:** The 74  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-New York City’s charter schools receive thousands of dollars less in public funding per student than their district-run counterparts, a gap that has widened substantially over the past decade, according to a report released Monday by the…
-
-Link: https://www.the74million.org/article/nyc-charter-schools-receive-less-funding-than-district-schools/
-
-### 3. myQ revises terms of service after seeking “irrevocable” rights to users’ footage [10/10]
-**Source:** Ars Technica  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Previous terms forced users to allow their footage to be used for AI training.
-
-Link: https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/
-
-### 4. Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Amplitude's 4X strategy game Humankind 2 will release into early access on March 16th, 2027, and the devs are celebrating with a new trailer, "Mother Nature".
-
-Link: https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature
-
-### 5. Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-I never really got into Armored Core VI: Fires of Rubicon , the mecha combat series' big comeback after spending a decade in the dust, while From gave focus to Dark Souls and Elden Ring .
-
-Link: https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features
-
-### 6. Google’s SynthID Detector is checking for C2PA metadata now [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
-
-### 7. Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Molly Legeza knew she should take college classes while she was a junior two years ago at Avon High School west of Cleveland, Ohio. They are free for all Ohio students, after all. But Legeza had no idea what classes were right for her.
-
-Link: https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/
-
-### 8. The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-The spheres are conjuncting! The spheres are conjuncting! The spheres of Witcher fandom and Lady Gaga fandom, which I imagine weren't totally separate prior to last night, have conjuncted in a manner which will solidly moor them to each…
-
-Link: https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books
-
-### 9. For nine days, millions of Americans have been locked out of their retirement accounts [8/10]
+### 10. For nine days, millions of Americans have been locked out of their retirement accounts [8/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -114,32 +123,23 @@ Principal Financial Group hasn't revealed the details behind the outage — and 
 
 Link: https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage
 
-### 10. Podcast: The New Apple Watch Will Record Everyone, All the Time [8/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-Apple's new AI features; the AI agents desperate for work; and why SlutWalk was canceled.
-
-Link: https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/
-
-### 11. What does CVS breakup say about the state of U.S. healthcare? [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?
-
-Link: https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare
-
-### 12. Joseph Rotblat Returns [7/10]
+### 11. My Father’s Dark Right Turn [7/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Steve Brodner Eisen-Cat in the Hat. The post Joseph Rotblat Returns appeared first on The Nation .
+Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .
 
-Link: https://www.thenation.com/article/politics/joseph-rotblat-returns/
+Link: https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/
+
+### 12. Women drivers love these autorickshaws. So does Prince William's Earthshot Prize [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.
+
+Link: https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
 
 ### 13. Planeswalker, Netflix’s Magic: The Gathering Series, Is Coming in 2027 [6/10]
 **Source:** Reactor  
@@ -178,6 +178,105 @@ Link: https://www.youtube.com/watch?v=-mv11Y4VGIU
 Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE).
 
 Link: https://www.youtube.com/watch?v=Id6T3Bv5BKc
+
+### Professor Fact Checks Ancient Rome Slop [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Professor of Roman History Lauren D. Ginsberg as we fact check the internet, Ancient Rome edition.
+
+Link: https://www.youtube.com/watch?v=Jw0S_FzPZn8
+
+### 'Obsession' Director Curry Barker Answers The Web’s Most Searched Questions [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+_Obsession_ director Curry Barker visits WIRED to answer his most searched questions on Google.
+
+Link: https://www.youtube.com/watch?v=q9B5MO-cqOo
+
+### How Alan Ritchson Fought a 7'2 400lbs Guy [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.
+
+Link: https://www.youtube.com/watch?v=CVCFjwL28Co
+
+### Alan Ritchson Answers The Internet’s Best Questions [8/10]
+**Creator:** WIRED  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.
+
+Link: https://www.youtube.com/watch?v=rKwH5GKkvkU
+
+### The Guggenheim Abu Dhabi museum has opened its doors to the public [6/10]
+**Creator:** NPR  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to your current interest graph.
+
+The Guggenheim Abu Dhabi museum has opened its doors to the public, revealing a dazzling investment by the UAE in architectural design that establishes a new global landmark for contemporary art.
+
+Link: https://www.youtube.com/watch?v=9Tze4UCuqF4
+
+### Punch, the orphaned monkey who found comfort in a stuffed toy, has died [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Officials at a Japanese zoo say Punch, the monkey who gained internet fame after his mother abandoned him at birth, has died after appearing to suffer from a parasitic infection.
+
+Link: https://www.youtube.com/watch?v=BYtZWRJTDys
+
+### "9 to 5," "The Avengers," "Blair Witch Project" among the movies added to the National Film Registry [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+The Library of Congress announced another 25 films have been added to the National Film Registry. This year’s list has some heavy hitters, from 2012's “The Avengers” to the Eddie Murphy comedy “Coming to America” and Dolly Parton’s “9 to 5.
+
+Link: https://www.youtube.com/watch?v=WcWvNcKyqXo
+
+### Former NPR host Diane Rehm advocates for what she calls medical aid in dying [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.
+
+Link: https://www.youtube.com/watch?v=AwjS-RggiAs
+
+### Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis [6/10]
+**Creator:** NPR  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to your current interest graph.
+
+Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.
+
+Link: https://www.youtube.com/watch?v=YT5gjyD40E8
+
+### Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.
+
+Link: https://www.youtube.com/watch?v=a4gO1DV4lGE
+
+### Stephen A. Smith is spending more of his time these days talking politics [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Stephen A. Smith is spending more of his time these days talking politics, a topic he says is outside his expertise.
+
+Link: https://www.youtube.com/watch?v=B1f3nTJKh6M
 
 ### Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD [7/10]
 **Creator:** Digital Foundry  
@@ -406,6 +505,24 @@ Check in for another season of terror. Hell Motel returns for Season 2. MURDER A
 
 Link: https://www.youtube.com/watch?v=7xbfPnly2Js
 
+### RIVER | Official Trailer 2 [9/10]
+**Source:** Blumhouse  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Into the water, one way or another.
+
+Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
+
+### The Rainmaker S2 | Wake Up & Smell the Courtroom [7/10]
+**Source:** Blumhouse  
+**Verdict:** Worth a glance  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
+
+Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+
 ### Jason Statham was locked in at ringside at #furyjoshua [10/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
@@ -442,7 +559,7 @@ ANTHONY JOSHUA DEFEATS TYSON FURY VIA MAJORITY DECISION.
 
 Link: https://www.youtube.com/watch?v=DaEbEkIZ0uw
 
-### HERE THEY COME! #FuryJoshua STARTS NOW! LIVE on Netflix [10/10]
+### HERE THEY COME! #FuryJoshua STARTS NOW! LIVE on Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -451,7 +568,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=fpBSWiSw8c8
 
-### BAKOLE KNOCKS OUT WILDER 🫨 #FuryJoshua [10/10]
+### BAKOLE KNOCKS OUT WILDER 🫨 #FuryJoshua [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -460,7 +577,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=UX4iKPB_wI8
 
-### Wilder and Bakole enter the ring! #furyjoshua [10/10]
+### Wilder and Bakole enter the ring! #furyjoshua [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -469,7 +586,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=ZvBs7xPb958
 
-### Tyson Fury has no fear ahead of his fight against Anthony Joshua 😳 #furyjoshua [10/10]
+### Tyson Fury has no fear ahead of his fight against Anthony Joshua 😳 #furyjoshua [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.

@@ -1,11 +1,91 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-12T05:00:02.624896Z",
-  "generatedAtDisplay": "2026-12-12 12:00 AM EST",
+  "generatedAt": "2026-12-12T14:00:01.886311Z",
+  "generatedAtDisplay": "2026-12-12 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are OpenAI says GPT-6.3 Astra now natively understands video and audio, NYC Charter Schools Receive Less Funding Than District Schools, and myQ revises terms of service after seeking “irrevocable” rights to users’ footage.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Hackers target state services like payroll and unemployment as AI exposes flaws, Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\", and Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare.",
   "mainItems": [
+    {
+      "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+      "published": "2026-12-12T12:40:39+00:00",
+      "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "published": "2026-12-12T12:35:50+00:00",
+      "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+      "published": "2026-12-12T12:00:20+00:00",
+      "summary": "As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
+      "published": "2026-12-12T12:00:00+00:00",
+      "summary": "Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10
+    },
+    {
+      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "source": "NPR Health",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+      "published": "2026-12-12T10:00:00+00:00",
+      "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "More Than 80% of Third Graders in Mississippi Pass State Reading Assessment",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/",
+      "published": "2026-12-12T11:30:00+00:00",
+      "summary": "For another year, Mississippi third graders didn’t get much worse or much better at reading. About four out of five third graders ultimately passed the state reading assessment for the 2025-26 school year.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 9
+    },
+    {
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "published": "2026-12-11T21:31:25+00:00",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
     {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "source": "The Verge",
@@ -14,76 +94,6 @@
       "published": "2026-12-11T21:05:42+00:00",
       "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "NYC Charter Schools Receive Less Funding Than District Schools",
-      "source": "The 74",
-      "category": "Democracy / press freedom",
-      "url": "https://www.the74million.org/article/nyc-charter-schools-receive-less-funding-than-district-schools/",
-      "published": "2026-12-11T19:30:00+00:00",
-      "summary": "New York City’s charter schools receive thousands of dollars less in public funding per student than their district-run counterparts, a gap that has widened substantially over the past decade, according to a report released Monday by the…",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "source": "Ars Technica",
-      "category": "Democracy / press freedom",
-      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "published": "2026-12-11T18:41:06+00:00",
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
-      "published": "2026-12-11T18:27:20+00:00",
-      "summary": "Amplitude's 4X strategy game Humankind 2 will release into early access on March 16th, 2027, and the devs are celebrating with a new trailer, \"Mother Nature\".",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
-      "published": "2026-12-11T17:09:40+00:00",
-      "summary": "I never really got into Armored Core VI: Fires of Rubicon , the mecha combat series' big comeback after spending a decade in the dust, while From gave focus to Dark Souls and Elden Ring .",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "published": "2026-12-11T23:13:05+00:00",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/",
-      "published": "2026-12-11T13:01:00+00:00",
-      "summary": "Molly Legeza knew she should take college classes while she was a junior two years ago at Avon High School west of Cleveland, Ohio. They are free for all Ohio students, after all. But Legeza had no idea what classes were right for her.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books",
-      "published": "2026-12-11T13:00:00+00:00",
-      "summary": "The spheres are conjuncting! The spheres are conjuncting! The spheres of Witcher fandom and Lady Gaga fandom, which I imagine weren't totally separate prior to last night, have conjuncted in a manner which will solidly moor them to each…",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
@@ -97,33 +107,23 @@
       "score": 8
     },
     {
-      "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
-      "published": "2026-12-11T14:56:42+00:00",
-      "summary": "Apple's new AI features; the AI agents desperate for work; and why SlutWalk was canceled.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "What does CVS breakup say about the state of U.S. healthcare?",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
-      "published": "2026-12-11T09:41:41+00:00",
-      "summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Joseph Rotblat Returns",
+      "title": "My Father’s Dark Right Turn",
       "source": "The Nation",
       "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/joseph-rotblat-returns/",
-      "published": "2026-12-11T17:59:03+00:00",
-      "summary": "Steve Brodner Eisen-Cat in the Hat. The post Joseph Rotblat Returns appeared first on The Nation .",
+      "url": "https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/",
+      "published": "2026-12-12T10:30:00+00:00",
+      "summary": "Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 7
+    },
+    {
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+      "published": "2026-12-12T10:00:00+00:00",
+      "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 7
     },
     {
@@ -170,6 +170,127 @@
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8,
       "verdict": "Worth watching"
+    },
+    {
+      "title": "Professor Fact Checks Ancient Rome Slop",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=Jw0S_FzPZn8",
+      "published": "2026-12-11T17:00:14+00:00",
+      "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Professor of Roman History Lauren D. Ginsberg as we fact check the internet, Ancient Rome edition.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "'Obsession' Director Curry Barker Answers The Web’s Most Searched Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=q9B5MO-cqOo",
+      "published": "2026-12-10T17:00:13+00:00",
+      "summary": "_Obsession_ director Curry Barker visits WIRED to answer his most searched questions on Google.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "How Alan Ritchson Fought a 7'2 400lbs Guy",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=CVCFjwL28Co",
+      "published": "2026-12-09T23:30:02+00:00",
+      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Alan Ritchson Answers The Internet’s Best Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=rKwH5GKkvkU",
+      "published": "2026-12-09T17:03:28+00:00",
+      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "The Guggenheim Abu Dhabi museum has opened its doors to the public",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=9Tze4UCuqF4",
+      "published": "2026-12-11T19:45:36+00:00",
+      "summary": "The Guggenheim Abu Dhabi museum has opened its doors to the public, revealing a dazzling investment by the UAE in architectural design that establishes a new global landmark for contemporary art.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Punch, the orphaned monkey who found comfort in a stuffed toy, has died",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=BYtZWRJTDys",
+      "published": "2026-12-11T15:45:34+00:00",
+      "summary": "Officials at a Japanese zoo say Punch, the monkey who gained internet fame after his mother abandoned him at birth, has died after appearing to suffer from a parasitic infection.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "\"9 to 5,\" \"The Avengers,\" \"Blair Witch Project\" among the movies added to the National Film Registry",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=WcWvNcKyqXo",
+      "published": "2026-12-10T23:30:31+00:00",
+      "summary": "The Library of Congress announced another 25 films have been added to the National Film Registry. This year’s list has some heavy hitters, from 2012's “The Avengers” to the Eddie Murphy comedy “Coming to America” and Dolly Parton’s “9 to 5.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Former NPR host Diane Rehm advocates for what she calls medical aid in dying",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=AwjS-RggiAs",
+      "published": "2026-12-10T22:15:06+00:00",
+      "summary": "Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=YT5gjyD40E8",
+      "published": "2026-12-10T22:00:13+00:00",
+      "summary": "Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=a4gO1DV4lGE",
+      "published": "2026-12-10T17:40:40+00:00",
+      "summary": "A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Stephen A. Smith is spending more of his time these days talking politics",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=B1f3nTJKh6M",
+      "published": "2026-12-10T17:00:03+00:00",
+      "summary": "Stephen A. Smith is spending more of his time these days talking politics, a topic he says is outside his expertise.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD",
@@ -416,6 +537,28 @@
       "verdict": "Looks promising"
     },
     {
+      "title": "RIVER | Official Trailer 2",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=JaE-CLMeQS4",
+      "published": "2026-12-03T16:00:39+00:00",
+      "summary": "Into the water, one way or another.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Rainmaker S2 | Wake Up & Smell the Courtroom",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=MOSEsZSeom8",
+      "published": "2026-12-02T20:00:09+00:00",
+      "summary": "Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
       "title": "Jason Statham was locked in at ringside at #furyjoshua",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -467,7 +610,7 @@
       "published": "2026-12-12T01:59:59+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -478,7 +621,7 @@
       "published": "2026-12-12T01:22:02+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -489,7 +632,7 @@
       "published": "2026-12-12T01:15:42+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -500,7 +643,7 @@
       "published": "2026-12-12T00:40:47+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -703,8 +846,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 14,
-    "trailerCount": 27,
-    "sourceCount": 20
+    "youtubeCount": 25,
+    "trailerCount": 29,
+    "sourceCount": 23
   }
 }
