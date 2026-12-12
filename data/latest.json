@@ -1,20 +1,70 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-11T14:00:02.335766Z",
-  "generatedAtDisplay": "2026-12-11 09:00 AM EST",
+  "generatedAt": "2026-12-12T05:00:02.624896Z",
+  "generatedAtDisplay": "2026-12-12 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Education / pedagogy, Democracy / press freedom, AI / computing. The strongest items in this run are The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan, Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work, and The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are OpenAI says GPT-6.3 Astra now natively understands video and audio, NYC Charter Schools Receive Less Funding Than District Schools, and myQ revises terms of service after seeking “irrevocable” rights to users’ footage.",
   "mainItems": [
     {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "source": "MIT Technology Review",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "published": "2026-12-11T13:10:00+00:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "published": "2026-12-11T21:05:42+00:00",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
+    },
+    {
+      "title": "NYC Charter Schools Receive Less Funding Than District Schools",
+      "source": "The 74",
+      "category": "Democracy / press freedom",
+      "url": "https://www.the74million.org/article/nyc-charter-schools-receive-less-funding-than-district-schools/",
+      "published": "2026-12-11T19:30:00+00:00",
+      "summary": "New York City’s charter schools receive thousands of dollars less in public funding per student than their district-run counterparts, a gap that has widened substantially over the past decade, according to a report released Monday by the…",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "source": "Ars Technica",
+      "category": "Democracy / press freedom",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "published": "2026-12-11T18:41:06+00:00",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+      "published": "2026-12-11T18:27:20+00:00",
+      "summary": "Amplitude's 4X strategy game Humankind 2 will release into early access on March 16th, 2027, and the devs are celebrating with a new trailer, \"Mother Nature\".",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+      "published": "2026-12-11T17:09:40+00:00",
+      "summary": "I never really got into Armored Core VI: Fires of Rubicon , the mecha combat series' big comeback after spending a decade in the dust, while From gave focus to Dark Souls and Elden Ring .",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published": "2026-12-11T23:13:05+00:00",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
     },
     {
       "title": "Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work",
@@ -24,7 +74,7 @@
       "published": "2026-12-11T13:01:00+00:00",
       "summary": "Molly Legeza knew she should take college classes while she was a junior two years ago at Avon High School west of Cleveland, Ohio. They are free for all Ohio students, after all. But Legeza had no idea what classes were right for her.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books",
@@ -34,66 +84,26 @@
       "published": "2026-12-11T13:00:00+00:00",
       "summary": "The spheres are conjuncting! The spheres are conjuncting! The spheres of Witcher fandom and Lady Gaga fandom, which I imagine weren't totally separate prior to last night, have conjuncted in a manner which will solidly moor them to each…",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Opinion: Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
-      "source": "The 74",
-      "category": "Democracy / press freedom",
-      "url": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
-      "published": "2026-12-11T11:30:00+00:00",
-      "summary": "Can an AI app teach a child to read? After spending time at an expensive private school in Texas called Alpha School, my tentative answer is a qualified yes. I first wrote about Alpha for The 74 in January.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Trump administration turns to AI to screen civil rights complaints",
-      "source": "NPR Education",
-      "category": "Education / pedagogy",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
-      "published": "2026-12-11T10:00:00+00:00",
-      "summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
-    },
-    {
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "published": "2026-12-11T09:07:13+00:00",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain…",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/",
-      "published": "2026-12-10T19:30:00+00:00",
-      "summary": "Ivan Dubovyi, a 15-year-old Delaware high school freshman and a Ukrainian refugee, reached out to me by email after reading a story I wrote in October reporting that nearly 25% of students who qualify for eighth-grade algebra don’t take it.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
       "score": 9
     },
     {
-      "title": "TIME's Person of the Year Is a Piracy Kingpin",
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "published": "2026-12-11T22:58:14+00:00",
+      "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 8
+    },
+    {
+      "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
-      "published": "2026-12-10T18:56:49+00:00",
-      "summary": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
+      "url": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
+      "published": "2026-12-11T14:56:42+00:00",
+      "summary": "Apple's new AI features; the AI agents desperate for work; and why SlutWalk was canceled.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9
-    },
-    {
-      "title": "The Messy Geopolitics of the Jensen Huang Scandal",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/world/jensen-huang-china-nvidia/",
-      "published": "2026-12-11T10:00:00+00:00",
-      "summary": "James K. Galbraith As his second term winds down, Trump has a chance to make peace. But the fight over AI chip sales is interfering. The post The Messy Geopolitics of the Jensen Huang Scandal appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 8
     },
     {
@@ -107,34 +117,24 @@
       "score": 8
     },
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "source": "Ars Technica",
-      "category": "Security / computing",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "published": "2026-12-10T21:02:53+00:00",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
-      "score": 8
+      "title": "Joseph Rotblat Returns",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/joseph-rotblat-returns/",
+      "published": "2026-12-11T17:59:03+00:00",
+      "summary": "Steve Brodner Eisen-Cat in the Hat. The post Joseph Rotblat Returns appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 7
     },
     {
-      "title": "A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere",
+      "title": "Planeswalker, Netflix’s Magic: The Gathering Series, Is Coming in 2027",
       "source": "Reactor",
       "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/a-knight-of-the-seven-kingdoms-season-two-teaser/",
-      "published": "2026-12-10T17:30:13+00:00",
-      "summary": "Most of knighting is boring... The post A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere appeared first on Reactor .",
+      "url": "https://reactormag.com/planeswalker-netflix-magic-the-gathering-series-2027/",
+      "published": "2026-12-11T15:38:01+00:00",
+      "summary": "Showrunner Terry Matalas wants you to show your mom this show The post Planeswalker , Netflix’s Magic: The Gathering Series, Is Coming in 2027 appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 8
-    },
-    {
-      "title": "Australia's social media ban shows modest effects",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
-      "published": "2026-12-11T09:39:15+00:00",
-      "summary": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7
+      "score": 6
     }
   ],
   "youtube": [
@@ -150,23 +150,12 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "published": "2026-12-08T14:23:44+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Memory Safe Languages are NOT a Silver Bullet 🛡️❌ - Computerphile",
+      "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
       "source": "Computerphile",
       "category": "Science / computing",
       "url": "https://www.youtube.com/watch?v=-mv11Y4VGIU",
       "published": "2026-12-11T13:00:14+00:00",
-      "summary": "See why memory safety isn't enough in the full video. Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
+      "summary": "See why memory safety isn't enough in the full video. This Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌ Computerphile is supported by Jane Street.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 7,
       "verdict": "Probably worth watching"
@@ -179,127 +168,17 @@
       "published": "2026-12-10T19:59:25+00:00",
       "summary": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE).",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "'Obsession' Director Curry Barker Answers The Web’s Most Searched Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=q9B5MO-cqOo",
-      "published": "2026-12-10T17:00:13+00:00",
-      "summary": "_Obsession_ director Curry Barker visits WIRED to answer his most searched questions on Google.",
-      "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
     },
     {
-      "title": "How Alan Ritchson Fought a 7'2 400lbs Guy",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=CVCFjwL28Co",
-      "published": "2026-12-09T23:30:02+00:00",
-      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Alan Ritchson Answers The Internet’s Best Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=rKwH5GKkvkU",
-      "published": "2026-12-09T17:03:28+00:00",
-      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Sperm Whales & Blowholes",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=PU_n0CR3-es",
-      "published": "2026-12-09T00:00:02+00:00",
-      "summary": "Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Marine Biologist Answers Deep Sea Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=UinjqyICyZ0",
-      "published": "2026-12-08T17:02:02+00:00",
-      "summary": "Marine biologist David Gruber joins WIRED to answer the internet’s burning questions about the deep sea.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "\"9 to 5,\" \"The Avengers,\" \"Blair Witch Project\" among the movies added to the National Film Registry",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=WcWvNcKyqXo",
-      "published": "2026-12-10T23:30:31+00:00",
-      "summary": "The Library of Congress announced another 25 films have been added to the National Film Registry. This year’s list has some heavy hitters, from 2012's “The Avengers” to the Eddie Murphy comedy “Coming to America” and Dolly Parton’s “9 to 5.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Former NPR host Diane Rehm advocates for what she calls medical aid in dying",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=AwjS-RggiAs",
-      "published": "2026-12-10T22:15:06+00:00",
-      "summary": "Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=YT5gjyD40E8",
-      "published": "2026-12-10T22:00:13+00:00",
-      "summary": "Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=a4gO1DV4lGE",
-      "published": "2026-12-10T17:40:40+00:00",
-      "summary": "A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Stephen A. Smith is spending more of his time these days talking politics",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=B1f3nTJKh6M",
-      "published": "2026-12-10T17:00:03+00:00",
-      "summary": "Stephen A. Smith is spending more of his time these days talking politics, a topic he says is outside his expertise.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "McConnell speaks on the Senate floor for the first time since his months-long abscence",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=HNFjRgqOojk",
-      "published": "2026-12-10T16:15:31+00:00",
-      "summary": "Republican Sen. Mitch McConnell briefly addressed colleagues on the Senate floor Wednesday for the first time since he was hospitalized over the summer.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=YHkPmPCEf18",
+      "published": "2026-12-11T17:00:24+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
       "score": 7,
       "verdict": "Probably worth watching"
     },
@@ -322,8 +201,8 @@
       "published": "2026-12-10T17:00:34+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "The Making Of Grand Theft Auto 3: The Technical Director Interviewed!",
@@ -348,15 +227,15 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "New Halo Developer Studio Revealed - And Why The Challenge Ahead Is Huge",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=B60yNwbeAnk",
-      "published": "2026-12-08T17:00:32+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "The Graveyard of COVID-Era Studios Keeps Piling Up | Unpacked",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=czUUtGrFvaE",
+      "published": "2026-12-11T16:04:11+00:00",
+      "summary": "This video is brought to you by Willow’s Trail, a mystery adventure game played entirely through a desk, a computer, and a map. Wishlist now and try the free demo on Steam. https://store.steampowered.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "The Game Awards 2026 Watchalong w/ Second Wind",
@@ -366,8 +245,8 @@
       "published": "2026-12-11T04:36:55+00:00",
       "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Battling Walking Fishmen in Queen's Domain w/ Jack and Jess",
@@ -412,17 +291,6 @@
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8,
       "verdict": "Worth watching"
-    },
-    {
-      "title": "Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=GUS5QAk3ly8",
-      "published": "2026-12-08T21:27:04+00:00",
-      "summary": "This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7,
-      "verdict": "Probably worth watching"
     }
   ],
   "trailers": [
@@ -548,26 +416,114 @@
       "verdict": "Looks promising"
     },
     {
-      "title": "RIVER | Official Trailer 2",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=JaE-CLMeQS4",
-      "published": "2026-12-03T16:00:39+00:00",
-      "summary": "Into the water, one way or another.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "title": "Jason Statham was locked in at ringside at #furyjoshua",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=JKlZRJpwDgk",
+      "published": "2026-12-12T04:02:12+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "\"We came. We saw. We conquered.\" Victorious Anthony Joshua takes the mic after defeating Tyson Fury",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=uDa6KVG0OHk",
+      "published": "2026-12-12T03:31:51+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "ANTHONY JOSHUA DOES IT AGAIN 🥊",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=hjmDEXgCy7o",
+      "published": "2026-12-12T03:13:44+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "ANTHONY JOSHUA DEFEATS TYSON FURY VIA MAJORITY DECISION. He becomes a 3x Heavyweight Champion",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=DaEbEkIZ0uw",
+      "published": "2026-12-12T03:01:40+00:00",
+      "summary": "ANTHONY JOSHUA DEFEATS TYSON FURY VIA MAJORITY DECISION.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "HERE THEY COME! #FuryJoshua STARTS NOW! LIVE on Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=fpBSWiSw8c8",
+      "published": "2026-12-12T01:59:59+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "BAKOLE KNOCKS OUT WILDER 🫨 #FuryJoshua",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=UX4iKPB_wI8",
+      "published": "2026-12-12T01:22:02+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Wilder and Bakole enter the ring! #furyjoshua",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=ZvBs7xPb958",
+      "published": "2026-12-12T01:15:42+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Tyson Fury has no fear ahead of his fight against Anthony Joshua 😳 #furyjoshua",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=nX57ECHBRIM",
+      "published": "2026-12-12T00:40:47+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Step Into Narnia with Greta Gerwig | NARNIA: THE MAGICIAN’S NEPHEW | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=Vfk03FtM6hM",
+      "published": "2026-12-11T14:00:05+00:00",
+      "summary": "Greta Gerwig has been preparing her whole life to bring the origin story of Narnia to life. NARNIA: THE MAGICIAN’S NEPHEW is in cinemas on 11 February. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
     },
     {
-      "title": "The Rainmaker S2 | Wake Up & Smell the Courtroom",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=MOSEsZSeom8",
-      "published": "2026-12-02T20:00:09+00:00",
-      "summary": "Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
+      "title": "Step Into Narnia with Greta Gerwig | NARNIA: THE MAGICIAN’S NEPHEW | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=aIOT7rI1ogk",
+      "published": "2026-12-11T14:00:05+00:00",
+      "summary": "Greta Gerwig has been preparing her whole life to bring the origin story of Narnia to life. NARNIA: THE MAGICIAN’S NEPHEW is in theaters on February 12. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
     },
     {
       "title": "THE FINAL FACE-OFF. TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix",
@@ -603,116 +559,6 @@
       "verdict": "Looks promising"
     },
     {
-      "title": "Fight for ’84 | Official Teaser | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=iB5QV7QWHrM",
-      "published": "2026-12-10T13:00:00+00:00",
-      "summary": "After the US Olympic Boxing Team is tragically killed in a plane crash in 1980, a new coach is brought in to rebuild the team from scratch and lead them to victory at the ’84 Olympics, winning the most medals in Olympic boxing history.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Who will claim victory? TYSON FURY vs. ANTHONY JOSHUA Friday December 11, LIVE only on Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=HrU-l654bio",
-      "published": "2026-12-09T16:55:39+00:00",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Beyond Society | Official Trailer #2 | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=u-PxiKn-Woc",
-      "published": "2026-12-09T16:00:00+00:00",
-      "summary": "The story didn’t end when they were rescued, coming home was only the beginning of another story.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "HASAN VS RONNY | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=3Cr3102NSyI",
-      "published": "2026-12-09T14:30:00+00:00",
-      "summary": "Ex-Daily Show colleagues and arch nemeses Hasan Minhaj and Ronny Chieng finally destroy one another in a dual-headlining stand-up special. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Chasing Shadows | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=Ee-BNzBw77E",
-      "published": "2026-12-09T09:00:00+00:00",
-      "summary": "#ChasingShadows An intense chase between a con artist who operates hiding behind multiple fake identities, and a determined cop who is willing to bring him down at any cost.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The von Fersens | First Look | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=kYbfy6tL7kY",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Prepare to meet Sweden's most seductive siblings, Sophie (Alva Bratt) and Axel von Fersen (Christian Fandango) in the breathtaking period romance The von Fersens, coming in 2027 to Netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Dad’s House | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=WEFmvuKflno",
-      "published": "2026-12-08T18:30:00+00:00",
-      "summary": "In small-town suburban Australia, twelve year old child of divorce, Sean, spends every second weekend with his laidback, but well meaning dad, Ian.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Body at the Mansion | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=p2dpI0IVHnQ",
-      "published": "2026-12-08T18:00:00+00:00",
-      "summary": "In July 2011, Rebecca Zahau's body was found hanging from the balcony of a mansion in Coronado, California, with her hands and ankles bound and a mysterious message left at the scene.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Later Daters: Season 2 | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=r63W-zN3dg4",
-      "published": "2026-12-08T17:30:00+00:00",
-      "summary": "Five icons are ready to find love again — and this time, they’re bringing their famous friends and family along for the ride. In The Later Daters Season 2, celebrities Christie Brinkley, Margaret Cho, Vivica A.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Jon Rudnitsky: Special Boy | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=EDmmEab-xmk",
-      "published": "2026-12-08T16:30:00+00:00",
-      "summary": "When Jon Rudnitsky landed a spot on Saturday Night Live, he thought he’d made it. One season later, he was out of a job.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
       "title": "Fraggle Rock: A Holiday Gift — \"There's A Promise\" by Nicole Scherzinger | Lyric Video | Apple TV",
       "source": "Apple TV",
       "category": "TV / trailer",
@@ -743,17 +589,6 @@
       "summary": "Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Wanted Man — Official Trailer | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=70C764ig6I8",
-      "published": "2026-12-09T13:59:46+00:00",
-      "summary": "Starring Hugh Laurie, The Wanted Man follows crime boss Felix Carmichael as he plots his prison break to seek vengeance and restore his criminal empire. If he doesn’t escape, he’ll lose everything.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
       "verdict": "Looks promising"
     }
   ],
@@ -868,8 +703,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 26,
-    "trailerCount": 30,
-    "sourceCount": 25
+    "youtubeCount": 14,
+    "trailerCount": 27,
+    "sourceCount": 20
   }
 }
