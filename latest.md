@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-12T14:00:01.886311Z
+Generated: 2026-12-13T05:00:01.464289Z
 
-Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Hackers target state services like payroll and unemployment as AI exposes flaws, Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it "misleading", and Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare.
+Today's sweep leans toward Democracy / press freedom, AI / computing, Science / computing. The strongest items in this run are Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people "are kind of facing these problems right now", Researchers derailed AI cyberattacks with video games, and "It's an opportunity": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio.
 
 ## Briefing
 
@@ -33,41 +33,41 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Hackers target state services like payroll and unemployment as AI exposes flaws [10/10]
-**Source:** NPR Tech  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.
-
-Link: https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws
-
-### 2. Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it "misleading" [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was "misleading" players. Read more
-
-Link: https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic
-
-### 3. Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare [10/10]
+### 1. Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people "are kind of facing these problems right now" [10/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge.
+To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it.
 
-Link: https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare
+Link: https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now
 
-### 4. Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover [10/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
+### 2. Researchers derailed AI cyberattacks with video games [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.
+Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.
 
-Link: https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/
+Link: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+### 3. "It's an opportunity": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in.
+
+Link: https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio
+
+### 4. As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game.
+
+Link: https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more
 
 ### 5. When people with eating disorders turn to AI chatbots, 'sick choices' can happen [10/10]
 **Source:** NPR Health  
@@ -78,59 +78,59 @@ A growing number of people have called the National Alliance for Eating Disorder
 
 Link: https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude
 
-### 6. What we've been playing - "If there's not a big update coming to them after launch, that'll be a real bummer" [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.
-
-Link: https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch
-
-### 7. More Than 80% of Third Graders in Mississippi Pass State Reading Assessment [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-For another year, Mississippi third graders didn’t get much worse or much better at reading. About four out of five third graders ultimately passed the state reading assessment for the 2025-26 school year.
-
-Link: https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/
-
-### 8. The best microSD Express card for the Switch 2 is the cheapest one you can find [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games.
-
-Link: https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
-
-### 9. OpenAI says GPT-6.3 Astra now natively understands video and audio [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
-
-### 10. For nine days, millions of Americans have been locked out of their retirement accounts [8/10]
+### 6. Maryland declares state of emergency amid payroll and benefits cybersecurity concern [9/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.
+As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.
 
-Link: https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage
+Link: https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern
 
-### 11. My Father’s Dark Right Turn [7/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+### 7. All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .
+Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko.
 
-Link: https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/
+Link: https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made
+
+### 8. OpenAI’s new water and power numbers are missing the big picture [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.
+
+Link: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+
+### 9. Hackers target state services like payroll and unemployment as AI exposes flaws [9/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.
+
+Link: https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws
+
+### 10. Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover [9/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
+
+Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.
+
+Link: https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/
+
+### 11. Indiana Eliminates Childcare Voucher Waitlist [8/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+There are no more families on the waitlist for a childcare voucher in Indiana — a stunning reversal from the 41,000 children waitlisted for a voucher just seven months ago.
+
+Link: https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/
 
 ### 12. Women drivers love these autorickshaws. So does Prince William's Earthshot Prize [7/10]
 **Source:** NPR Health  
@@ -141,14 +141,14 @@ The makers of this electric rickshaw were one of the 2026 Earthshot Prize winner
 
 Link: https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
 
-### 13. Planeswalker, Netflix’s Magic: The Gathering Series, Is Coming in 2027 [6/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+### 13. My Father’s Dark Right Turn [6/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Showrunner Terry Matalas wants you to show your mom this show The post Planeswalker , Netflix’s Magic: The Gathering Series, Is Coming in 2027 appeared first on Reactor .
+Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .
 
-Link: https://reactormag.com/planeswalker-netflix-magic-the-gathering-series-2027/
+Link: https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/
 
 ## YouTube
 
@@ -160,6 +160,15 @@ Link: https://reactormag.com/planeswalker-netflix-magic-the-gathering-series-202
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.
 
 Link: https://www.youtube.com/watch?v=BsfkD3cw1fU
+
+### SQL Injection... but for the WHOLE Server? - Computerphile [6/10]
+**Creator:** Computerphile  
+**Verdict:** Summary is enough  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+See how this RCE works in the full video. Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=4PvhuZ7l758
 
 ### How to sneak 'Illegal' characters into Windows - Computerphile [7/10]
 **Creator:** Computerphile  
@@ -197,23 +206,14 @@ _Obsession_ director Curry Barker visits WIRED to answer his most searched quest
 
 Link: https://www.youtube.com/watch?v=q9B5MO-cqOo
 
-### How Alan Ritchson Fought a 7'2 400lbs Guy [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.
-
-Link: https://www.youtube.com/watch?v=CVCFjwL28Co
-
-### Alan Ritchson Answers The Internet’s Best Questions [8/10]
-**Creator:** WIRED  
+### Startups race to build small nuclear reactors to power AI data centers [8/10]
+**Creator:** NPR  
 **Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.
+Startups are racing to produce small nuclear reactors for AI data centers in what’s a new approach to generating nuclear power. At Aalo Atomics in Austin, Texas, a welder assembles a container for nuclear fuel rods.
 
-Link: https://www.youtube.com/watch?v=rKwH5GKkvkU
+Link: https://www.youtube.com/watch?v=jdCh-_8AMIQ
 
 ### The Guggenheim Abu Dhabi museum has opened its doors to the public [6/10]
 **Creator:** NPR  
@@ -269,18 +269,27 @@ A dress famously worn by Britain’s Princess Diana to a party hours after the t
 
 Link: https://www.youtube.com/watch?v=a4gO1DV4lGE
 
-### Stephen A. Smith is spending more of his time these days talking politics [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Stephen A. Smith is spending more of his time these days talking politics, a topic he says is outside his expertise.
-
-Link: https://www.youtube.com/watch?v=B1f3nTJKh6M
-
-### Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD [7/10]
+### What If Rockstar Moved To Unreal Engine For GTA 7? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=SLLAnZN-wCM
+
+### Five Years Since The Matrix Awakens UE5 Demo - Have Games Caught Up With Its Visuals? [8/10]
+**Creator:** Digital Foundry  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=ARgiMilKZ20
+
+### Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -304,24 +313,6 @@ Link: https://www.youtube.com/watch?v=q9lcRFBJARI
 ► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
 
 Link: https://www.youtube.com/watch?v=Ub2IbuMPppY
-
-### The Making Of Grand Theft Auto 3: The Technical Director Interviewed! [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.
-
-Link: https://www.youtube.com/watch?v=QZ_l2CW6lfk
-
-### Nvidia Next-Gen "Rubin" RTX 6000 - First Plausible Leak Assessed [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=G2LS3vYsTjI
 
 ### The Graveyard of COVID-Era Studios Keeps Piling Up | Unpacked [8/10]
 **Creator:** Second Wind  
@@ -358,24 +349,6 @@ Link: https://www.youtube.com/watch?v=BPHFCaW5ENU
 In this episode of Second Screen, Marty takes a look at Silksong's Sea of Sorrow expansion, and wonders whether he's the only one who gets this kind of DLC anxiety.
 
 Link: https://www.youtube.com/watch?v=96oUhegGkt4
-
-### Yahtzee Tries... Waltz & Jam and Pool of Madness [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
-
-Link: https://www.youtube.com/watch?v=f13BLzNkKIA
-
-### The Legend of Zelda: Ocarina of Time Remake | Fully Ramblomatic [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
-
-Link: https://www.youtube.com/watch?v=A7AAC-464VU
 
 ## Entertainment Recommendations
 
@@ -523,7 +496,7 @@ Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usane
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
 
-### Jason Statham was locked in at ringside at #furyjoshua [10/10]
+### Jason Statham was locked in at ringside at #furyjoshua [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -532,7 +505,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=JKlZRJpwDgk
 
-### "We came. We saw. We conquered." Victorious Anthony Joshua takes the mic after defeating Tyson Fury [10/10]
+### "We came. We saw. We conquered." Victorious Anthony Joshua takes the mic after defeating Tyson Fury [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -541,7 +514,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=uDa6KVG0OHk
 
-### ANTHONY JOSHUA DOES IT AGAIN 🥊 [10/10]
+### ANTHONY JOSHUA DOES IT AGAIN 🥊 [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -550,7 +523,7 @@ About Netflix: Netflix is one of the world’s leading entertainment services of
 
 Link: https://www.youtube.com/watch?v=hjmDEXgCy7o
 
-### ANTHONY JOSHUA DEFEATS TYSON FURY VIA MAJORITY DECISION. He becomes a 3x Heavyweight Champion [10/10]
+### ANTHONY JOSHUA DEFEATS TYSON FURY VIA MAJORITY DECISION. He becomes a 3x Heavyweight Champion [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -657,12 +630,3 @@ Link: https://www.youtube.com/watch?v=eErpOoD3jnI
 A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.
 
 Link: https://www.youtube.com/watch?v=og7VtYH-_b4
-
-### Neuromancer — Vitals | Official Teaser | Apple TV [10/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.
-
-Link: https://www.youtube.com/watch?v=jH0_d4i72WQ

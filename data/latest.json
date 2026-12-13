@@ -1,49 +1,49 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-12T14:00:01.886311Z",
-  "generatedAtDisplay": "2026-12-12 09:00 AM EST",
+  "generatedAt": "2026-12-13T05:00:01.464289Z",
+  "generatedAtDisplay": "2026-12-13 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, AI / computing. The strongest items in this run are Hackers target state services like payroll and unemployment as AI exposes flaws, Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\", and Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Science / computing. The strongest items in this run are Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\", Researchers derailed AI cyberattacks with video games, and \"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio.",
   "mainItems": [
     {
-      "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
-      "source": "NPR Tech",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
-      "published": "2026-12-12T12:40:39+00:00",
-      "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-      "published": "2026-12-12T12:35:50+00:00",
-      "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+      "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
       "source": "Rock Paper Shotgun",
       "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
-      "published": "2026-12-12T12:00:20+00:00",
-      "summary": "As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge.",
+      "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
+      "published": "2026-12-12T21:50:40+00:00",
+      "summary": "To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
-      "published": "2026-12-12T12:00:00+00:00",
-      "summary": "Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T19:13:34+00:00",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+      "published": "2026-12-12T18:00:30+00:00",
+      "summary": "I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+      "published": "2026-12-12T17:11:00+00:00",
+      "summary": "With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
@@ -57,64 +57,64 @@
       "score": 10
     },
     {
-      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "More Than 80% of Third Graders in Mississippi Pass State Reading Assessment",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/",
-      "published": "2026-12-12T11:30:00+00:00",
-      "summary": "For another year, Mississippi third graders didn’t get much worse or much better at reading. About four out of five third graders ultimately passed the state reading assessment for the 2025-26 school year.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "published": "2026-12-11T21:31:25+00:00",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "published": "2026-12-11T21:05:42+00:00",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
       "source": "NPR Tech",
       "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-      "published": "2026-12-11T22:58:14+00:00",
-      "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+      "published": "2026-12-12T22:33:44+00:00",
+      "summary": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8
+      "score": 9
     },
     {
-      "title": "My Father’s Dark Right Turn",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/",
-      "published": "2026-12-12T10:30:00+00:00",
-      "summary": "Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 7
+      "title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+      "published": "2026-12-12T19:09:40+00:00",
+      "summary": "Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T17:24:57+00:00",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+      "published": "2026-12-12T12:40:39+00:00",
+      "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
+    },
+    {
+      "title": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
+      "published": "2026-12-12T12:00:00+00:00",
+      "summary": "Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9
+    },
+    {
+      "title": "Indiana Eliminates Childcare Voucher Waitlist",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/",
+      "published": "2026-12-12T17:30:00+00:00",
+      "summary": "There are no more families on the waitlist for a childcare voucher in Indiana — a stunning reversal from the 41,000 children waitlisted for a voucher just seven months ago.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 8
     },
     {
       "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
@@ -127,13 +127,13 @@
       "score": 7
     },
     {
-      "title": "Planeswalker, Netflix’s Magic: The Gathering Series, Is Coming in 2027",
-      "source": "Reactor",
-      "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/planeswalker-netflix-magic-the-gathering-series-2027/",
-      "published": "2026-12-11T15:38:01+00:00",
-      "summary": "Showrunner Terry Matalas wants you to show your mom this show The post Planeswalker , Netflix’s Magic: The Gathering Series, Is Coming in 2027 appeared first on Reactor .",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "title": "My Father’s Dark Right Turn",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/",
+      "published": "2026-12-12T10:30:00+00:00",
+      "summary": "Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 6
     }
   ],
@@ -148,6 +148,17 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
+    },
+    {
+      "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=4PvhuZ7l758",
+      "published": "2026-12-12T14:00:20+00:00",
+      "summary": "See how this RCE works in the full video. Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
@@ -194,23 +205,12 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "How Alan Ritchson Fought a 7'2 400lbs Guy",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=CVCFjwL28Co",
-      "published": "2026-12-09T23:30:02+00:00",
-      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Alan Ritchson Answers The Internet’s Best Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=rKwH5GKkvkU",
-      "published": "2026-12-09T17:03:28+00:00",
-      "summary": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet.",
+      "title": "Startups race to build small nuclear reactors to power AI data centers",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=jdCh-_8AMIQ",
+      "published": "2026-12-12T18:00:27+00:00",
+      "summary": "Startups are racing to produce small nuclear reactors for AI data centers in what’s a new approach to generating nuclear power. At Aalo Atomics in Austin, Texas, a welder assembles a container for nuclear fuel rods.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
@@ -282,15 +282,26 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Stephen A. Smith is spending more of his time these days talking politics",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=B1f3nTJKh6M",
-      "published": "2026-12-10T17:00:03+00:00",
-      "summary": "Stephen A. Smith is spending more of his time these days talking politics, a topic he says is outside his expertise.",
-      "whyItMatters": "Relevant to your current interest graph.",
+      "title": "What If Rockstar Moved To Unreal Engine For GTA 7?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=SLLAnZN-wCM",
+      "published": "2026-12-12T17:00:10+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
       "score": 7,
       "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Five Years Since The Matrix Awakens UE5 Demo - Have Games Caught Up With Its Visuals?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=ARgiMilKZ20",
+      "published": "2026-12-12T16:00:21+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD",
@@ -300,8 +311,8 @@
       "published": "2026-12-11T17:00:24+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Is GTA The Generation's Greatest Game - And Can Expensive Next-Gen Consoles Justify A Sequel?",
@@ -324,28 +335,6 @@
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
       "score": 6,
       "verdict": "Summary is enough"
-    },
-    {
-      "title": "The Making Of Grand Theft Auto 3: The Technical Director Interviewed!",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=QZ_l2CW6lfk",
-      "published": "2026-12-09T18:00:29+00:00",
-      "summary": "► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Nvidia Next-Gen \"Rubin\" RTX 6000 - First Plausible Leak Assessed",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=G2LS3vYsTjI",
-      "published": "2026-12-09T17:00:39+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
     },
     {
       "title": "The Graveyard of COVID-Era Studios Keeps Piling Up | Unpacked",
@@ -390,28 +379,6 @@
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 6,
       "verdict": "Summary is enough"
-    },
-    {
-      "title": "Yahtzee Tries... Waltz & Jam and Pool of Madness",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=f13BLzNkKIA",
-      "published": "2026-12-09T23:10:43+00:00",
-      "summary": "This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time Remake | Fully Ramblomatic",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=A7AAC-464VU",
-      "published": "2026-12-09T17:00:27+00:00",
-      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
     }
   ],
   "trailers": [
@@ -566,7 +533,7 @@
       "published": "2026-12-12T04:02:12+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -577,7 +544,7 @@
       "published": "2026-12-12T03:31:51+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -588,7 +555,7 @@
       "published": "2026-12-12T03:13:44+00:00",
       "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -599,7 +566,7 @@
       "published": "2026-12-12T03:01:40+00:00",
       "summary": "ANTHONY JOSHUA DEFEATS TYSON FURY VIA MAJORITY DECISION.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -722,17 +689,6 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 10,
       "verdict": "Looks promising"
-    },
-    {
-      "title": "Neuromancer — Vitals | Official Teaser | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=jH0_d4i72WQ",
-      "published": "2026-12-09T14:59:46+00:00",
-      "summary": "Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
     }
   ],
   "recommendations": {
@@ -846,8 +802,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 25,
-    "trailerCount": 29,
-    "sourceCount": 23
+    "youtubeCount": 22,
+    "trailerCount": 28,
+    "sourceCount": 21
   }
 }
