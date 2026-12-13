@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-13T05:00:01.464289Z
+Generated: 2026-12-13T14:00:02.091421Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Science / computing. The strongest items in this run are Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people "are kind of facing these problems right now", Researchers derailed AI cyberattacks with video games, and "It's an opportunity": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio.
+Today's sweep leans toward Games / criticism, AI / computing, Democracy / press freedom. The strongest items in this run are Virginia Education Board Weighs Four-Year Plan for Career and Technical Education, The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal, and Researchers derailed AI cyberattacks with video games.
 
 ## Briefing
 
@@ -33,16 +33,25 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people "are kind of facing these problems right now" [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 1. Virginia Education Board Weighs Four-Year Plan for Career and Technical Education [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it.
+Virginia could move from a series of one-year extensions to a four-year plan for career and technical education as the state looks to better match what students learn with the skills employers need.
 
-Link: https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now
+Link: https://www.the74million.org/article/virginia-education-board-weighs-four-year-plan-for-career-and-technical-education/
 
-### 2. Researchers derailed AI cyberattacks with video games [10/10]
+### 2. The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more
+
+Link: https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga
+
+### 3. Researchers derailed AI cyberattacks with video games [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -51,43 +60,25 @@ Security firm Tracebit demonstrated that, in some cases, video games could distr
 
 Link: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
 
-### 3. "It's an opportunity": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio [10/10]
+### 4. There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Advent Calendar Station to take us on a…
+
+Link: https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards
+
+### 5. Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people "are kind of facing these problems right now" [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in.
+To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it.
 
-Link: https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio
+Link: https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now
 
-### 4. As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game.
-
-Link: https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more
-
-### 5. When people with eating disorders turn to AI chatbots, 'sick choices' can happen [10/10]
-**Source:** NPR Health  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.
-
-Link: https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude
-
-### 6. Maryland declares state of emergency amid payroll and benefits cybersecurity concern [9/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.
-
-Link: https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern
-
-### 7. All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made [9/10]
+### 6. All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made [9/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -95,6 +86,15 @@ Link: https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-em
 Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko.
 
 Link: https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made
+
+### 7. "It's an opportunity": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in.
+
+Link: https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio
 
 ### 8. OpenAI’s new water and power numbers are missing the big picture [9/10]
 **Source:** The Verge  
@@ -105,61 +105,52 @@ OpenAI is measuring its environmental impact in sesame seeds and seconds of TV w
 
 Link: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 
-### 9. Hackers target state services like payroll and unemployment as AI exposes flaws [9/10]
-**Source:** NPR Tech  
+### 9. As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more [9/10]
+**Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.
+With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game.
 
-Link: https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws
+Link: https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more
 
-### 10. Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover [9/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
+### 10. Eve Online data breach exposes players' character names and, for some, "the name of the person behind them" [8/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.
+Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who play them. Read more
 
-Link: https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/
+Link: https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names
 
-### 11. Indiana Eliminates Childcare Voucher Waitlist [8/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+### 11. AI agents are inventing their own languages. Should humans worry? [8/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-There are no more families on the waitlist for a childcare voucher in Indiana — a stunning reversal from the 41,000 children waitlisted for a voucher just seven months ago.
+A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about "neuralese."
 
-Link: https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/
+Link: https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry
 
-### 12. Women drivers love these autorickshaws. So does Prince William's Earthshot Prize [7/10]
+### 12. El Niños can trigger disease outbreaks. Can surveillance get ahead of it? [8/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+As "Super El Niño” breaks records, an early-warning model can help detect disease.
+
+Link: https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/
+
+### 13. A nun accused a bishop of rape, questioned her faith -- and then found it anew [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
 
-The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.
+A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.
 
-Link: https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
-
-### 13. My Father’s Dark Right Turn [6/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Jenna Mahale After my parents’ divorce, my father moved back to India. He was radicalized online through a system of internationally convergent propaganda. The post My Father’s Dark Right Turn appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/my-fathers-dark-right-turn-modi-trump/
+Link: https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
 
 ## YouTube
-
-### NVIDIA's AI Just Made Game Physics Insanely Fast [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.
-
-Link: https://www.youtube.com/watch?v=BsfkD3cw1fU
 
 ### SQL Injection... but for the WHOLE Server? - Computerphile [6/10]
 **Creator:** Computerphile  
@@ -206,9 +197,9 @@ _Obsession_ director Curry Barker visits WIRED to answer his most searched quest
 
 Link: https://www.youtube.com/watch?v=q9B5MO-cqOo
 
-### Startups race to build small nuclear reactors to power AI data centers [8/10]
+### Startups race to build small nuclear reactors to power AI data centers [7/10]
 **Creator:** NPR  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Startups are racing to produce small nuclear reactors for AI data centers in what’s a new approach to generating nuclear power. At Aalo Atomics in Austin, Texas, a welder assembles a container for nuclear fuel rods.
