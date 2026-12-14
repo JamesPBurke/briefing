@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-13T14:00:02.091421Z
+Generated: 2026-12-14T05:00:01.639217Z
 
-Today's sweep leans toward Games / criticism, AI / computing, Democracy / press freedom. The strongest items in this run are Virginia Education Board Weighs Four-Year Plan for Career and Technical Education, The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal, and Researchers derailed AI cyberattacks with video games.
+Today's sweep leans toward AI / computing, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Justice made more music for GTA VI than the rest of their albums combined, ‘Oscar of Teaching’: NE Educator Surprised by National Award and $25,000 Prize, and Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too.
 
 ## Briefing
 
@@ -33,7 +33,34 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Virginia Education Board Weighs Four-Year Plan for Career and Technical Education [10/10]
+### 1. Justice made more music for GTA VI than the rest of their albums combined [9/10]
+**Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.
+
+Link: https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview
+
+### 2. ‘Oscar of Teaching’: NE Educator Surprised by National Award and $25,000 Prize [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+RALSTON, Neb. — For a moment, students at Meadows Elementary School fell silent — a feat itself for roughly 350 kids who initially thought they were assembled for an exemplary attendance award.
+
+Link: https://www.the74million.org/article/oscar-of-teaching-ne-educator-surprised-by-national-award-and-25000-prize/
+
+### 3. Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too [9/10]
+**Source:** Eurogamer  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Roger Craig Smith, who has just been confirmed as Batman in Injustice 3 , will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more
+
+Link: https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3
+
+### 4. Virginia Education Board Weighs Four-Year Plan for Career and Technical Education [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -42,7 +69,7 @@ Virginia could move from a series of one-year extensions to a four-year plan for
 
 Link: https://www.the74million.org/article/virginia-education-board-weighs-four-year-plan-for-career-and-technical-education/
 
-### 2. The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal [10/10]
+### 5. The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -51,70 +78,52 @@ The Witcher 4 has passed 1 million wishlists in less than 24 hours following the
 
 Link: https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga
 
-### 3. Researchers derailed AI cyberattacks with video games [10/10]
+### 6. My favorite albums of 2026 [8/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.
+Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+Link: https://www.theverge.com/entertainment/1055235/best-albums-of-2026
 
-### 4. There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Advent Calendar Station to take us on a…
-
-Link: https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards
-
-### 5. Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people "are kind of facing these problems right now" [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it.
-
-Link: https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now
-
-### 6. All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko.
-
-Link: https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made
-
-### 7. "It's an opportunity": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in.
-
-Link: https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio
-
-### 8. OpenAI’s new water and power numbers are missing the big picture [9/10]
+### 7. Why I’m returning the hottest cameras of the year [8/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.
+Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital.
 
-Link: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+Link: https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins
 
-### 9. As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more [9/10]
-**Source:** Rock Paper Shotgun  
+### 8. Boox’s Picco takes the tiny e-reader crown [8/10]
+**Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game.
+Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper.
 
-Link: https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more
+Link: https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
 
-### 10. Eve Online data breach exposes players' character names and, for some, "the name of the person behind them" [8/10]
+### 9. Dune vs. Avengers is a fight for the soul of blockbuster movies [8/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster.
+
+Link: https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend
+
+### 10. Sega wants players to vote on what franchise to bring back in 2027 [8/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.
+
+Link: https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
+
+### 11. Eve Online data breach exposes players' character names and, for some, "the name of the person behind them" [8/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -123,7 +132,7 @@ Eve Online developer Fenris Creations has confirmed a data breach that exposed p
 
 Link: https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names
 
-### 11. AI agents are inventing their own languages. Should humans worry? [8/10]
+### 12. AI agents are inventing their own languages. Should humans worry? [8/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -132,16 +141,7 @@ A tech executive says AI agents are communicating in a language humans can't und
 
 Link: https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry
 
-### 12. El Niños can trigger disease outbreaks. Can surveillance get ahead of it? [8/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-As "Super El Niño” breaks records, an early-warning model can help detect disease.
-
-Link: https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/
-
-### 13. A nun accused a bishop of rape, questioned her faith -- and then found it anew [8/10]
+### 13. A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me' [7/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
@@ -151,6 +151,15 @@ A court found the bishop innocent. Her order shunned her. The nun stands by her 
 Link: https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
 
 ## YouTube
+
+### Why 'Low Privilege' Access is still Dangerous - Computerphile [6/10]
+**Creator:** Computerphile  
+**Verdict:** Summary is enough  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=aFuxCaSKZKo
 
 ### SQL Injection... but for the WHOLE Server? - Computerphile [6/10]
 **Creator:** Computerphile  
@@ -170,15 +179,6 @@ See why memory safety isn't enough in the full video. This Short was originally,
 
 Link: https://www.youtube.com/watch?v=-mv11Y4VGIU
 
-### Microsoft's ASP.net vulnerability: NemesIIS - Computerphile [8/10]
-**Creator:** Computerphile  
-**Verdict:** Worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE).
-
-Link: https://www.youtube.com/watch?v=Id6T3Bv5BKc
-
 ### Professor Fact Checks Ancient Rome Slop [7/10]
 **Creator:** WIRED  
 **Verdict:** Probably worth watching  
@@ -188,14 +188,23 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=Jw0S_FzPZn8
 
-### 'Obsession' Director Curry Barker Answers The Web’s Most Searched Questions [7/10]
-**Creator:** WIRED  
+### Poll: Most parents support candidates who want to expand access to childcare [9/10]
+**Creator:** NPR  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+A new poll shows the vast majority of parents in the U.S.
+
+Link: https://www.youtube.com/watch?v=BuVSFw_xUdo
+
+### Diane Rehm steps away from radio, and into advocacy for physician-assisted death [7/10]
+**Creator:** NPR  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-_Obsession_ director Curry Barker visits WIRED to answer his most searched questions on Google.
+After more than four decades as a journalist, Diane Rehm stepped away from radio, and into advocacy for physician-assisted death.
 
-Link: https://www.youtube.com/watch?v=q9B5MO-cqOo
+Link: https://www.youtube.com/watch?v=i-nwzUlfO50
 
 ### Startups race to build small nuclear reactors to power AI data centers [7/10]
 **Creator:** NPR  
@@ -224,45 +233,36 @@ Officials at a Japanese zoo say Punch, the monkey who gained internet fame after
 
 Link: https://www.youtube.com/watch?v=BYtZWRJTDys
 
-### "9 to 5," "The Avengers," "Blair Witch Project" among the movies added to the National Film Registry [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-The Library of Congress announced another 25 films have been added to the National Film Registry. This year’s list has some heavy hitters, from 2012's “The Avengers” to the Eddie Murphy comedy “Coming to America” and Dolly Parton’s “9 to 5.
-
-Link: https://www.youtube.com/watch?v=WcWvNcKyqXo
-
-### Former NPR host Diane Rehm advocates for what she calls medical aid in dying [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Diane Rehm spent more than 40 years on NPR’s airwaves. She then moved into advocacy for what she calls medical aid in dying. In November 2026, doctors let Rehm know she has terminal cancer, and estimated she has one year to live.
-
-Link: https://www.youtube.com/watch?v=AwjS-RggiAs
-
-### Diane Rehm is planning a peaceful death, after a terminal cancer diagnosis [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Longtime public radio host Diane Rehm announced recently that doctors told her she has one year to live after a terminal cancer diagnosis.
-
-Link: https://www.youtube.com/watch?v=YT5gjyD40E8
-
-### Princess Diana’s ‘revenge dress’ sells for record-breaking $7.2M [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-A dress famously worn by Britain’s Princess Diana to a party hours after the then-Prince Charles revealed he’d been unfaithful to her, has sold for a record $5.8 million at auction in New York — or $7.
-
-Link: https://www.youtube.com/watch?v=a4gO1DV4lGE
-
-### What If Rockstar Moved To Unreal Engine For GTA 7? [7/10]
+### DF Retro's 12 Days of Phoenix #1: Power Volleyball [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
+
+Link: https://www.youtube.com/watch?v=sWoQvhuBtuA
+
+### The Making Of Grand Theft Auto Vice City: The Technical Director Interviewed! [8/10]
+**Creator:** Digital Foundry  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.
+
+Link: https://www.youtube.com/watch?v=P2rg3VJbZcE
+
+### Virtua Fighter 2 on Sega Saturn Was A Game Changer - 30 Year Anniversary! [7/10]
+**Creator:** Digital Foundry  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=Cyn9Fmr4D7k
+
+### What If Rockstar Moved To Unreal Engine For GTA 7? [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -287,23 +287,23 @@ Link: https://www.youtube.com/watch?v=ARgiMilKZ20
 
 Link: https://www.youtube.com/watch?v=YHkPmPCEf18
 
-### Is GTA The Generation's Greatest Game - And Can Expensive Next-Gen Consoles Justify A Sequel? [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
 
-Link: https://www.youtube.com/watch?v=q9lcRFBJARI
+Link: https://www.youtube.com/watch?v=xUFxWk7Zv7c
 
-### Xbox's Enhanced Performance Compiler And New Dev Kit Strategy Announced [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+### SCRAPSCRAP, Cranked, Waltz and Jam, and Pool of Madness | Yahtzee Tries [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
 
-Link: https://www.youtube.com/watch?v=Ub2IbuMPppY
+Link: https://www.youtube.com/watch?v=fiKyzlnHx8Y
 
 ### The Graveyard of COVID-Era Studios Keeps Piling Up | Unpacked [8/10]
 **Creator:** Second Wind  
@@ -313,33 +313,6 @@ Link: https://www.youtube.com/watch?v=Ub2IbuMPppY
 This video is brought to you by Willow’s Trail, a mystery adventure game played entirely through a desk, a computer, and a map. Wishlist now and try the free demo on Steam. https://store.steampowered.
 
 Link: https://www.youtube.com/watch?v=czUUtGrFvaE
-
-### The Game Awards 2026 Watchalong w/ Second Wind [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Hark the Ghoul, a first-person dungeon crawler set in an amber-crazed city full of secrets, shortcuts, and adversaries.
-
-Link: https://www.youtube.com/watch?v=1II5vehJ3bc
-
-### Battling Walking Fishmen in Queen's Domain w/ Jack and Jess [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Jack and Jess are going to show off some Queen's Domain. https://store.steampowered.com/app/1799840/Queens_Domain/ If you dig watching us check out indies, considering supporting us over at Patreon -- https://www.patreon.
-
-Link: https://www.youtube.com/watch?v=BPHFCaW5ENU
-
-### Silksong’s Sea of Sorrow Expansion Gives Me DLC Anxiety | Second Screen [6/10]
-**Creator:** Second Wind  
-**Verdict:** Summary is enough  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-In this episode of Second Screen, Marty takes a look at Silksong's Sea of Sorrow expansion, and wonders whether he's the only one who gets this kind of DLC anxiety.
-
-Link: https://www.youtube.com/watch?v=96oUhegGkt4
 
 ## Entertainment Recommendations
 
@@ -370,7 +343,7 @@ Link: https://www.youtube.com/watch?v=96oUhegGkt4
 
 ## Trailers / Previews
 
-### Violent Night 2 | Going Green During the Holidays [9/10]
+### Violent Night 2 | Going Green During the Holidays [8/10]
 **Source:** Universal Pictures  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
