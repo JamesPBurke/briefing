@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-14T05:00:01.639217Z
+Generated: 2026-12-14T14:00:01.362961Z
 
-Today's sweep leans toward AI / computing, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Justice made more music for GTA VI than the rest of their albums combined, ‘Oscar of Teaching’: NE Educator Surprised by National Award and $25,000 Prize, and Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too.
+Today's sweep leans toward Games / criticism, AI / computing, Democracy / press freedom. The strongest items in this run are This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train, Are we going to get Nioh 4? "Nothing has been decided yet", says Team Ninja, but the studio would "like to create a Nioh with a fresh perspective", and Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence.
 
 ## Briefing
 
@@ -33,124 +33,142 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Justice made more music for GTA VI than the rest of their albums combined [9/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 1. This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.
+You may well know that The Maw has far more than our measly five senses.
 
-Link: https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview
+Link: https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train
 
-### 2. ‘Oscar of Teaching’: NE Educator Surprised by National Award and $25,000 Prize [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-RALSTON, Neb. — For a moment, students at Meadows Elementary School fell silent — a feat itself for roughly 350 kids who initially thought they were assembled for an exemplary attendance award.
-
-Link: https://www.the74million.org/article/oscar-of-teaching-ne-educator-surprised-by-national-award-and-25000-prize/
-
-### 3. Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too [9/10]
-**Source:** Eurogamer  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Roger Craig Smith, who has just been confirmed as Batman in Injustice 3 , will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more
-
-Link: https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3
-
-### 4. Virginia Education Board Weighs Four-Year Plan for Career and Technical Education [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Virginia could move from a series of one-year extensions to a four-year plan for career and technical education as the state looks to better match what students learn with the skills employers need.
-
-Link: https://www.the74million.org/article/virginia-education-board-weighs-four-year-plan-for-career-and-technical-education/
-
-### 5. The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal [9/10]
+### 2. Are we going to get Nioh 4? "Nothing has been decided yet", says Team Ninja, but the studio would "like to create a Nioh with a fresh perspective" [10/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more
+I am a big fan of the Nioh games.
 
-Link: https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga
+Link: https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja
 
-### 6. My favorite albums of 2026 [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).
-
-Link: https://www.theverge.com/entertainment/1055235/best-albums-of-2026
-
-### 7. Why I’m returning the hottest cameras of the year [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital.
-
-Link: https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins
-
-### 8. Boox’s Picco takes the tiny e-reader crown [8/10]
-**Source:** The Verge  
+### 3. Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence [10/10]
+**Source:** Eurogamer  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper.
+Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more
 
-Link: https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
+Link: https://www.eurogamer.net/marathon-cryo-archive-pve-expedition
 
-### 9. Dune vs. Avengers is a fight for the soul of blockbuster movies [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 4. Racial Segregation Has Worsened in 20 States Over 30+ Years [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster.
+Millions of Black, Native American and Latino children across the United States disproportionately attend segregated schools — often receiving an inferior education than white students and children in more integrated schools.
 
-Link: https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend
+Link: https://www.the74million.org/article/racial-segregation-has-worsened-in-20-states-over-30-years/
 
-### 10. Sega wants players to vote on what franchise to bring back in 2027 [8/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.
-
-Link: https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027
-
-### 11. Eve Online data breach exposes players' character names and, for some, "the name of the person behind them" [8/10]
+### 5. Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says [10/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who play them. Read more
+Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more
 
-Link: https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names
+Link: https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet
 
-### 12. AI agents are inventing their own languages. Should humans worry? [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 6. Escape from Tarkov still unplayable as sudden maintenance "extended indefinitely" [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about "neuralese."
+Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable.
 
-Link: https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry
+Link: https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely
 
-### 13. A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me' [7/10]
+### 7. Xbox lifts bans triggered by profane GTA VI achievement [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI.
+
+Link: https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban
+
+### 8. The Download: AI clones of doctors and not-quite-breakthroughs [9/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
+
+Link: https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
+
+### 9. AI vultures devour remains of bankrupt companies and feast on employee data [9/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.
+
+Link: https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/
+
+### 10. Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it [9/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom.
+
+Link: https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback
+
+### 11. The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy [7/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Anatol Lieven We need a big and bold debate. The post The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy appeared first on The Nation .
+
+Link: https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/
+
+### 12. Meat grown from animal cells is showing up on menus. What is it? [7/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
 
-A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.
+Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.
 
-Link: https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
+Link: https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells
+
+### 13. Director of National Employment Law Project discusses hacking in several states [7/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+NPR's Michel Martin speaks with Michele Evermore of the National Employment Law Project about cyberattacks that disrupted unemployment, payroll and health insurance exchanges in several states.
+
+Link: https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states
 
 ## YouTube
+
+### DeepMind's AI Is Doing What I Always Hoped AI Would Do [9/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.
+
+Link: https://www.youtube.com/watch?v=pcAHBLaR3jY
+
+### Memory Safe Languages are NOT a Silver Bullet - Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+
+Link: https://www.youtube.com/watch?v=5zKxTSua1Ag
 
 ### Why 'Low Privilege' Access is still Dangerous - Computerphile [6/10]
 **Creator:** Computerphile  
@@ -170,15 +188,6 @@ See how this RCE works in the full video. Computerphile is supported by Jane Str
 
 Link: https://www.youtube.com/watch?v=4PvhuZ7l758
 
-### How to sneak 'Illegal' characters into Windows - Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-See why memory safety isn't enough in the full video. This Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌ Computerphile is supported by Jane Street.
-
-Link: https://www.youtube.com/watch?v=-mv11Y4VGIU
-
 ### Professor Fact Checks Ancient Rome Slop [7/10]
 **Creator:** WIRED  
 **Verdict:** Probably worth watching  
@@ -188,9 +197,9 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=Jw0S_FzPZn8
 
-### Poll: Most parents support candidates who want to expand access to childcare [9/10]
+### Poll: Most parents support candidates who want to expand access to childcare [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 A new poll shows the vast majority of parents in the U.S.
@@ -287,18 +296,27 @@ Link: https://www.youtube.com/watch?v=ARgiMilKZ20
 
 Link: https://www.youtube.com/watch?v=YHkPmPCEf18
 
-### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [9/10]
+### The First Games We Ever Played | Windbreaker Podcast [10/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
+
+Link: https://www.youtube.com/watch?v=LzER8GniINw
+
+### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
 
 Link: https://www.youtube.com/watch?v=xUFxWk7Zv7c
 
-### SCRAPSCRAP, Cranked, Waltz and Jam, and Pool of Madness | Yahtzee Tries [9/10]
+### SCRAPSCRAP, Cranked, Waltz and Jam, and Pool of Madness | Yahtzee Tries [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
@@ -433,6 +451,15 @@ In James Gray’s deeply felt and intense drama, two brothers become entangled i
 
 Link: https://www.youtube.com/watch?v=dUxQ3ltEEwU
 
+### Split Rock | Official Trailer Feat. Clark Backo | Shudder [9/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
+
+Link: https://www.youtube.com/watch?v=aCwVku1-LLg
+
 ### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
 **Source:** Shudder  
 **Verdict:** Looks promising  
@@ -459,6 +486,15 @@ Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
 Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+
+### Faceless | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Gabriele used to be an undercover agent. Today, he lives on the streets, nameless and homeless, watching his daughter Laura, the only connection he has left, from afar.
+
+Link: https://www.youtube.com/watch?v=EC2ybL2YwFE
 
 ### Jason Statham was locked in at ringside at #furyjoshua [9/10]
 **Source:** Netflix  
@@ -567,15 +603,6 @@ Link: https://www.youtube.com/watch?v=DqvqTHf-OvE
 About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
 
 Link: https://www.youtube.com/watch?v=gxbJrIkIccE
-
-### Gabriel Iglesias: Lone Star Fluffy | Official Trailer | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Everything’s Fluffier in Texas! Gabriel “Fluffy” Iglesias’ 10th standup special, Lone Star Fluffy, premieres globally on Netflix on Dec 24.
-
-Link: https://www.youtube.com/watch?v=JrpxiPmiE9w
 
 ### Fraggle Rock: A Holiday Gift — "There's A Promise" by Nicole Scherzinger | Lyric Video | Apple TV [9/10]
 **Source:** Apple TV  
