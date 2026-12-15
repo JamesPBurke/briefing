@@ -1,129 +1,129 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-14T14:00:01.362961Z",
-  "generatedAtDisplay": "2026-12-14 09:00 AM EST",
+  "generatedAt": "2026-12-15T05:00:01.684719Z",
+  "generatedAtDisplay": "2026-12-15 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Games / criticism, AI / computing, Democracy / press freedom. The strongest items in this run are This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train, Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\", and Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence.",
+  "summary": "Today's sweep leans toward Games / criticism, Democracy / press freedom, AI / computing. The strongest items in this run are OpenAI claims ChatGPT will use your computer faster than you can with Skydive, Texas’ Outgoing Education Commissioner Defends a Decade of Controversial Policies, and Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop.",
   "mainItems": [
     {
-      "title": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
-      "published": "2026-12-14T13:14:00+00:00",
-      "summary": "You may well know that The Maw has far more than our measly five senses.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "published": "2026-12-14T19:34:24+00:00",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
-      "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-      "published": "2026-12-14T13:06:30+00:00",
-      "summary": "I am a big fan of the Nioh games.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-      "source": "Eurogamer",
-      "category": "Democracy / press freedom",
-      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-      "published": "2026-12-14T12:11:00+00:00",
-      "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Racial Segregation Has Worsened in 20 States Over 30+ Years",
+      "title": "Texas’ Outgoing Education Commissioner Defends a Decade of Controversial Policies",
       "source": "The 74",
       "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/racial-segregation-has-worsened-in-20-states-over-30-years/",
-      "published": "2026-12-14T11:30:00+00:00",
-      "summary": "Millions of Black, Native American and Latino children across the United States disproportionately attend segregated schools — often receiving an inferior education than white students and children in more integrated schools.",
+      "url": "https://www.the74million.org/article/texas-outgoing-education-commissioner-defends-a-decade-of-controversial-policies/",
+      "published": "2026-12-14T19:30:00+00:00",
+      "summary": "In a hotel conference room in Washington, D.C., Texas Education Commissioner Mike Morath made the case for preserving his legacy.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 10
     },
     {
-      "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+      "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
       "source": "Eurogamer",
       "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-      "published": "2026-12-14T10:11:50+00:00",
-      "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more",
+      "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "published": "2026-12-14T18:31:00+00:00",
+      "summary": "Nintendo is seemingly taking steps to block the low-effort, low-quality shovelware and copycat games that have plagued the Switch and Switch 2 eShop for years now. Read more",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 10
     },
     {
-      "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
-      "published": "2026-12-14T09:15:40+00:00",
-      "summary": "Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
+      "published": "2026-12-14T17:45:30+00:00",
+      "summary": "Now that I think about it, CD Projekt Red arguably missed a trick the other day by not declaring that Lady Gaga was playing the Hoff in The Witcher 4 and refusing to elaborate before skipping off stage. 'What?' the crowd would have said.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "published": "2026-12-14T13:19:42+00:00",
-      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "title": "‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras",
+      "source": "404 Media",
+      "category": "Democracy / press freedom",
+      "url": "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
+      "published": "2026-12-14T22:06:31+00:00",
+      "summary": "Police tell Flock they are allowed to search the license plate system \"BECAUSE I SAID SO.\"",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 9
     },
     {
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "source": "MIT Technology Review",
-      "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "published": "2026-12-14T13:10:00+00:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
+      "published": "2026-12-14T19:34:00+00:00",
+      "summary": "In an age where sequels can sometimes take an entire console generation to come out, Spyro: A Realm Beyond is taking flight after a relatively brief two-year development cycle - and that's without the use of AI.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+      "published": "2026-12-14T21:28:01+00:00",
+      "summary": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Of Space, Time, and Love: As You Wake, Break the Shell by Becky Chambers",
+      "source": "Reactor",
+      "category": "Sci-fi / horror",
+      "url": "https://reactormag.com/book-review-as-you-wake-break-the-shell-by-becky-chambers/",
+      "published": "2026-12-14T20:00:00+00:00",
+      "summary": "Vanessa Armstrong reviews the first installment in a brand new duology by Becky Chambers. The post Of Space, Time, and Love: As You Wake, Break the Shell by Becky Chambers appeared first on Reactor .",
+      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "score": 8
+    },
+    {
+      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
       "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "published": "2026-12-14T12:00:59+00:00",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
+      "category": "Security / computing",
+      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "published": "2026-12-14T17:55:56+00:00",
+      "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
+      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
+      "score": 8
     },
     {
-      "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-      "published": "2026-12-14T11:38:50+00:00",
-      "summary": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
+      "title": "Best flour for cookies: How to choose: All-purpose flour vs. bread flour vs. cake flour ... and more.",
+      "source": "King Arthur Baking",
+      "category": "Bread / food craft",
+      "url": "https://www.kingarthurbaking.com/blog/2026/12/14/best-flour-for-cookies",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "If you’re diving headfirst into cookie baking season, you’ve probably been overwhelmed by all the different recipes out in the world. But there are also a lot of flours you can use to make those cookies.",
+      "whyItMatters": "Lower-stakes, but high fit for the maker/craft side of your brain.",
+      "score": 8
     },
     {
-      "title": "The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/world/emocratic-party-military-spending-foreign-policy/",
-      "published": "2026-12-14T10:00:00+00:00",
-      "summary": "Anatol Lieven We need a big and bold debate. The post The Urgency of Crafting a Progressive Post-“Blob” Foreign Policy appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 7
-    },
-    {
-      "title": "Meat grown from animal cells is showing up on menus. What is it?",
+      "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
       "source": "NPR Health",
       "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-      "published": "2026-12-14T10:00:00+00:00",
-      "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+      "published": "2026-12-14T14:33:06+00:00",
+      "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
       "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "The Milwaukee Mosque Shooting Spurs a Right-Wing Hate Fest",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/society/milwaukee-mosque-shooting-kaiden-fitterer/",
+      "published": "2026-12-14T13:22:47+00:00",
+      "summary": "Pedro Gonzalez The reaction from the right shows how the specter of an Islamophobic race war has moved into mainstream discourse. The post The Milwaukee Mosque Shooting Spurs a Right-Wing Hate Fest appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 7
     },
     {
@@ -137,306 +137,8 @@
       "score": 7
     }
   ],
-  "youtube": [
-    {
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "published": "2026-12-14T08:23:10+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Memory Safe Languages are NOT a Silver Bullet - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=5zKxTSua1Ag",
-      "published": "2026-12-14T11:30:11+00:00",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=aFuxCaSKZKo",
-      "published": "2026-12-13T14:00:01+00:00",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=4PvhuZ7l758",
-      "published": "2026-12-12T14:00:20+00:00",
-      "summary": "See how this RCE works in the full video. Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Professor Fact Checks Ancient Rome Slop",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=Jw0S_FzPZn8",
-      "published": "2026-12-11T17:00:14+00:00",
-      "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Professor of Roman History Lauren D. Ginsberg as we fact check the internet, Ancient Rome edition.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Poll: Most parents support candidates who want to expand access to childcare",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=BuVSFw_xUdo",
-      "published": "2026-12-13T18:00:23+00:00",
-      "summary": "A new poll shows the vast majority of parents in the U.S.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Diane Rehm steps away from radio, and into advocacy for physician-assisted death",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=i-nwzUlfO50",
-      "published": "2026-12-13T14:30:12+00:00",
-      "summary": "After more than four decades as a journalist, Diane Rehm stepped away from radio, and into advocacy for physician-assisted death.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Startups race to build small nuclear reactors to power AI data centers",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=jdCh-_8AMIQ",
-      "published": "2026-12-12T18:00:27+00:00",
-      "summary": "Startups are racing to produce small nuclear reactors for AI data centers in what’s a new approach to generating nuclear power. At Aalo Atomics in Austin, Texas, a welder assembles a container for nuclear fuel rods.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The Guggenheim Abu Dhabi museum has opened its doors to the public",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=9Tze4UCuqF4",
-      "published": "2026-12-11T19:45:36+00:00",
-      "summary": "The Guggenheim Abu Dhabi museum has opened its doors to the public, revealing a dazzling investment by the UAE in architectural design that establishes a new global landmark for contemporary art.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Punch, the orphaned monkey who found comfort in a stuffed toy, has died",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=BYtZWRJTDys",
-      "published": "2026-12-11T15:45:34+00:00",
-      "summary": "Officials at a Japanese zoo say Punch, the monkey who gained internet fame after his mother abandoned him at birth, has died after appearing to suffer from a parasitic infection.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #1: Power Volleyball",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=sWoQvhuBtuA",
-      "published": "2026-12-13T18:00:03+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The Making Of Grand Theft Auto Vice City: The Technical Director Interviewed!",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=P2rg3VJbZcE",
-      "published": "2026-12-13T17:00:00+00:00",
-      "summary": "► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Virtua Fighter 2 on Sega Saturn Was A Game Changer - 30 Year Anniversary!",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=Cyn9Fmr4D7k",
-      "published": "2026-12-13T16:00:21+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "What If Rockstar Moved To Unreal Engine For GTA 7?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=SLLAnZN-wCM",
-      "published": "2026-12-12T17:00:10+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Five Years Since The Matrix Awakens UE5 Demo - Have Games Caught Up With Its Visuals?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=ARgiMilKZ20",
-      "published": "2026-12-12T16:00:21+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Intel Nova Lake CPU Leaks - This Looks Like A Serious Challenge To AMD",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=YHkPmPCEf18",
-      "published": "2026-12-11T17:00:24+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "The First Games We Ever Played | Windbreaker Podcast",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=LzER8GniINw",
-      "published": "2026-12-14T13:03:00+00:00",
-      "summary": "This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=xUFxWk7Zv7c",
-      "published": "2026-12-13T20:45:31+00:00",
-      "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "SCRAPSCRAP, Cranked, Waltz and Jam, and Pool of Madness | Yahtzee Tries",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=fiKyzlnHx8Y",
-      "published": "2026-12-13T19:00:11+00:00",
-      "summary": "This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "The Graveyard of COVID-Era Studios Keeps Piling Up | Unpacked",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=czUUtGrFvaE",
-      "published": "2026-12-11T16:04:11+00:00",
-      "summary": "This video is brought to you by Willow’s Trail, a mystery adventure game played entirely through a desk, a computer, and a map. Wishlist now and try the free demo on Steam. https://store.steampowered.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    }
-  ],
+  "youtube": [],
   "trailers": [
-    {
-      "title": "Violent Night 2 | Going Green During the Holidays",
-      "source": "Universal Pictures",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=pi_HBgNAChM",
-      "published": "2026-12-10T18:00:09+00:00",
-      "summary": "The stars of #ViolentNight2 share some simple ways to make the holiday season a little easier on us all and on the planet we share. #GreenerLight If you’re nice, you get presents from the Big Guy. If you’re naughty, you get justice.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "River | A Look Inside",
-      "source": "Universal Pictures",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=IEIR_iCTw7I",
-      "published": "2026-12-10T17:00:03+00:00",
-      "summary": "RIVER will haunt you forever. Experience it only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=O6OTJ5cvVgU",
-      "published": "2026-12-07T08:01:23+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
-      "published": "2026-12-07T08:01:15+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=XfoUcZpzOFg",
-      "published": "2026-12-07T08:01:12+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Location Found",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
-      "published": "2026-12-04T21:06:50+00:00",
-      "summary": "Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "JUMANJI: OPEN WORLD - One Last Adventure",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=5BH9EGBpx9c",
-      "published": "2026-11-25T20:02:07+00:00",
-      "summary": "The band is back together for one last adventure. The final countdown begins. #Jumanji: Open World - exclusively in theatres Christmas Day. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
     {
       "title": "The Land of Nod | Official Teaser HD | A24",
       "source": "A24",
@@ -460,61 +162,6 @@
       "verdict": "Looks promising"
     },
     {
-      "title": "Paper Tiger - Final Trailer - Now Playing In Theaters",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
-      "published": "2026-11-24T19:31:46+00:00",
-      "summary": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
-      "published": "2026-12-14T13:47:12+00:00",
-      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
-      "published": "2026-12-10T18:48:53+00:00",
-      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "RIVER | Official Trailer 2",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=JaE-CLMeQS4",
-      "published": "2026-12-03T16:00:39+00:00",
-      "summary": "Into the water, one way or another.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Rainmaker S2 | Wake Up & Smell the Courtroom",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=MOSEsZSeom8",
-      "published": "2026-12-02T20:00:09+00:00",
-      "summary": "Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
-    },
-    {
       "title": "Faceless | Official Trailer | Netflix",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -522,7 +169,7 @@
       "published": "2026-12-14T11:00:00+00:00",
       "summary": "Gabriele used to be an undercover agent. Today, he lives on the streets, nameless and homeless, watching his daughter Laura, the only connection he has left, from afar.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -656,28 +303,6 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
-    },
-    {
-      "title": "Fraggle Rock: A Holiday Gift — \"There's A Promise\" by Nicole Scherzinger | Lyric Video | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=eErpOoD3jnI",
-      "published": "2026-12-10T23:59:49+00:00",
-      "summary": "A little holiday magic, courtesy of Nicole Scherzinger. Sing along with Nicole Scherzinger to “There's a Promise” from Fraggle Rock: Joy To The Rock. Fraggle Rock: A Holidy Gift — Now Streaming #FraggleRock #Trailer #AppleTV",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "A Miniature Winter Village Inspired by Widow’s Bay, Severance & More | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=og7VtYH-_b4",
-      "published": "2026-12-10T19:49:29+00:00",
-      "summary": "A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
     }
   ],
   "recommendations": {
@@ -791,8 +416,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 20,
-    "trailerCount": 29,
-    "sourceCount": 23
+    "youtubeCount": 0,
+    "trailerCount": 15,
+    "sourceCount": 13
   }
 }
