@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-16T05:00:02.514847Z
+Generated: 2026-12-16T14:00:01.480417Z
 
-Today's sweep leans toward AI / computing, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Gemini’s computer use is now free on Mac, The New York Times reaches AI licensing deal with Google, and How Missouri Is Spending $74 Million to Change the Way Children Learn to Read.
+Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Opinion: The Blue Wave Election That Left the Teachers Unions Behind, ChatGPT’s Skydive is a wild vision of the AI computer future, and States sue AI giants to halt ‘ultrahazardous’ AI development.
 
 ## Briefing
 
@@ -33,16 +33,88 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Gemini’s computer use is now free on Mac [10/10]
+### 1. Opinion: The Blue Wave Election That Left the Teachers Unions Behind [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+There’s no doubt about it: Democrats had a banner night in November. They turned Texas blue and scored impressive victories from Maine to Mississippi.
+
+Link: https://www.the74million.org/article/the-blue-wave-election-that-left-the-teachers-unions-behind/
+
+### 2. ChatGPT’s Skydive is a wild vision of the AI computer future [10/10]
 **Source:** The Verge  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on
+
+### 3. States sue AI giants to halt ‘ultrahazardous’ AI development [10/10]
+**Source:** The Verge  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity
+
+### 4. States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks [10/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.
+
+Link: https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic
+
+### 5. Making data security an advantage in the AI era [10/10]
+**Source:** MIT Technology Review  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.
+From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
+Link: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
 
-### 2. The New York Times reaches AI licensing deal with Google [10/10]
+### 6. Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+I played Crusader Kings 3 's merchant-themed Silk & Silver expansion prior to release for some impressions . I had a nice time doing so, as I did with previous Pope-themed DLC By God Alone .
+
+Link: https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust
+
+### 7. Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to "elevate it even more" [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release .
+
+Link: https://www.eurogamer.net/witcher-4-zayin-celebrity-characters
+
+### 8. Power Rangers fighting game specialists nWay are closing down after 15 years, and all their multiplayer projects are going down with them [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+As announced on LinkedIn by studio CEO Steve Kuroki, San Fancisco-based dev house nWay is "closing its doors.
+
+Link: https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them
+
+### 9. "No live service": After years of hubristic decisions, Splitgate's devs will be keeping their next game small [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Ah, Splitgate .
+
+Link: https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small
+
+### 10. The New York Times reaches AI licensing deal with Google [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -51,106 +123,43 @@ The New York Times has struck an AI content licensing deal with Google, the publ
 
 Link: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
 
-### 3. How Missouri Is Spending $74 Million to Change the Way Children Learn to Read [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Missouri is investing nearly $74 million to change how children learn to read. The state is training thousands of teachers and expanding a classroom coaching model already in use in Phelps County schools.
-
-Link: https://www.the74million.org/article/how-missouri-is-spending-74-million-to-change-the-way-children-learn-to-read/
-
-### 4. Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-There's been a lot of change at Ubisoft over the past year, mainly negative, given all of the layoffs they've been doing and that AI-focused studio they set up.
-
-Link: https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia
-
-### 5. Google announces Lyria 4 music AI with more "creative control" [10/10]
-**Source:** Ars Technica  
+### 11. Modernizing enterprise infrastructure for AI [9/10]
+**Source:** MIT Technology Review  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-The DeepMind team believes Lyria 4 can be an element of your creative expression.
+For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.
 
-Link: https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/
+Link: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
 
-### 6. Opinion: With New Democratic Majorities, a New Chance to Defend Public Education [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Democrats will enter the 120th Congress in January with historic majorities in the House of Representatives and the Senate, offering them a new opportunity to challenge the Trump administration’s efforts to dismantle the U.S.
-
-Link: https://www.the74million.org/article/with-new-democratic-majorities-a-new-chance-to-defend-public-education/
-
-### 7. Sky blue is the future of LG’s RGB LED TVs [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue.
-
-Link: https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027
-
-### 8. FDA approves unproven blood test for multiple cancers; experts wary [9/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-The $800 test raises concerns about scary false positives and dangerous false negatives.
-
-Link: https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/
-
-### 9. Craft the visage of your victim's friend by stealing bits of bystanders' faces in SKINFACE, a horror-thriller hitman game that's due out next month [9/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Imagine you have no face. This may honestly be a fairly simple task if you've never once looked in a mirror or had a photo taken of yourself, but imagine it all the same. Now imagine you're a hitman (you still don't have a face).
-
-Link: https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month
-
-### 10. Ohio District Tackles Evictions to Keep Students Housed and in School [9/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Stacy Worley was persistent. It took the Dayton Public Schools official at least four attempts to finally reach a mother who was facing eviction.
-
-Link: https://www.the74million.org/article/ohio-district-tackles-evictions-to-keep-students-housed-and-in-school/
-
-### 11. Magic and Trauma at a Winter Fae Lodge: The Winter Folk by Jen Julian [8/10]
+### 12. Karōshi Trailer: Corporate Cyberpunk Corruption… With Samurai [8/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-Vanessa Armstrong reviews a haunting Appalachian gothic horror novel about a human woman working at a Fae lodge. The post Magic and Trauma at a Winter Fae Lodge: The Winter Folk by Jen Julian appeared first on Reactor .
+The movie is produced by John Wick director, Chad Stahelski The post Karōshi Trailer: Corporate Cyberpunk Corruption… With Samurai appeared first on Reactor .
 
-Link: https://reactormag.com/book-review-the-winter-folk-by-jen-julian/
+Link: https://reactormag.com/karoshi-trailer-corporate-cyberpunk-samurai/
 
-### 12. Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.
-
-Link: https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny
-
-### 13. The Next Front in Trump’s War on Minnesota Is Here [7/10]
+### 13. The Cold Wars of Paul Robeson and Jackie Robinson [7/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Joan Walsh The defiant state lost citizens to Operation Metro Surge, and now Trump wants to take away FEMA funds. The post The Next Front in Trump’s War on Minnesota Is Here appeared first on The Nation .
+Mychal Denzel Smith A new book examines their intersecting lives in the 1950s. The post The Cold Wars of Paul Robeson and Jackie Robinson appeared first on The Nation .
 
-Link: https://www.thenation.com/article/politics/minnesota-fema-trump/
+Link: https://www.thenation.com/article/society/jackie-robinson-paul-robeson-cold-war/
 
 ## YouTube
+
+### DeepSeek’s New AI: This Is Where It Gets Insane [8/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.
+
+Link: https://www.youtube.com/watch?v=WsdgTvE8N4A
 
 ### OpenAI’s GPT 6.3 Astra Is Getting Harder To Control [8/10]
 **Creator:** Two Minute Papers  
@@ -179,45 +188,36 @@ main video: https://youtu.be/Id6T3Bv5BKc Computerphile is supported by Jane Stre
 
 Link: https://www.youtube.com/watch?v=5zKxTSua1Ag
 
-### Why 'Low Privilege' Access is still Dangerous - Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-main video: https://youtu.be/Id6T3Bv5BKc Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
-
-Link: https://www.youtube.com/watch?v=aFuxCaSKZKo
-
-### Toilet Paper Math [8/10]
+### Toilet Paper Math [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
 
 Link: https://www.youtube.com/watch?v=MyjsdK2kvD0
 
-### Mathematician Answers Math Questions [8/10]
+### Mathematician Answers Math Questions [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
 
 Link: https://www.youtube.com/watch?v=JJMVmlauiqU
 
-### Here are some of NPR’s favorite books of the year on Books We Love [7/10]
+### Here are some of NPR’s favorite books of the year on Books We Love [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 What do animals and humans owe each other? That’s the central question of Ray Nayler’s “Palaces of the Crow,” one of Andrew Limbong’s favorite books of the year.
 
 Link: https://www.youtube.com/watch?v=c9Lr9Qrk91c
 
-### Trump signs a trade deal with Vietnam days after Hanoi OKs plans for new Trump Tower [7/10]
+### Trump signs a trade deal with Vietnam days after Hanoi OKs plans for new Trump Tower [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 President Trump signed a trade deal with Vietnam on Monday, days after the country approved a new Trump Tower project in Hanoi.
@@ -269,18 +269,9 @@ Link: https://www.youtube.com/watch?v=i-nwzUlfO50
 
 Link: https://www.youtube.com/watch?v=VHPMWXcyBYI
 
-### The Game Awards: The Winners + How WE Voted! [8/10]
+### Which Games Got The Best PS5 Pro Upgrades In 2026? [8/10]
 **Creator:** Digital Foundry  
 **Verdict:** Worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=6rl8_9Os0vI
-
-### Which Games Got The Best PS5 Pro Upgrades In 2026? [9/10]
-**Creator:** Digital Foundry  
-**Verdict:** Watch it  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -332,9 +323,18 @@ Link: https://www.youtube.com/watch?v=sWoQvhuBtuA
 
 Link: https://www.youtube.com/watch?v=P2rg3VJbZcE
 
-### We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess [7/10]
-**Creator:** Second Wind  
+### Virtua Fighter 2 on Sega Saturn Was A Game Changer - 30 Year Anniversary! [7/10]
+**Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=Cyn9Fmr4D7k
+
+### We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess [6/10]
+**Creator:** Second Wind  
+**Verdict:** Summary is enough  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.
@@ -523,7 +523,25 @@ Check in for another season of terror. Hell Motel returns for Season 2. MURDER A
 
 Link: https://www.youtube.com/watch?v=7xbfPnly2Js
 
-### Greta Gerwig’s Handcrafted Artistic Approach | NARNIA: THE MAGICIAN’S NEPHEW | Only in Theaters [10/10]
+### RIVER | Official Trailer 2 [9/10]
+**Source:** Blumhouse  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Into the water, one way or another.
+
+Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
+
+### The Rainmaker S2 | Wake Up & Smell the Courtroom [7/10]
+**Source:** Blumhouse  
+**Verdict:** Worth a glance  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
+
+Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+
+### Greta Gerwig’s Handcrafted Artistic Approach | NARNIA: THE MAGICIAN’S NEPHEW | Only in Theaters [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -639,3 +657,12 @@ Link: https://www.youtube.com/watch?v=EC2ybL2YwFE
 About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
 
 Link: https://www.youtube.com/watch?v=JKlZRJpwDgk
+
+### A closer look at the little things. Inside the making of the #AppleTV Miniature Winter Village. [10/10]
+**Source:** Apple TV  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.
+
+Link: https://www.youtube.com/watch?v=3Ne68yxFe7U
