@@ -1,11 +1,51 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-17T05:00:02.976636Z",
-  "generatedAtDisplay": "2026-12-17 12:00 AM EST",
+  "generatedAt": "2026-12-17T14:00:02.188089Z",
+  "generatedAtDisplay": "2026-12-17 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / privacy, Science / computing. The strongest items in this run are Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal, Google says it will let schools turn off its AI features following a $1B settlement, and Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search.",
+  "summary": "Today's sweep leans toward Games / criticism, Democracy / press freedom, AI / open models. The strongest items in this run are GTA 6's Lucia Caminos shows us there is no one way to be Latina, Science Corp. is making a \"living\" brain implant, and Open models had a moment this year: Here's what you need to know about them..",
   "mainItems": [
+    {
+      "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+      "published": "2026-12-17T13:29:40+00:00",
+      "summary": "Lucia Caminos is the grand star of Grand Theft Auto 6 . Even when I'm not playing as her, she can't escape Jason Duval's – and, by proxy, my own – thoughts.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "source": "Ars Technica",
+      "category": "Democracy / press freedom",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "published": "2026-12-17T13:00:01+00:00",
+      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "source": "Ars Technica",
+      "category": "AI / open models",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "published": "2026-12-17T12:00:05+00:00",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "whyItMatters": "Relevant to local models, open tooling, and hands-on experimentation.",
+      "score": 10
+    },
+    {
+      "title": "Harvard’s Graduate Students Strike Again",
+      "source": "The Nation",
+      "category": "CS education / AI policy",
+      "url": "https://www.thenation.com/article/activism/harvards-graduate-students-strike-hgsu-claire-valdez/",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "Mira Nalbandian The union plans to hold out until they see meaningful progress on their demands. The post Harvard’s Graduate Students Strike Again appeared first on The Nation .",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
     {
       "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
       "source": "NPR Tech",
@@ -17,6 +57,16 @@
       "score": 10
     },
     {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "published": "2026-12-17T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
       "title": "Google says it will let schools turn off its AI features following a $1B settlement",
       "source": "NPR Tech",
       "category": "Science / computing",
@@ -24,56 +74,6 @@
       "published": "2026-12-16T22:01:42+00:00",
       "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 10
-    },
-    {
-      "title": "Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search",
-      "source": "The 74",
-      "category": "Democracy / press freedom",
-      "url": "https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/",
-      "published": "2026-12-16T21:18:45+00:00",
-      "summary": "Google will pay a record $1 billion to settle charges lodged by the Federal Trade Commission that it turned on its AI-powered search services by default without clearly notifying parents — despite promises that parents could control their…",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "published": "2026-12-16T20:13:54+00:00",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Toxic Mold, Leaking Roofs: California Voters Reject Funding for School Repairs",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/toxic-mold-leaking-roofs-california-voters-reject-funding-for-school-repairs/",
-      "published": "2026-12-16T19:30:00+00:00",
-      "summary": "In August, the temperature in Visalia, California, routinely tops 100 degrees, so the school district tests air conditioning before students arrive. This year one unit at Redwood High didn’t work, but it wasn’t an easy fix.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
-      "published": "2026-12-16T19:00:00+00:00",
-      "summary": "I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-      "published": "2026-12-16T18:56:30+00:00",
-      "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
@@ -85,6 +85,16 @@
       "summary": "Four district leaders, from Colorado, Connecticut, Missouri and Ohio, have been named finalists for National Superintendent of the Year.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
       "score": 9
+    },
+    {
+      "title": "Trump’s Big Blustery Baku Gambit",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/archive/trumps-big-blustery-baku-gambit/",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "Pietro A. Shakarian, Akiva Eldar Why the con man from Queens is courting the “Kwait on the Caspian.” The post Trump’s Big Blustery Baku Gambit appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
     },
     {
       "title": "Should you bake your cookies in English muffin rings? : For a thick, chewy center and crispy edges, try this unexpected cookie technique.",
@@ -107,6 +117,16 @@
       "score": 8
     },
     {
+      "title": "U.S. life expectancy hits another all-time high",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+      "published": "2026-12-17T09:24:27+00:00",
+      "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7
+    },
+    {
       "title": "Tis the Season To Be Scary: E. Nesbit’s “The Shadow”",
       "source": "Reactor",
       "category": "Sci-fi / horror",
@@ -115,26 +135,6 @@
       "summary": "An enigmatic tale of holiday horror to close out the year... The post Tis the Season To Be Scary: E. Nesbit’s “The Shadow” appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
       "score": 7
-    },
-    {
-      "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-      "published": "2026-12-16T16:32:04+00:00",
-      "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Europe on a Slippery Slope",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/europe-on-a-slippery-slope/",
-      "published": "2026-12-16T13:30:10+00:00",
-      "summary": "Anne Derenne The resurgence of far-right extremism threatens to bring Europe dangerously close to its darkest past. The post Europe on a Slippery Slope appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 6
     }
   ],
   "youtube": [
@@ -146,8 +146,8 @@
       "published": "2026-12-16T10:26:22+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
@@ -161,15 +161,15 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "published": "2026-12-14T08:23:10+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "title": "The \"Heisen-bug\" Mystery - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=n5QVWukzzMM",
+      "published": "2026-12-17T13:00:19+00:00",
+      "summary": "Heisenbug is where debugging a piece of code affects the running of that code. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile",
@@ -183,15 +183,301 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "Memory Safe Languages are NOT a Silver Bullet - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=5zKxTSua1Ag",
-      "published": "2026-12-14T11:30:11+00:00",
-      "summary": "main video: https://youtu.be/Id6T3Bv5BKc Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "title": "Why Can't You Divide by Zero?",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=bUxzHxiAvdI",
+      "published": "2026-12-17T13:20:02+00:00",
+      "summary": "Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Zero Survival Instincts, Just Vibes 🐼",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=jOmkPGdO2iY",
+      "published": "2026-12-17T02:45:02+00:00",
+      "summary": "Founder and Executive director of the Edelman Fossil Park of Rowan University Paleontologist Dr. Kenneth Lacovara joins WIRED to answer the internet's questions about the phenomenon of extinction.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Solving For 𝒙... Hoping The Answer Is U",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=n5p7Q0TyoG4",
+      "published": "2026-12-17T00:15:03+00:00",
+      "summary": "Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Toilet Paper Math",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=MyjsdK2kvD0",
+      "published": "2026-12-15T22:15:03+00:00",
+      "summary": "Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Mathematician Answers Math Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=JJMVmlauiqU",
+      "published": "2026-12-15T17:00:05+00:00",
+      "summary": "Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Beloved Jerusalem bread officially recognized by UNESCO",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=ldF5FrJQfsw",
+      "published": "2026-12-16T21:45:42+00:00",
+      "summary": "Ka’ak, like the French baguette, is now on UNESCO’s list of intangible cultural heritage. Reporters: Nuha Musleh/NPR, Daniel Estrin/NPR Producer: Keren Carrión/NPR",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "A NASA astronaut ran a marathon this month while aboard the International Space Station",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=Cj5i5cU0Dsk",
+      "published": "2026-12-16T20:30:22+00:00",
+      "summary": "NASA astronaut Anil Menon ran a marathon this month – while circling the earth aboard the International Space Station.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Talarico criticized for sermon saying ICE would arrest the Holy Family",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=xWEaPP1lCUE",
+      "published": "2026-12-16T17:30:41+00:00",
+      "summary": "Texas Senator-elect James Talarico is being criticized — including by the Trump administration — for a sermon he delivered Sunday.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Federal agent charged with murder in Minneapolis nurse Alex Pretti’s January death",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=m9y3cLGkFDY",
+      "published": "2026-12-16T16:05:27+00:00",
+      "summary": "Prosecutors in Minnesota have charged a Border Patrol agent, 44-year-old Jesus Ochoa, with two counts of second degree murder in the killing of Alex Pretti, the Minneapolis nurse shot during the immigration enforcement surge there last…",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Here are some of NPR’s favorite books of the year on Books We Love",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=c9Lr9Qrk91c",
+      "published": "2026-12-15T20:00:27+00:00",
+      "summary": "What do animals and humans owe each other? That’s the central question of Ray Nayler’s “Palaces of the Crow,” one of Andrew Limbong’s favorite books of the year.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Trump signs a trade deal with Vietnam days after Hanoi OKs plans for new Trump Tower",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=am-YQJRzH5E",
+      "published": "2026-12-15T18:00:37+00:00",
+      "summary": "President Trump signed a trade deal with Vietnam on Monday, days after the country approved a new Trump Tower project in Hanoi.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "17-year-old charged as an adult in NYC subway killing",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=IfZNU4QWZl8",
+      "published": "2026-12-15T16:15:37+00:00",
+      "summary": "A 17-year-old boy has been charged as an adult with murder in New York. The teenager, Naizaya Gaddist, has pleaded not guilty to that and other charges in the subway beating death of Chinese chef Liang Jie Cai also known as Jacky Liang.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "DF Retro's 12 Days of Phoenix #4: Dynamite 100",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=wSEP3Fz2V90",
+      "published": "2026-12-16T19:00:05+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "The Witcher 3 Switch 2: What Improvements From The Latest Patch?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=Ge7WrN1oKTo",
+      "published": "2026-12-16T18:00:14+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "The Witcher 4's Brand New Trailer: Will The Final Game Look Like This?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=agWDZ1Ssfik",
+      "published": "2026-12-16T17:00:03+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "DF Retro's 12 Days of Phoenix #3: Moto X Maniac",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=VHPMWXcyBYI",
+      "published": "2026-12-15T19:00:31+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Which Games Got The Best PS5 Pro Upgrades In 2026?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=WfPPe8WpnKc",
+      "published": "2026-12-15T17:00:14+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "DF Retro's 12 Days of Phoenix #2: Sniper Assault",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=QNf610r3b84",
+      "published": "2026-12-14T19:00:13+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Remakes: Why Did Zelda Ocarina Of Time Succeed While Halo Campaign Evolved Failed?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=DGGSQEqctaQ",
+      "published": "2026-12-14T18:00:12+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Final Vendetta Gets A Native Neo Geo Port - And It's Stunning",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=Lycq9dDwbIU",
+      "published": "2026-12-14T17:00:15+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Finishing Gears of War: E-Day Co-op OR ELSE w/ KC and Marty - Part 6",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=VIRe_XsVYDg",
+      "published": "2026-12-17T02:49:22+00:00",
+      "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Yahtzee Tries... Dead by Daylight",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=FedQDjKUbrQ",
+      "published": "2026-12-16T23:18:39+00:00",
+      "summary": "This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Dressmaker | Fully Ramblomatic",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=zqM59XuCaOU",
+      "published": "2026-12-16T17:00:23+00:00",
+      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=SIGzCBn5AMM",
+      "published": "2026-12-15T22:47:48+00:00",
+      "summary": "This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Why It’s a Big Deal Robert Pattinson Is Playing Bond | The Backdrop",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=E0ZBVWv4YDk",
+      "published": "2026-12-15T15:59:16+00:00",
+      "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Playing as the Final Boss in The Dark Queen of Mortholme w/ KC, Jess, and Jesse",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=zqqaFLGvptc",
+      "published": "2026-12-15T01:34:34+00:00",
+      "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "The First Games We Ever Played | Windbreaker Podcast",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=LzER8GniINw",
+      "published": "2026-12-14T19:30:42+00:00",
+      "summary": "This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
     }
   ],
   "trailers": [
@@ -262,6 +548,39 @@
       "verdict": "Looks promising"
     },
     {
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "source": "NEON",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
+      "published": "2026-12-15T17:00:06+00:00",
+      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
+      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
+      "published": "2026-12-14T13:47:12+00:00",
+      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
+      "published": "2026-12-10T18:48:53+00:00",
+      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
       "title": "Play House Teaser",
       "source": "Blumhouse",
       "category": "Film / trailer",
@@ -302,7 +621,7 @@
       "published": "2026-12-16T17:30:00+00:00",
       "summary": "Mat Franco pushes magic in unexpected directions with mind-bending illusions and charismatic charm in this interactive show built on surprise and wonder. Watch on Netflix: https://www.netflix.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -436,6 +755,28 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
+    },
+    {
+      "title": "Neuromancer — Introducing Bridge | Official Teaser | Apple TV",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=PdsH5UWTePs",
+      "published": "2026-12-16T13:59:47+00:00",
+      "summary": "Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "A closer look at the little things. Inside the making of the #AppleTV Miniature Winter Village.",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=3Ne68yxFe7U",
+      "published": "2026-12-14T19:59:58+00:00",
+      "summary": "A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
     }
   ],
   "recommendations": {
@@ -549,8 +890,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 5,
-    "trailerCount": 22,
-    "sourceCount": 16
+    "youtubeCount": 31,
+    "trailerCount": 27,
+    "sourceCount": 23
   }
 }

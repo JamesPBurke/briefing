@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-17T05:00:02.976636Z
+Generated: 2026-12-17T14:00:02.188089Z
 
-Today's sweep leans toward Democracy / press freedom, AI / privacy, Science / computing. The strongest items in this run are Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal, Google says it will let schools turn off its AI features following a $1B settlement, and Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search.
+Today's sweep leans toward Games / criticism, Democracy / press freedom, AI / open models. The strongest items in this run are GTA 6's Lucia Caminos shows us there is no one way to be Latina, Science Corp. is making a "living" brain implant, and Open models had a moment this year: Here's what you need to know about them..
 
 ## Briefing
 
@@ -33,7 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal [10/10]
+### 1. GTA 6's Lucia Caminos shows us there is no one way to be Latina [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Lucia Caminos is the grand star of Grand Theft Auto 6 . Even when I'm not playing as her, she can't escape Jason Duval's – and, by proxy, my own – thoughts.
+
+Link: https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina
+
+### 2. Science Corp. is making a "living" brain implant [10/10]
+**Source:** Ars Technica  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Company is working on device to treat Parkinson’s with living brain cells, electronic components.
+
+Link: https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/
+
+### 3. Open models had a moment this year: Here's what you need to know about them. [10/10]
+**Source:** Ars Technica  
+**Category:** AI / open models  
+**Why it matters:** Relevant to local models, open tooling, and hands-on experimentation.
+
+Experts explain why open models don’t work quite like open source software.
+
+Link: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
+
+### 4. Harvard’s Graduate Students Strike Again [10/10]
+**Source:** The Nation  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+Mira Nalbandian The union plans to hold out until they see meaningful progress on their demands. The post Harvard’s Graduate Students Strike Again appeared first on The Nation .
+
+Link: https://www.thenation.com/article/activism/harvards-graduate-students-strike-hgsu-claire-valdez/
+
+### 5. Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal [10/10]
 **Source:** NPR Tech  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
@@ -42,7 +78,16 @@ Google makes a deal with the FTC for a record-breaking $1 billion to settle char
 
 Link: https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal
 
-### 2. Google says it will let schools turn off its AI features following a $1B settlement [10/10]
+### 6. The Download: AI’s year in 10 charts and China’s grip on rare earths [9/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.
+
+Link: https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
+
+### 7. Google says it will let schools turn off its AI features following a $1B settlement [9/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
@@ -50,51 +95,6 @@ Link: https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schoo
 Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.
 
 Link: https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement
-
-### 3. Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search [10/10]
-**Source:** The 74  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Google will pay a record $1 billion to settle charges lodged by the Federal Trade Commission that it turned on its AI-powered search services by default without clearly notifying parents — despite promises that parents could control their…
-
-Link: https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/
-
-### 4. Google scraps plan to force schools to allow AI summaries to use search [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).
-
-Link: https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
-
-### 5. Toxic Mold, Leaking Roofs: California Voters Reject Funding for School Repairs [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-In August, the temperature in Visalia, California, routinely tops 100 degrees, so the school district tests air conditioning before students arrive. This year one unit at Redwood High didn’t work, but it wasn’t an easy fix.
-
-Link: https://www.the74million.org/article/toxic-mold-leaking-roofs-california-voters-reject-funding-for-school-repairs/
-
-### 6. The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero' [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth.
-
-Link: https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero
-
-### 7. Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie reveals [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game.
-
-Link: https://www.eurogamer.net/marathon-free-starter-edition-reveal
 
 ### 8. Supes From Colorado, Connecticut, Missouri & Ohio Are Finalists for Nat’l Award [9/10]
 **Source:** The 74  
@@ -105,7 +105,16 @@ Four district leaders, from Colorado, Connecticut, Missouri and Ohio, have been 
 
 Link: https://www.the74million.org/article/supes-from-colorado-connecticut-missouri-ohio-are-finalists-for-natl-award/
 
-### 9. Should you bake your cookies in English muffin rings? : For a thick, chewy center and crispy edges, try this unexpected cookie technique. [8/10]
+### 9. Trump’s Big Blustery Baku Gambit [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Pietro A. Shakarian, Akiva Eldar Why the con man from Queens is courting the “Kwait on the Caspian.” The post Trump’s Big Blustery Baku Gambit appeared first on The Nation .
+
+Link: https://www.thenation.com/article/archive/trumps-big-blustery-baku-gambit/
+
+### 10. Should you bake your cookies in English muffin rings? : For a thick, chewy center and crispy edges, try this unexpected cookie technique. [8/10]
 **Source:** King Arthur Baking  
 **Category:** Bread / food craft  
 **Why it matters:** Lower-stakes, but high fit for the maker/craft side of your brain.
@@ -114,7 +123,7 @@ When it comes to cookies, the best ones often hit the bliss point of crisp edges
 
 Link: https://www.kingarthurbaking.com/blog/2026/12/16/cookies-english-muffin-rings
 
-### 10. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat [8/10]
+### 11. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -123,7 +132,16 @@ New scanning techniques and machines are making microfilm archives more accessib
 
 Link: https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/
 
-### 11. Tis the Season To Be Scary: E. Nesbit’s “The Shadow” [7/10]
+### 12. U.S. life expectancy hits another all-time high [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.
+
+Link: https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high
+
+### 13. Tis the Season To Be Scary: E. Nesbit’s “The Shadow” [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -132,29 +150,11 @@ An enigmatic tale of holiday horror to close out the year... The post Tis the Se
 
 Link: https://reactormag.com/reading-the-weird-e-nesbit-the-shadow/
 
-### 12. A new maternity billing system starts Jan. 1 and it's no bundle of joy [7/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.
-
-Link: https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability
-
-### 13. Europe on a Slippery Slope [6/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Anne Derenne The resurgence of far-right extremism threatens to bring Europe dangerously close to its darkest past. The post Europe on a Slippery Slope appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/europe-on-a-slippery-slope/
-
 ## YouTube
 
-### DeepSeek’s New AI: This Is Where It Gets Insane [8/10]
+### DeepSeek’s New AI: This Is Where It Gets Insane [7/10]
 **Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.
@@ -170,14 +170,14 @@ Link: https://www.youtube.com/watch?v=WsdgTvE8N4A
 
 Link: https://www.youtube.com/watch?v=OvlxQGTuwow
 
-### DeepMind's AI Is Doing What I Always Hoped AI Would Do [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
+### The "Heisen-bug" Mystery - Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.
+Heisenbug is where debugging a piece of code affects the running of that code. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.
 
-Link: https://www.youtube.com/watch?v=pcAHBLaR3jY
+Link: https://www.youtube.com/watch?v=n5QVWukzzMM
 
 ### Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile [8/10]
 **Creator:** Computerphile  
@@ -188,14 +188,248 @@ Why does a system work perfectly in July but crash completely in November? Dr. R
 
 Link: https://www.youtube.com/watch?v=ePvpdsQUFqQ
 
-### Memory Safe Languages are NOT a Silver Bullet - Computerphile [7/10]
-**Creator:** Computerphile  
+### Why Can't You Divide by Zero? [8/10]
+**Creator:** WIRED  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
+
+Link: https://www.youtube.com/watch?v=bUxzHxiAvdI
+
+### Zero Survival Instincts, Just Vibes 🐼 [8/10]
+**Creator:** WIRED  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Founder and Executive director of the Edelman Fossil Park of Rowan University Paleontologist Dr. Kenneth Lacovara joins WIRED to answer the internet's questions about the phenomenon of extinction.
+
+Link: https://www.youtube.com/watch?v=jOmkPGdO2iY
+
+### Solving For 𝒙... Hoping The Answer Is U [7/10]
+**Creator:** WIRED  
 **Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+**Why it matters:** Relevant to your current interest graph.
 
-main video: https://youtu.be/Id6T3Bv5BKc Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
+Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
 
-Link: https://www.youtube.com/watch?v=5zKxTSua1Ag
+Link: https://www.youtube.com/watch?v=n5p7Q0TyoG4
+
+### Toilet Paper Math [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
+
+Link: https://www.youtube.com/watch?v=MyjsdK2kvD0
+
+### Mathematician Answers Math Questions [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
+
+Link: https://www.youtube.com/watch?v=JJMVmlauiqU
+
+### Beloved Jerusalem bread officially recognized by UNESCO [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Ka’ak, like the French baguette, is now on UNESCO’s list of intangible cultural heritage. Reporters: Nuha Musleh/NPR, Daniel Estrin/NPR Producer: Keren Carrión/NPR
+
+Link: https://www.youtube.com/watch?v=ldF5FrJQfsw
+
+### A NASA astronaut ran a marathon this month while aboard the International Space Station [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+NASA astronaut Anil Menon ran a marathon this month – while circling the earth aboard the International Space Station.
+
+Link: https://www.youtube.com/watch?v=Cj5i5cU0Dsk
+
+### Talarico criticized for sermon saying ICE would arrest the Holy Family [9/10]
+**Creator:** NPR  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Texas Senator-elect James Talarico is being criticized — including by the Trump administration — for a sermon he delivered Sunday.
+
+Link: https://www.youtube.com/watch?v=xWEaPP1lCUE
+
+### Federal agent charged with murder in Minneapolis nurse Alex Pretti’s January death [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+Prosecutors in Minnesota have charged a Border Patrol agent, 44-year-old Jesus Ochoa, with two counts of second degree murder in the killing of Alex Pretti, the Minneapolis nurse shot during the immigration enforcement surge there last…
+
+Link: https://www.youtube.com/watch?v=m9y3cLGkFDY
+
+### Here are some of NPR’s favorite books of the year on Books We Love [6/10]
+**Creator:** NPR  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to your current interest graph.
+
+What do animals and humans owe each other? That’s the central question of Ray Nayler’s “Palaces of the Crow,” one of Andrew Limbong’s favorite books of the year.
+
+Link: https://www.youtube.com/watch?v=c9Lr9Qrk91c
+
+### Trump signs a trade deal with Vietnam days after Hanoi OKs plans for new Trump Tower [6/10]
+**Creator:** NPR  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to your current interest graph.
+
+President Trump signed a trade deal with Vietnam on Monday, days after the country approved a new Trump Tower project in Hanoi.
+
+Link: https://www.youtube.com/watch?v=am-YQJRzH5E
+
+### 17-year-old charged as an adult in NYC subway killing [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+A 17-year-old boy has been charged as an adult with murder in New York. The teenager, Naizaya Gaddist, has pleaded not guilty to that and other charges in the subway beating death of Chinese chef Liang Jie Cai also known as Jacky Liang.
+
+Link: https://www.youtube.com/watch?v=IfZNU4QWZl8
+
+### DF Retro's 12 Days of Phoenix #4: Dynamite 100 [7/10]
+**Creator:** Digital Foundry  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
+
+Link: https://www.youtube.com/watch?v=wSEP3Fz2V90
+
+### The Witcher 3 Switch 2: What Improvements From The Latest Patch? [7/10]
+**Creator:** Digital Foundry  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=Ge7WrN1oKTo
+
+### The Witcher 4's Brand New Trailer: Will The Final Game Look Like This? [9/10]
+**Creator:** Digital Foundry  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=agWDZ1Ssfik
+
+### DF Retro's 12 Days of Phoenix #3: Moto X Maniac [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
+
+Link: https://www.youtube.com/watch?v=VHPMWXcyBYI
+
+### Which Games Got The Best PS5 Pro Upgrades In 2026? [8/10]
+**Creator:** Digital Foundry  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=WfPPe8WpnKc
+
+### DF Retro's 12 Days of Phoenix #2: Sniper Assault [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
+
+Link: https://www.youtube.com/watch?v=QNf610r3b84
+
+### Remakes: Why Did Zelda Ocarina Of Time Succeed While Halo Campaign Evolved Failed? [7/10]
+**Creator:** Digital Foundry  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=DGGSQEqctaQ
+
+### Final Vendetta Gets A Native Neo Geo Port - And It's Stunning [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=Lycq9dDwbIU
+
+### Finishing Gears of War: E-Day Co-op OR ELSE w/ KC and Marty - Part 6 [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
+
+Link: https://www.youtube.com/watch?v=VIRe_XsVYDg
+
+### Yahtzee Tries... Dead by Daylight [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
+
+Link: https://www.youtube.com/watch?v=FedQDjKUbrQ
+
+### Dressmaker | Fully Ramblomatic [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
+
+Link: https://www.youtube.com/watch?v=zqM59XuCaOU
+
+### We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess [6/10]
+**Creator:** Second Wind  
+**Verdict:** Summary is enough  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.
+
+Link: https://www.youtube.com/watch?v=SIGzCBn5AMM
+
+### Why It’s a Big Deal Robert Pattinson Is Playing Bond | The Backdrop [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
+
+Link: https://www.youtube.com/watch?v=E0ZBVWv4YDk
+
+### Playing as the Final Boss in The Dark Queen of Mortholme w/ KC, Jess, and Jesse [7/10]
+**Creator:** Second Wind  
+**Verdict:** Probably worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
+
+Link: https://www.youtube.com/watch?v=zqqaFLGvptc
+
+### The First Games We Ever Played | Windbreaker Podcast [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
+
+Link: https://www.youtube.com/watch?v=LzER8GniINw
 
 ## Entertainment Recommendations
 
@@ -280,6 +514,33 @@ SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and s
 
 Link: https://www.youtube.com/watch?v=J1rximt1bEQ
 
+### The Young People - Teaser Trailer - In Theaters August 20 [7/10]
+**Source:** NEON  
+**Verdict:** Worth a glance  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.
+
+Link: https://www.youtube.com/watch?v=y3yvTcrusBo
+
+### Split Rock | Official Trailer Feat. Clark Backo | Shudder [8/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
+
+Link: https://www.youtube.com/watch?v=aCwVku1-LLg
+
+### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
+
+Link: https://www.youtube.com/watch?v=7xbfPnly2Js
+
 ### Play House Teaser [8/10]
 **Source:** Blumhouse  
 **Verdict:** Looks promising  
@@ -307,7 +568,7 @@ Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usane
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
 
-### Mat Franco: Magic Reinvented | Official Trailer | Netflix [10/10]
+### Mat Franco: Magic Reinvented | Official Trailer | Netflix [9/10]
 **Source:** Netflix  
 **Verdict:** Looks promising  
 **Why it matters:** Relevant to your current interest graph.
@@ -423,3 +684,21 @@ Link: https://www.youtube.com/watch?v=rUDxKRL2MPU
 A first look at Physical 100: Sweden, the ultimate test of physical and mental strength, where 100 athletes from different backgrounds push themselves to the limit to prove what the human body is capable of, and who is Sweden’s ultimate…
 
 Link: https://www.youtube.com/watch?v=n_QAvh1dr6A
+
+### Neuromancer — Introducing Bridge | Official Teaser | Apple TV [10/10]
+**Source:** Apple TV  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.
+
+Link: https://www.youtube.com/watch?v=PdsH5UWTePs
+
+### A closer look at the little things. Inside the making of the #AppleTV Miniature Winter Village. [10/10]
+**Source:** Apple TV  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.
+
+Link: https://www.youtube.com/watch?v=3Ne68yxFe7U
