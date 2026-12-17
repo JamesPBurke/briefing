@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-16T14:00:01.480417Z
+Generated: 2026-12-17T05:00:02.976636Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Opinion: The Blue Wave Election That Left the Teachers Unions Behind, ChatGPT’s Skydive is a wild vision of the AI computer future, and States sue AI giants to halt ‘ultrahazardous’ AI development.
+Today's sweep leans toward Democracy / press freedom, AI / privacy, Science / computing. The strongest items in this run are Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal, Google says it will let schools turn off its AI features following a $1B settlement, and Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search.
 
 ## Briefing
 
@@ -33,122 +33,122 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Opinion: The Blue Wave Election That Left the Teachers Unions Behind [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-There’s no doubt about it: Democrats had a banner night in November. They turned Texas blue and scored impressive victories from Maine to Mississippi.
-
-Link: https://www.the74million.org/article/the-blue-wave-election-that-left-the-teachers-unions-behind/
-
-### 2. ChatGPT’s Skydive is a wild vision of the AI computer future [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on
-
-### 3. States sue AI giants to halt ‘ultrahazardous’ AI development [10/10]
-**Source:** The Verge  
+### 1. Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal [10/10]
+**Source:** NPR Tech  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
 
-Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.
+Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity
+Link: https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal
 
-### 4. States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks [10/10]
+### 2. Google says it will let schools turn off its AI features following a $1B settlement [10/10]
 **Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.
+
+Link: https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement
+
+### 3. Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search [10/10]
+**Source:** The 74  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.
+Google will pay a record $1 billion to settle charges lodged by the Federal Trade Commission that it turned on its AI-powered search services by default without clearly notifying parents — despite promises that parents could control their…
 
-Link: https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic
+Link: https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/
 
-### 5. Making data security an advantage in the AI era [10/10]
-**Source:** MIT Technology Review  
+### 4. Google scraps plan to force schools to allow AI summaries to use search [10/10]
+**Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.
+Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).
 
-Link: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
+Link: https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
 
-### 6. Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust [10/10]
+### 5. Toxic Mold, Leaking Roofs: California Voters Reject Funding for School Repairs [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+In August, the temperature in Visalia, California, routinely tops 100 degrees, so the school district tests air conditioning before students arrive. This year one unit at Redwood High didn’t work, but it wasn’t an easy fix.
+
+Link: https://www.the74million.org/article/toxic-mold-leaking-roofs-california-voters-reject-funding-for-school-repairs/
+
+### 6. The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero' [10/10]
 **Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-I played Crusader Kings 3 's merchant-themed Silk & Silver expansion prior to release for some impressions . I had a nice time doing so, as I did with previous Pope-themed DLC By God Alone .
+I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth.
 
-Link: https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust
+Link: https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero
 
-### 7. Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to "elevate it even more" [10/10]
+### 7. Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie reveals [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release .
+Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game.
 
-Link: https://www.eurogamer.net/witcher-4-zayin-celebrity-characters
+Link: https://www.eurogamer.net/marathon-free-starter-edition-reveal
 
-### 8. Power Rangers fighting game specialists nWay are closing down after 15 years, and all their multiplayer projects are going down with them [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 8. Supes From Colorado, Connecticut, Missouri & Ohio Are Finalists for Nat’l Award [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-As announced on LinkedIn by studio CEO Steve Kuroki, San Fancisco-based dev house nWay is "closing its doors.
+Four district leaders, from Colorado, Connecticut, Missouri and Ohio, have been named finalists for National Superintendent of the Year.
 
-Link: https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them
+Link: https://www.the74million.org/article/supes-from-colorado-connecticut-missouri-ohio-are-finalists-for-natl-award/
 
-### 9. "No live service": After years of hubristic decisions, Splitgate's devs will be keeping their next game small [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 9. Should you bake your cookies in English muffin rings? : For a thick, chewy center and crispy edges, try this unexpected cookie technique. [8/10]
+**Source:** King Arthur Baking  
+**Category:** Bread / food craft  
+**Why it matters:** Lower-stakes, but high fit for the maker/craft side of your brain.
 
-Ah, Splitgate .
+When it comes to cookies, the best ones often hit the bliss point of crisp edges with a soft and chewy middle, ideally in a perfectly round shape.
 
-Link: https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small
+Link: https://www.kingarthurbaking.com/blog/2026/12/16/cookies-english-muffin-rings
 
-### 10. The New York Times reaches AI licensing deal with Google [10/10]
-**Source:** The Verge  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+### 10. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.
+New scanning techniques and machines are making microfilm archives more accessible.
 
-Link: https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
+Link: https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/
 
-### 11. Modernizing enterprise infrastructure for AI [9/10]
-**Source:** MIT Technology Review  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.
-
-Link: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
-
-### 12. Karōshi Trailer: Corporate Cyberpunk Corruption… With Samurai [8/10]
+### 11. Tis the Season To Be Scary: E. Nesbit’s “The Shadow” [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-The movie is produced by John Wick director, Chad Stahelski The post Karōshi Trailer: Corporate Cyberpunk Corruption… With Samurai appeared first on Reactor .
+An enigmatic tale of holiday horror to close out the year... The post Tis the Season To Be Scary: E. Nesbit’s “The Shadow” appeared first on Reactor .
 
-Link: https://reactormag.com/karoshi-trailer-corporate-cyberpunk-samurai/
+Link: https://reactormag.com/reading-the-weird-e-nesbit-the-shadow/
 
-### 13. The Cold Wars of Paul Robeson and Jackie Robinson [7/10]
+### 12. A new maternity billing system starts Jan. 1 and it's no bundle of joy [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.
+
+Link: https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability
+
+### 13. Europe on a Slippery Slope [6/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Mychal Denzel Smith A new book examines their intersecting lives in the 1950s. The post The Cold Wars of Paul Robeson and Jackie Robinson appeared first on The Nation .
+Anne Derenne The resurgence of far-right extremism threatens to bring Europe dangerously close to its darkest past. The post Europe on a Slippery Slope appeared first on The Nation .
 
-Link: https://www.thenation.com/article/society/jackie-robinson-paul-robeson-cold-war/
+Link: https://www.thenation.com/article/politics/europe-on-a-slippery-slope/
 
 ## YouTube
 
@@ -179,6 +179,15 @@ Link: https://www.youtube.com/watch?v=OvlxQGTuwow
 
 Link: https://www.youtube.com/watch?v=pcAHBLaR3jY
 
+### Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile [8/10]
+**Creator:** Computerphile  
+**Verdict:** Worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Why does a system work perfectly in July but crash completely in November? Dr. Richard G.
+
+Link: https://www.youtube.com/watch?v=ePvpdsQUFqQ
+
 ### Memory Safe Languages are NOT a Silver Bullet - Computerphile [7/10]
 **Creator:** Computerphile  
 **Verdict:** Probably worth watching  
@@ -187,204 +196,6 @@ Link: https://www.youtube.com/watch?v=pcAHBLaR3jY
 main video: https://youtu.be/Id6T3Bv5BKc Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
 
 Link: https://www.youtube.com/watch?v=5zKxTSua1Ag
-
-### Toilet Paper Math [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
-
-Link: https://www.youtube.com/watch?v=MyjsdK2kvD0
-
-### Mathematician Answers Math Questions [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
-
-Link: https://www.youtube.com/watch?v=JJMVmlauiqU
-
-### Here are some of NPR’s favorite books of the year on Books We Love [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-What do animals and humans owe each other? That’s the central question of Ray Nayler’s “Palaces of the Crow,” one of Andrew Limbong’s favorite books of the year.
-
-Link: https://www.youtube.com/watch?v=c9Lr9Qrk91c
-
-### Trump signs a trade deal with Vietnam days after Hanoi OKs plans for new Trump Tower [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-President Trump signed a trade deal with Vietnam on Monday, days after the country approved a new Trump Tower project in Hanoi.
-
-Link: https://www.youtube.com/watch?v=am-YQJRzH5E
-
-### 17-year-old charged as an adult in NYC subway killing [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-A 17-year-old boy has been charged as an adult with murder in New York. The teenager, Naizaya Gaddist, has pleaded not guilty to that and other charges in the subway beating death of Chinese chef Liang Jie Cai also known as Jacky Liang.
-
-Link: https://www.youtube.com/watch?v=IfZNU4QWZl8
-
-### IKEA hosts a marathon in one of its London stores [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-An IKEA store in London was the site of a marathon race Sunday. Marathoners from all over Europe did 34 laps — through living rooms, bedrooms and kitchens — in the IKEA store in Croydon, south London.
-
-Link: https://www.youtube.com/watch?v=AxeNwTISgVc
-
-### Poll: Most parents support candidates who want to expand access to childcare [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-A new poll shows the vast majority of parents in the U.S.
-
-Link: https://www.youtube.com/watch?v=BuVSFw_xUdo
-
-### Diane Rehm steps away from radio, and into advocacy for physician-assisted death [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-After more than four decades as a journalist, Diane Rehm stepped away from radio, and into advocacy for physician-assisted death.
-
-Link: https://www.youtube.com/watch?v=i-nwzUlfO50
-
-### DF Retro's 12 Days of Phoenix #3: Moto X Maniac [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=VHPMWXcyBYI
-
-### Which Games Got The Best PS5 Pro Upgrades In 2026? [8/10]
-**Creator:** Digital Foundry  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=WfPPe8WpnKc
-
-### DF Retro's 12 Days of Phoenix #2: Sniper Assault [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=QNf610r3b84
-
-### Remakes: Why Did Zelda Ocarina Of Time Succeed While Halo Campaign Evolved Failed? [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=DGGSQEqctaQ
-
-### Final Vendetta Gets A Native Neo Geo Port - And It's Stunning [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=Lycq9dDwbIU
-
-### DF Retro's 12 Days of Phoenix #1: Power Volleyball [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=sWoQvhuBtuA
-
-### The Making Of Grand Theft Auto Vice City: The Technical Director Interviewed! [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.
-
-Link: https://www.youtube.com/watch?v=P2rg3VJbZcE
-
-### Virtua Fighter 2 on Sega Saturn Was A Game Changer - 30 Year Anniversary! [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/U_6NJpYxRS8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=Cyn9Fmr4D7k
-
-### We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess [6/10]
-**Creator:** Second Wind  
-**Verdict:** Summary is enough  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.
-
-Link: https://www.youtube.com/watch?v=SIGzCBn5AMM
-
-### Why It’s a Big Deal Robert Pattinson Is Playing Bond | The Backdrop [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
-
-Link: https://www.youtube.com/watch?v=E0ZBVWv4YDk
-
-### Playing as the Final Boss in The Dark Queen of Mortholme w/ KC, Jess, and Jesse [7/10]
-**Creator:** Second Wind  
-**Verdict:** Probably worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
-
-Link: https://www.youtube.com/watch?v=zqqaFLGvptc
-
-### The First Games We Ever Played | Windbreaker Podcast [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
-
-Link: https://www.youtube.com/watch?v=LzER8GniINw
-
-### Come Challenge KC and El Cheshire in Street Fighter 6 | Super Smash Sunday [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
-
-Link: https://www.youtube.com/watch?v=xUFxWk7Zv7c
-
-### SCRAPSCRAP, Cranked, Waltz and Jam, and Pool of Madness | Yahtzee Tries [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Ghost Justice, a strategy game inspired by real-world anti-cartel operations.
-
-Link: https://www.youtube.com/watch?v=fiKyzlnHx8Y
 
 ## Entertainment Recommendations
 
@@ -414,24 +225,6 @@ Link: https://www.youtube.com/watch?v=fiKyzlnHx8Y
 - **Somebody Somewhere** — A warmer character-driven recommendation if the shared overlap leans more Bear / Good Place than pure detective work.
 
 ## Trailers / Previews
-
-### Violent Night 2 | Going Green During the Holidays [8/10]
-**Source:** Universal Pictures  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-The stars of #ViolentNight2 share some simple ways to make the holiday season a little easier on us all and on the planet we share. #GreenerLight If you’re nice, you get presents from the Big Guy. If you’re naughty, you get justice.
-
-Link: https://www.youtube.com/watch?v=pi_HBgNAChM
-
-### River | A Look Inside [9/10]
-**Source:** Universal Pictures  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-RIVER will haunt you forever. Experience it only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.
-
-Link: https://www.youtube.com/watch?v=IEIR_iCTw7I
 
 ### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [8/10]
 **Source:** Sony Pictures Entertainment  
@@ -469,15 +262,6 @@ Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated Jun
 
 Link: https://www.youtube.com/watch?v=ngJNVurxa7Y
 
-### JUMANJI: OPEN WORLD - One Last Adventure [8/10]
-**Source:** Sony Pictures Entertainment  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-The band is back together for one last adventure. The final countdown begins. #Jumanji: Open World - exclusively in theatres Christmas Day. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.
-
-Link: https://www.youtube.com/watch?v=5BH9EGBpx9c
-
 ### The Land of Nod | Official Teaser HD | A24 [6/10]
 **Source:** A24  
 **Verdict:** Optional  
@@ -496,32 +280,14 @@ SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and s
 
 Link: https://www.youtube.com/watch?v=J1rximt1bEQ
 
-### The Young People - Teaser Trailer - In Theaters August 20 [8/10]
-**Source:** NEON  
+### Play House Teaser [8/10]
+**Source:** Blumhouse  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
 
-THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.
+PLAY HOUSE. Trailer tomorrow.
 
-Link: https://www.youtube.com/watch?v=y3yvTcrusBo
-
-### Split Rock | Official Trailer Feat. Clark Backo | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
-
-Link: https://www.youtube.com/watch?v=aCwVku1-LLg
-
-### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=7xbfPnly2Js
+Link: https://www.youtube.com/watch?v=D5MeRXUd-Wo
 
 ### RIVER | Official Trailer 2 [9/10]
 **Source:** Blumhouse  
@@ -540,6 +306,33 @@ Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
 Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
 
 Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+
+### Mat Franco: Magic Reinvented | Official Trailer | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Mat Franco pushes magic in unexpected directions with mind-bending illusions and charismatic charm in this interactive show built on surprise and wonder. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=5ufCZooCQVw
+
+### Raising The Cannons | Sneak Peek | Netflix [9/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Nick’s first Christmas without Mariah looked a little different….Watch RAISING THE CANNONS on December 18, only on Netflix. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=bg1h3wk8ywY
+
+### Untold: One Giant Upset | Sneak Peek | Netflix [10/10]
+**Source:** Netflix  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+New York Giants players and coaches recall their rocky 2007 season and the unlikely run that led them to one of the most iconic Super Bowls ever. Watch on Netflix: https://www.netflix.
+
+Link: https://www.youtube.com/watch?v=BdHR8DUHSbQ
 
 ### Greta Gerwig’s Handcrafted Artistic Approach | NARNIA: THE MAGICIAN’S NEPHEW | Only in Theaters [9/10]
 **Source:** Netflix  
@@ -576,15 +369,6 @@ Link: https://www.youtube.com/watch?v=6Tq4VVhGiP8
 Discover the Netflix Holiday Catalog, with festive favorites like Narcos and Baby Reindeer! You’ve done your usual yuletide binge. Now break all the rules and pick something unhinged.
 
 Link: https://www.youtube.com/watch?v=kclFgbLEWl4
-
-### Find The Holiday Thing You Didn’t Know Was a Holiday Thing | What Next? | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Discover the Netflix Holiday Catalog, with festive favorites like Narcos and Baby Reindeer! You’ve done your usual yuletide binge. Now break all the rules and pick something unhinged.
-
-Link: https://www.youtube.com/watch?v=l_jCyPu8z1c
 
 ### Find The Holiday Thing You Didn’t Know Was a Holiday Thing | What Next? | Netflix [9/10]
 **Source:** Netflix  
@@ -639,30 +423,3 @@ Link: https://www.youtube.com/watch?v=rUDxKRL2MPU
 A first look at Physical 100: Sweden, the ultimate test of physical and mental strength, where 100 athletes from different backgrounds push themselves to the limit to prove what the human body is capable of, and who is Sweden’s ultimate…
 
 Link: https://www.youtube.com/watch?v=n_QAvh1dr6A
-
-### Faceless | Official Trailer | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Gabriele used to be an undercover agent. Today, he lives on the streets, nameless and homeless, watching his daughter Laura, the only connection he has left, from afar.
-
-Link: https://www.youtube.com/watch?v=EC2ybL2YwFE
-
-### Jason Statham was locked in at ringside at #furyjoshua [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.
-
-Link: https://www.youtube.com/watch?v=JKlZRJpwDgk
-
-### A closer look at the little things. Inside the making of the #AppleTV Miniature Winter Village. [10/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.
-
-Link: https://www.youtube.com/watch?v=3Ne68yxFe7U
