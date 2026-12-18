@@ -1,39 +1,49 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-18T05:00:03.889167Z",
-  "generatedAtDisplay": "2026-12-18 12:00 AM EST",
+  "generatedAt": "2026-12-18T14:00:02.545536Z",
+  "generatedAtDisplay": "2026-12-18 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward CS education / AI policy, Democracy / press freedom, AI / computing. The strongest items in this run are Meta’s massive AI data center is putting Congress’ new permitting law to the test, People are going viral turning GPT-6.3 Astra into a surveillance machine, and Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given, Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level, and Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit.",
   "mainItems": [
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "source": "The Verge",
+      "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
+      "source": "Rock Paper Shotgun",
       "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published": "2026-12-18T02:01:55+00:00",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
+      "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+      "published": "2026-12-18T12:15:00+00:00",
+      "summary": "Well, that's bound to have done it.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "published": "2026-12-18T00:37:57+00:00",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would…",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "title": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
+      "published": "2026-12-18T11:31:10+00:00",
+      "summary": "Fresh off its thumping RPS Advent Calendar success – eighth from top, hell yeah – stunty train-flipper Denshattack has given itself the Christmas pressie of its first major update since September.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’",
+      "title": "Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit",
       "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/",
-      "published": "2026-12-17T22:06:45+00:00",
-      "summary": "Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department…",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "Nothing gets students to start thinking differently about the importance of regular attendance quite like $100, apparently.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "published": "2026-12-18T10:00:00+00:00",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 10
     },
     {
@@ -47,14 +57,24 @@
       "score": 10
     },
     {
-      "title": "Opinion: We Are Waiting Too Long to Find Kids in Distress",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "source": "MIT Technology Review",
+      "category": "AI / computing",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "published": "2026-12-18T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’",
       "source": "The 74",
       "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/we-are-waiting-too-long-to-find-kids-in-distress/",
-      "published": "2026-12-17T19:30:29+00:00",
-      "summary": "Every school in America has a plan for the day a student brings a gun to school: lockdown drills, armed school resource officers and behavioral threat assessment teams.",
+      "url": "https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/",
+      "published": "2026-12-17T22:06:45+00:00",
+      "summary": "Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department…",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
@@ -67,33 +87,33 @@
       "score": 9
     },
     {
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "source": "Ars Technica",
-      "category": "AI / open models",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "published": "2026-12-17T12:00:05+00:00",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "whyItMatters": "Relevant to local models, open tooling, and hands-on experimentation.",
-      "score": 9
-    },
-    {
-      "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
-      "published": "2026-12-17T22:31:50+00:00",
-      "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "title": "More Tech Outages Are Coming. Here’s What Washington Must Do.",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/society/tech-outages-washington/",
+      "published": "2026-12-18T10:00:02+00:00",
+      "summary": "Alex Bores Government leaders must prioritize these four solutions to protect Americans from the significant threats posed by unregulated AI. The post More Tech Outages Are Coming. Here’s What Washington Must Do.",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 8
     },
     {
-      "title": "Preschool Suspensions Rose 45% With Just 10 States Driving Most of the Surge",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/zero2eight/preschool-suspensions-rose-45-with-just-10-states-driving-most-of-the-surge/",
-      "published": "2026-12-17T17:30:00+00:00",
-      "summary": "Exclusionary discipline in preschools is on the rise, according to a recent analysis of newly released federal data, which showed a 45% jump in suspensions between the 2021-22 and 2023-24 school years.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+      "published": "2026-12-18T10:00:00+00:00",
+      "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Schools are rethinking use of technology in schools, limiting screen time",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
+      "published": "2026-12-18T09:08:18+00:00",
+      "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8
     },
     {
@@ -115,26 +135,6 @@
       "summary": "With apologies to literary teachers everywhere The post Judging the Fictional Books of Grand Theft Auto VI By Their Covers appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
       "score": 8
-    },
-    {
-      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-      "published": "2026-12-17T16:00:00+00:00",
-      "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Franco’s Ghost Still Haunts Spain",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/francos-ghost-still-haunts-spain/",
-      "published": "2026-12-17T13:30:03+00:00",
-      "summary": "Marco De Angelis Spain’s fascist past rises again, emboldened by today’s far right. The post Franco’s Ghost Still Haunts Spain appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 7
     }
   ],
   "youtube": [
@@ -150,15 +150,15 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "published": "2026-12-15T12:39:27+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "title": "The \"Perfect Engineer\" Paradox - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=ktygDFEXmF0",
+      "published": "2026-12-18T13:00:29+00:00",
+      "summary": "Even with the best engineering, distributed systems can encounter problems. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "The \"Heisen-bug\" Mystery - Computerphile",
@@ -190,8 +190,8 @@
       "published": "2026-12-17T23:30:03+00:00",
       "summary": "Amanda Seyfried joins WIRED to answer her most searched questions on Google.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Amanda Seyfried Answers The Web's Most Searched Questions",
@@ -267,8 +267,8 @@
       "published": "2026-12-17T22:00:40+00:00",
       "summary": "Legislation requiring the release of more Jeffrey Epstein files is now law. Both the House and Senate voted overwhelmingly today to override President Trump’s veto, in a rare break with the president by a Republican-controlled Congress.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Arab Israelis targeted as protests break out across Israel over new government",
@@ -278,8 +278,8 @@
       "published": "2026-12-17T18:52:16+00:00",
       "summary": "In Israel, just days after a new government took office, a wave of violent protests has broken out, with some rioters targeting Arab citizens.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Dolly Parton’s musical sells out in its first week on Broadway",
@@ -443,7 +443,7 @@
       "published": "2026-12-18T01:21:34+00:00",
       "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10,
+      "score": 9,
       "verdict": "Watch it"
     },
     {
@@ -454,8 +454,8 @@
       "published": "2026-12-17T20:11:47+00:00",
       "summary": "This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Yahtzee's Best of the Worst Franchise Games | Semi-Ramblomatic",
@@ -533,7 +533,7 @@
       "published": "2026-12-17T17:10:38+00:00",
       "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
+      "score": 8,
       "verdict": "Looks promising"
     },
     {
@@ -947,6 +947,6 @@
     "mainCount": 13,
     "youtubeCount": 35,
     "trailerCount": 28,
-    "sourceCount": 22
+    "sourceCount": 23
   }
 }

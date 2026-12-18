@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-18T05:00:03.889167Z
+Generated: 2026-12-18T14:00:02.545536Z
 
-Today's sweep leans toward CS education / AI policy, Democracy / press freedom, AI / computing. The strongest items in this run are Meta’s massive AI data center is putting Congress’ new permitting law to the test, People are going viral turning GPT-6.3 Astra into a surveillance machine, and Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’.
+Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given, Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level, and Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit.
 
 ## Briefing
 
@@ -33,34 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Meta’s massive AI data center is putting Congress’ new permitting law to the test [10/10]
-**Source:** The Verge  
+### 1. Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given [10/10]
+**Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.
+Well, that's bound to have done it.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
+Link: https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given
 
-### 2. People are going viral turning GPT-6.3 Astra into a surveillance machine [10/10]
-**Source:** The Verge  
+### 2. Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Fresh off its thumping RPS Advent Calendar success – eighth from top, hell yeah – stunty train-flipper Denshattack has given itself the Christmas pressie of its first major update since September.
+
+Link: https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level
+
+### 3. Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+Nothing gets students to start thinking differently about the importance of regular attendance quite like $100, apparently.
+
+Link: https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/
+
+### 4. The shocking methane math of the data center boom [10/10]
+**Source:** MIT Technology Review  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would…
+In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
+Link: https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
 
-### 3. Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’ [10/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department…
-
-Link: https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/
-
-### 4. Googlebooks are getting a new Apps Lab for running Linux apps [10/10]
+### 5. Googlebooks are getting a new Apps Lab for running Linux apps [10/10]
 **Source:** The Verge  
 **Category:** Linux / anti-obsolescence  
 **Why it matters:** Relevant to humane computing, open-source practice, and repairability.
@@ -69,16 +78,25 @@ Googlebooks just got an early preview of a new Apps Lab feature that lets you ru
 
 Link: https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
 
-### 5. Opinion: We Are Waiting Too Long to Find Kids in Distress [10/10]
+### 6. The Download: Changing Hollywood’s longevity narrative [9/10]
+**Source:** MIT Technology Review  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.
+
+Link: https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
+
+### 7. Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’ [9/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
 
-Every school in America has a plan for the day a student brings a gun to school: lockdown drills, armed school resource officers and behavioral threat assessment teams.
+Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department…
 
-Link: https://www.the74million.org/article/we-are-waiting-too-long-to-find-kids-in-distress/
+Link: https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/
 
-### 6. Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack? [9/10]
+### 8. Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack? [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -87,34 +105,34 @@ Clutch is bringing story to racing games. I'd say it's bringing story back to ra
 
 Link: https://www.eurogamer.net/clutch-forza-horizon-devs-preview
 
-### 7. Open models had a moment this year: Here's what you need to know about them. [9/10]
-**Source:** Ars Technica  
-**Category:** AI / open models  
-**Why it matters:** Relevant to local models, open tooling, and hands-on experimentation.
+### 9. More Tech Outages Are Coming. Here’s What Washington Must Do. [8/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Experts explain why open models don’t work quite like open source software.
+Alex Bores Government leaders must prioritize these four solutions to protect Americans from the significant threats posed by unregulated AI. The post More Tech Outages Are Coming. Here’s What Washington Must Do.
 
-Link: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/
+Link: https://www.thenation.com/article/society/tech-outages-washington/
 
-### 8. A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have [8/10]
+### 10. Measles, AI and robots, unspent HIV money: Our top global health stories of 2026 [8/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.
+
+Link: https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026
+
+### 11. Schools are rethinking use of technology in schools, limiting screen time [8/10]
 **Source:** NPR Tech  
 **Category:** Science / computing  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.
+School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.
 
-Link: https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have
+Link: https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time
 
-### 9. Preschool Suspensions Rose 45% With Just 10 States Driving Most of the Surge [8/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Exclusionary discipline in preschools is on the rise, according to a recent analysis of newly released federal data, which showed a 45% jump in suspensions between the 2021-22 and 2023-24 school years.
-
-Link: https://www.the74million.org/zero2eight/preschool-suspensions-rose-45-with-just-10-states-driving-most-of-the-surge/
-
-### 10. Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI [8/10]
+### 12. Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
@@ -123,7 +141,7 @@ Meta’s plan to get millions of books and then scan and destroy them to train A
 
 Link: https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/
 
-### 11. Judging the Fictional Books of Grand Theft Auto VI By Their Covers [8/10]
+### 13. Judging the Fictional Books of Grand Theft Auto VI By Their Covers [8/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -131,24 +149,6 @@ Link: https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-b
 With apologies to literary teachers everywhere The post Judging the Fictional Books of Grand Theft Auto VI By Their Covers appeared first on Reactor .
 
 Link: https://reactormag.com/judging-the-fictional-books-of-grand-theft-auto-vi-by-their-covers/
-
-### 12. After taking abortion pills, most who go to the doctor want to know the drugs worked [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.
-
-Link: https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher
-
-### 13. Franco’s Ghost Still Haunts Spain [7/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Marco De Angelis Spain’s fascist past rises again, emboldened by today’s far right. The post Franco’s Ghost Still Haunts Spain appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/francos-ghost-still-haunts-spain/
 
 ## YouTube
 
@@ -161,14 +161,14 @@ Link: https://www.thenation.com/article/politics/francos-ghost-still-haunts-spai
 
 Link: https://www.youtube.com/watch?v=WsdgTvE8N4A
 
-### OpenAI’s GPT 6.3 Astra Is Getting Harder To Control [8/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
+### The "Perfect Engineer" Paradox - Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.
+Even with the best engineering, distributed systems can encounter problems. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.
 
-Link: https://www.youtube.com/watch?v=OvlxQGTuwow
+Link: https://www.youtube.com/watch?v=ktygDFEXmF0
 
 ### The "Heisen-bug" Mystery - Computerphile [6/10]
 **Creator:** Computerphile  
@@ -188,9 +188,9 @@ Why does a system work perfectly in July but crash completely in November? Dr. R
 
 Link: https://www.youtube.com/watch?v=ePvpdsQUFqQ
 
-### Cher is Amanda Seyfried's Grandma, Didn't You Know? [9/10]
+### Cher is Amanda Seyfried's Grandma, Didn't You Know? [8/10]
 **Creator:** WIRED  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Amanda Seyfried joins WIRED to answer her most searched questions on Google.
@@ -251,18 +251,18 @@ Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the
 
 Link: https://www.youtube.com/watch?v=JJMVmlauiqU
 
-### Congress overwhelmingly votes to override Trump’s veto of Epstein transparency law [7/10]
+### Congress overwhelmingly votes to override Trump’s veto of Epstein transparency law [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 Legislation requiring the release of more Jeffrey Epstein files is now law. Both the House and Senate voted overwhelmingly today to override President Trump’s veto, in a rare break with the president by a Republican-controlled Congress.
 
 Link: https://www.youtube.com/watch?v=AKiCZDVmKdc
 
-### Arab Israelis targeted as protests break out across Israel over new government [9/10]
+### Arab Israelis targeted as protests break out across Israel over new government [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 In Israel, just days after a new government took office, a wave of violent protests has broken out, with some rioters targeting Arab citizens.
@@ -395,7 +395,7 @@ Link: https://www.youtube.com/watch?v=VHPMWXcyBYI
 
 Link: https://www.youtube.com/watch?v=WfPPe8WpnKc
 
-### The Video Game Highs and Lows of 2026 | Firelink Podcast [10/10]
+### The Video Game Highs and Lows of 2026 | Firelink Podcast [9/10]
 **Creator:** Second Wind  
 **Verdict:** Watch it  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
@@ -404,9 +404,9 @@ This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, 
 
 Link: https://www.youtube.com/watch?v=vyZnSMJCpgQ
 
-### Playing More Queen's Domain, a Very Enjoyable Video Game w/ Jack and Jess [9/10]
+### Playing More Queen's Domain, a Very Enjoyable Video Game w/ Jack and Jess [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
@@ -496,7 +496,7 @@ Link: https://www.youtube.com/watch?v=E0ZBVWv4YDk
 
 ## Trailers / Previews
 
-### JUMANJI: OPEN WORLD - Final Trailer (4K) [9/10]
+### JUMANJI: OPEN WORLD - Final Trailer (4K) [8/10]
 **Source:** Sony Pictures Entertainment  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
