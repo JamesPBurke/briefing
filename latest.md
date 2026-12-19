@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-19T05:00:02.160893Z
+Generated: 2026-12-19T14:00:02.421761Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Security / computing. The strongest items in this run are ChatGPT’s Skydive voice control is now on Windows, FTC and DOJ say that reverse acquihires need to go through antitrust review, and Mom sues Google, says Gemini urged teen daughter to run away.
+Today's sweep leans toward Democracy / press freedom, Games / criticism, Education / pedagogy. The strongest items in this run are An Outlast movie is once again in the works, These widows lost nearly everything. They want to ensure that never happens to others, and At Pasadena Unified, TK Students ‘Wiggle It Out’ in New Music Program.
 
 ## Briefing
 
@@ -33,7 +33,43 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. ChatGPT’s Skydive voice control is now on Windows [10/10]
+### 1. An Outlast movie is once again in the works [10/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more
+
+Link: https://www.eurogamer.net/outlast-movie-neon-jt-petty
+
+### 2. These widows lost nearly everything. They want to ensure that never happens to others [10/10]
+**Source:** NPR Health  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
+
+Link: https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya
+
+### 3. At Pasadena Unified, TK Students ‘Wiggle It Out’ in New Music Program [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+On a recent morning at Daniel Webster Elementary in Pasadena, Vanessa Palomino walked into her prekindergarten classroom carrying a shaker in one hand and a beloved pig puppet named Nacho in the other.
+
+Link: https://www.the74million.org/zero2eight/at-pasadena-unified-tk-students-wiggle-it-out-in-new-music-program/
+
+### 4. Former employees say OpenAI and Anthropic prioritized winning over safety [10/10]
+**Source:** NPR Tech  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.
+
+Link: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+
+### 5. ChatGPT’s Skydive voice control is now on Windows [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -42,7 +78,7 @@ OpenAI just launched its Skydive voice control mode for computers on macOS earli
 
 Link: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 
-### 2. FTC and DOJ say that reverse acquihires need to go through antitrust review [10/10]
+### 6. FTC and DOJ say that reverse acquihires need to go through antitrust review [10/10]
 **Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
@@ -51,16 +87,7 @@ Deals where one company acquires both talent and technology from another have be
 
 Link: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 
-### 3. Mom sues Google, says Gemini urged teen daughter to run away [10/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
-
-Link: https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
-
-### 4. State Department takes systems offline amid cybersecurity investigation [10/10]
+### 7. State Department takes systems offline amid cybersecurity investigation [10/10]
 **Source:** Ars Technica  
 **Category:** Security / computing  
 **Why it matters:** Relevant to systems, infrastructure, and technical risk.
@@ -69,68 +96,41 @@ The shutdown comes amid active exploitation of a critical Windows flaw.
 
 Link: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
 
-### 5. Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits [10/10]
-**Source:** The 74  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organizations in an effort to collect and award funding from the new Federal Scholarship Tax Credit.
-
-Link: https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits/
-
-### 6. Linux app support fixes one of the Googlebooks’ biggest problems [9/10]
-**Source:** The Verge  
+### 8. Trump aims to cement lax methane rules for oil and gas [9/10]
+**Source:** Ars Technica  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.
+The administration hopes to end a long battle over emissions from oilfield infrastructure.
 
-Link: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+Link: https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/
 
-### 7. Colorado District Spent Federal English Learner Funds on Teachers’ Grad School [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+### 9. How Corporate Ads Are Keeping College Newspapers Afloat [9/10]
+**Source:** The Nation  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
 
-Denver’s Cherry Creek School District, beset by financial scandals and the resignations and firing of top administrators, spent nearly $270,000 in federal money meant for English learners to pay for teachers’ graduate studies, records show.
+Genevieve Morrison Corporate ads create an uncomfortable tradeoff for student journalists—many of the full page ads are for AI companies. The post How Corporate Ads Are Keeping College Newspapers Afloat appeared first on The Nation .
 
-Link: https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school/
+Link: https://www.thenation.com/article/society/corporate-ads-college-newspaper-ai-gemini/
 
-### 8. BioShock co-creator Ken Levine reckons AI can remove "incredibly tedious steps" of game dev, but is less interested in the tech as a creative tool [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the "incredibly tedious" parts of game development, though he seems less enthusiastic about…
-
-Link: https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps
-
-### 9. An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development [8/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-*chanting* PLANTS! PLANTS! PLANTS! The post An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development appeared first on Reactor .
-
-Link: https://reactormag.com/violet-thistlewaite-is-not-a-villain-anymore-adaptation/
-
-### 10. Behind the Blog: Internet Road Rage [8/10]
+### 10. Dog and Human Behavior Come From the Same Genes, Scientists Discover [8/10]
 **Source:** 404 Media  
 **Category:** Tech / media  
 **Why it matters:** Relevant to your current interest graph.
 
-Who gets invited to the White House, and who gets raided by the FBI?
+Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
 
-Link: https://www.404media.co/behind-the-blog-internet-road-rage/
+Link: https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/
 
-### 11. Trump’s Retributive Impulses Remain Intact Post-Midterms [8/10]
+### 11. The Hidden Violence of Prison Healthcare [8/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Sasha Abramsky Not backing down from Trump’s fight against those who protest his agenda, the administration froze FEMA aid to Minnesota and ramped-up efforts to deport certain refugees.
+Kwaneta Harris, Deborah Zalesne Over the past two years, an incarcerated journalist reported on the disastrous conditions of and violence against her fellow female prisoners in Texas.
 
-Link: https://www.thenation.com/article/politics/trump-impulses-after-midterms/
+Link: https://www.thenation.com/article/society/the-hidden-violence-of-prison-healthcare/
 
 ### 12. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy [8/10]
 **Source:** NPR Tech  
@@ -141,25 +141,16 @@ Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house c
 
 Link: https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
 
-### 13. Measles, AI and robots, unspent HIV money: Our top global health stories of 2026 [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
+### 13. An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development [7/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.
+*chanting* PLANTS! PLANTS! PLANTS! The post An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development appeared first on Reactor .
 
-Link: https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026
+Link: https://reactormag.com/violet-thistlewaite-is-not-a-villain-anymore-adaptation/
 
 ## YouTube
-
-### DeepSeek’s New AI: This Is Where It Gets Insane [7/10]
-**Creator:** Two Minute Papers  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.
-
-Link: https://www.youtube.com/watch?v=WsdgTvE8N4A
 
 ### ROOT ACCESS IN SECONDS? 😱 - Computerphile [9/10]
 **Creator:** Computerphile  
@@ -215,9 +206,9 @@ AI slop is littering your feed and spreading misinformation, so WIRED’s here t
 
 Link: https://www.youtube.com/watch?v=rbKy8bPJkPY
 
-### Mathematician Fact Checks Math Slop [8/10]
+### Mathematician Fact Checks Math Slop [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.
@@ -269,18 +260,18 @@ Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the
 
 Link: https://www.youtube.com/watch?v=n5p7Q0TyoG4
 
-### These “ghost houses” aren’t spooky, just clever [7/10]
+### These “ghost houses” aren’t spooky, just clever [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them "ghost houses."
 
 Link: https://www.youtube.com/watch?v=_SdUTy1rypo
 
-### National park visitors can now carry guns in shops and visitor centers [9/10]
+### National park visitors can now carry guns in shops and visitor centers [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Firearms are now allowed in national park visitor centers and other indoor spaces, as long as state law is being followed.⁠ ⁠ The National Park Service announced this week that it wanted to better align itself with a recent U.S.
@@ -359,9 +350,9 @@ Link: https://www.youtube.com/watch?v=eza6MCnFZno
 
 Link: https://www.youtube.com/watch?v=6iG6a4kAKLM
 
-### Is Judas Actually The New BioShock Game We've Been Waiting For? [9/10]
+### Is Judas Actually The New BioShock Game We've Been Waiting For? [8/10]
 **Creator:** Digital Foundry  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
