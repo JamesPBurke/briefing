@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-18T14:00:02.545536Z
+Generated: 2026-12-19T05:00:02.160893Z
 
-Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given, Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level, and Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit.
+Today's sweep leans toward Democracy / press freedom, AI / computing, Security / computing. The strongest items in this run are ChatGPT’s Skydive voice control is now on Windows, FTC and DOJ say that reverse acquihires need to go through antitrust review, and Mom sues Google, says Gemini urged teen daughter to run away.
 
 ## Briefing
 
@@ -33,88 +33,115 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given [10/10]
-**Source:** Rock Paper Shotgun  
+### 1. ChatGPT’s Skydive voice control is now on Windows [10/10]
+**Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Well, that's bound to have done it.
+OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.
 
-Link: https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given
+Link: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 
-### 2. Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level [10/10]
-**Source:** Rock Paper Shotgun  
+### 2. FTC and DOJ say that reverse acquihires need to go through antitrust review [10/10]
+**Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Fresh off its thumping RPS Advent Calendar success – eighth from top, hell yeah – stunty train-flipper Denshattack has given itself the Christmas pressie of its first major update since September.
+Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.
 
-Link: https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level
+Link: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 
-### 3. Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit [10/10]
+### 3. Mom sues Google, says Gemini urged teen daughter to run away [10/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”
+
+Link: https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+
+### 4. State Department takes systems offline amid cybersecurity investigation [10/10]
+**Source:** Ars Technica  
+**Category:** Security / computing  
+**Why it matters:** Relevant to systems, infrastructure, and technical risk.
+
+The shutdown comes amid active exploitation of a critical Windows flaw.
+
+Link: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
+
+### 5. Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits [10/10]
+**Source:** The 74  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organizations in an effort to collect and award funding from the new Federal Scholarship Tax Credit.
+
+Link: https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits/
+
+### 6. Linux app support fixes one of the Googlebooks’ biggest problems [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.
+
+Link: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+
+### 7. Colorado District Spent Federal English Learner Funds on Teachers’ Grad School [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-Nothing gets students to start thinking differently about the importance of regular attendance quite like $100, apparently.
+Denver’s Cherry Creek School District, beset by financial scandals and the resignations and firing of top administrators, spent nearly $270,000 in federal money meant for English learners to pay for teachers’ graduate studies, records show.
 
-Link: https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/
+Link: https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school/
 
-### 4. The shocking methane math of the data center boom [10/10]
-**Source:** MIT Technology Review  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.
-
-Link: https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
-
-### 5. Googlebooks are getting a new Apps Lab for running Linux apps [10/10]
-**Source:** The Verge  
-**Category:** Linux / anti-obsolescence  
-**Why it matters:** Relevant to humane computing, open-source practice, and repairability.
-
-Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app.
-
-Link: https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
-
-### 6. The Download: Changing Hollywood’s longevity narrative [9/10]
-**Source:** MIT Technology Review  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.
-
-Link: https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
-
-### 7. Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’ [9/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department…
-
-Link: https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/
-
-### 8. Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack? [9/10]
+### 8. BioShock co-creator Ken Levine reckons AI can remove "incredibly tedious steps" of game dev, but is less interested in the tech as a creative tool [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? They had some bad ones.
+Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the "incredibly tedious" parts of game development, though he seems less enthusiastic about…
 
-Link: https://www.eurogamer.net/clutch-forza-horizon-devs-preview
+Link: https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps
 
-### 9. More Tech Outages Are Coming. Here’s What Washington Must Do. [8/10]
+### 9. An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development [8/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+
+*chanting* PLANTS! PLANTS! PLANTS! The post An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development appeared first on Reactor .
+
+Link: https://reactormag.com/violet-thistlewaite-is-not-a-villain-anymore-adaptation/
+
+### 10. Behind the Blog: Internet Road Rage [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
+
+Who gets invited to the White House, and who gets raided by the FBI?
+
+Link: https://www.404media.co/behind-the-blog-internet-road-rage/
+
+### 11. Trump’s Retributive Impulses Remain Intact Post-Midterms [8/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Alex Bores Government leaders must prioritize these four solutions to protect Americans from the significant threats posed by unregulated AI. The post More Tech Outages Are Coming. Here’s What Washington Must Do.
+Sasha Abramsky Not backing down from Trump’s fight against those who protest his agenda, the administration froze FEMA aid to Minnesota and ramped-up efforts to deport certain refugees.
 
-Link: https://www.thenation.com/article/society/tech-outages-washington/
+Link: https://www.thenation.com/article/politics/trump-impulses-after-midterms/
 
-### 10. Measles, AI and robots, unspent HIV money: Our top global health stories of 2026 [8/10]
+### 12. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy [8/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.
+
+Link: https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
+
+### 13. Measles, AI and robots, unspent HIV money: Our top global health stories of 2026 [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
@@ -122,33 +149,6 @@ Link: https://www.thenation.com/article/society/tech-outages-washington/
 Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.
 
 Link: https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026
-
-### 11. Schools are rethinking use of technology in schools, limiting screen time [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.
-
-Link: https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time
-
-### 12. Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI [8/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-Meta’s plan to get millions of books and then scan and destroy them to train AI; a new infinite scroll doom; and a piracy kingpin.
-
-Link: https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/
-
-### 13. Judging the Fictional Books of Grand Theft Auto VI By Their Covers [8/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-With apologies to literary teachers everywhere The post Judging the Fictional Books of Grand Theft Auto VI By Their Covers appeared first on Reactor .
-
-Link: https://reactormag.com/judging-the-fictional-books-of-grand-theft-auto-vi-by-their-covers/
 
 ## YouTube
 
@@ -161,9 +161,27 @@ Link: https://reactormag.com/judging-the-fictional-books-of-grand-theft-auto-vi-
 
 Link: https://www.youtube.com/watch?v=WsdgTvE8N4A
 
-### The "Perfect Engineer" Paradox - Computerphile [7/10]
+### ROOT ACCESS IN SECONDS? 😱 - Computerphile [9/10]
 **Creator:** Computerphile  
-**Verdict:** Probably worth watching  
+**Verdict:** Watch it  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street.
+
+Link: https://www.youtube.com/watch?v=EHzi9AIwm7I
+
+### Root Access in One Second: Linux Dirty Wrap - Computerphile [9/10]
+**Creator:** Computerphile  
+**Verdict:** Watch it  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the "Dirty Wrap" exploit—a local privilege escalation vulnerability.
+
+Link: https://www.youtube.com/watch?v=GjPUCgL7YdA
+
+### The "Perfect Engineer" Paradox - Computerphile [6/10]
+**Creator:** Computerphile  
+**Verdict:** Summary is enough  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Even with the best engineering, distributed systems can encounter problems. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.
@@ -188,18 +206,36 @@ Why does a system work perfectly in July but crash completely in November? Dr. R
 
 Link: https://www.youtube.com/watch?v=ePvpdsQUFqQ
 
-### Cher is Amanda Seyfried's Grandma, Didn't You Know? [8/10]
+### Math To Impress Your Crush [8/10]
 **Creator:** WIRED  
 **Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.
+
+Link: https://www.youtube.com/watch?v=rbKy8bPJkPY
+
+### Mathematician Fact Checks Math Slop [8/10]
+**Creator:** WIRED  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.
+
+Link: https://www.youtube.com/watch?v=oXChD2e4Dmo
+
+### Cher is Amanda Seyfried's Grandma, Didn't You Know? [7/10]
+**Creator:** WIRED  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Amanda Seyfried joins WIRED to answer her most searched questions on Google.
 
 Link: https://www.youtube.com/watch?v=l4pXXhvUpEo
 
-### Amanda Seyfried Answers The Web's Most Searched Questions [8/10]
+### Amanda Seyfried Answers The Web's Most Searched Questions [7/10]
 **Creator:** WIRED  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Amanda Seyfried joins WIRED to answer her most searched questions on Google.
@@ -233,23 +269,32 @@ Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the
 
 Link: https://www.youtube.com/watch?v=n5p7Q0TyoG4
 
-### Toilet Paper Math [7/10]
-**Creator:** WIRED  
+### These “ghost houses” aren’t spooky, just clever [7/10]
+**Creator:** NPR  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
+In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them "ghost houses."
 
-Link: https://www.youtube.com/watch?v=MyjsdK2kvD0
+Link: https://www.youtube.com/watch?v=_SdUTy1rypo
 
-### Mathematician Answers Math Questions [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
+### National park visitors can now carry guns in shops and visitor centers [9/10]
+**Creator:** NPR  
+**Verdict:** Watch it  
 **Why it matters:** Relevant to your current interest graph.
 
-Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
+Firearms are now allowed in national park visitor centers and other indoor spaces, as long as state law is being followed.⁠ ⁠ The National Park Service announced this week that it wanted to better align itself with a recent U.S.
 
-Link: https://www.youtube.com/watch?v=JJMVmlauiqU
+Link: https://www.youtube.com/watch?v=yxG8ajTSN-g
+
+### European Union fines TikTok $2 billion, claiming it’s 'addictive design’ can be harmful to children [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+The European Union has hit TikTok with the biggest fine ever under the bloc’s digital services legislation.
+
+Link: https://www.youtube.com/watch?v=CiD1HpCAC-M
 
 ### Congress overwhelmingly votes to override Trump’s veto of Epstein transparency law [6/10]
 **Creator:** NPR  
@@ -269,9 +314,9 @@ In Israel, just days after a new government took office, a wave of violent prote
 
 Link: https://www.youtube.com/watch?v=O1IqHXQcDsY
 
-### Dolly Parton’s musical sells out in its first week on Broadway [7/10]
+### Dolly Parton’s musical sells out in its first week on Broadway [6/10]
 **Creator:** NPR  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to your current interest graph.
 
 As Broadway’s fall season comes to an end, a new musical featuring the music and life story of Dolly Parton sold out in its first week.
@@ -296,54 +341,54 @@ NASA astronaut Anil Menon ran a marathon this month – while circling the earth
 
 Link: https://www.youtube.com/watch?v=Cj5i5cU0Dsk
 
-### Talarico criticized for sermon saying ICE would arrest the Holy Family [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Texas Senator-elect James Talarico is being criticized — including by the Trump administration — for a sermon he delivered Sunday.
-
-Link: https://www.youtube.com/watch?v=xWEaPP1lCUE
-
-### Federal agent charged with murder in Minneapolis nurse Alex Pretti’s January death [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Prosecutors in Minnesota have charged a Border Patrol agent, 44-year-old Jesus Ochoa, with two counts of second degree murder in the killing of Alex Pretti, the Minneapolis nurse shot during the immigration enforcement surge there last…
-
-Link: https://www.youtube.com/watch?v=m9y3cLGkFDY
-
-### Here are some of NPR’s favorite books of the year on Books We Love [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-What do animals and humans owe each other? That’s the central question of Ray Nayler’s “Palaces of the Crow,” one of Andrew Limbong’s favorite books of the year.
-
-Link: https://www.youtube.com/watch?v=c9Lr9Qrk91c
-
-### DF Retro's 12 Days of Phoenix #5: Combat Ace [7/10]
+### DF Retro's 12 Days of Phoenix #6: Street Warrior [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
 
-Link: https://www.youtube.com/watch?v=KHTVGSTHRUg
+Link: https://www.youtube.com/watch?v=eza6MCnFZno
 
-### Tekken Boss Vents On Xbox Series S Limitations - Does He Have A Point? [7/10]
+### BioShock Remake/Memento Mori - The Franchise Returns So What Do We Think? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=6iG6a4kAKLM
+
+### Is Judas Actually The New BioShock Game We've Been Waiting For? [9/10]
+**Creator:** Digital Foundry  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=ru5Z5MSYOWo
+
+### DF Retro's 12 Days of Phoenix #5: Combat Ace [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
+
+Link: https://www.youtube.com/watch?v=KHTVGSTHRUg
+
+### Tekken Boss Vents On Xbox Series S Limitations - Does He Have A Point? [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
 
 Link: https://www.youtube.com/watch?v=D3xjrT6TLhc
 
-### RTX Rubin Chip Scaling: Will RTX 6080 Be Closer To 6090 In Performance Terms? [7/10]
+### RTX Rubin Chip Scaling: Will RTX 6080 Be Closer To 6090 In Performance Terms? [6/10]
 **Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -368,36 +413,9 @@ Link: https://www.youtube.com/watch?v=wSEP3Fz2V90
 
 Link: https://www.youtube.com/watch?v=Ge7WrN1oKTo
 
-### The Witcher 4's Brand New Trailer: Will The Final Game Look Like This? [9/10]
-**Creator:** Digital Foundry  
-**Verdict:** Watch it  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=agWDZ1Ssfik
-
-### DF Retro's 12 Days of Phoenix #3: Moto X Maniac [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=VHPMWXcyBYI
-
-### Which Games Got The Best PS5 Pro Upgrades In 2026? [8/10]
-**Creator:** Digital Foundry  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=WfPPe8WpnKc
-
-### The Video Game Highs and Lows of 2026 | Firelink Podcast [9/10]
+### The Video Game Highs and Lows of 2026 | Firelink Podcast [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
@@ -413,9 +431,9 @@ This video is brought to you by Willow's Trail, a mystery adventure game played 
 
 Link: https://www.youtube.com/watch?v=ZkXcuMerQpM
 
-### Yahtzee's Best of the Worst Franchise Games | Semi-Ramblomatic [9/10]
+### Yahtzee's Best of the Worst Franchise Games | Semi-Ramblomatic [8/10]
 **Creator:** Second Wind  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
 This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
@@ -448,24 +466,6 @@ Link: https://www.youtube.com/watch?v=FedQDjKUbrQ
 This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
 
 Link: https://www.youtube.com/watch?v=zqM59XuCaOU
-
-### We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess [6/10]
-**Creator:** Second Wind  
-**Verdict:** Summary is enough  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.
-
-Link: https://www.youtube.com/watch?v=SIGzCBn5AMM
-
-### Why It’s a Big Deal Robert Pattinson Is Playing Bond | The Backdrop [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
-
-Link: https://www.youtube.com/watch?v=E0ZBVWv4YDk
 
 ## Entertainment Recommendations
 
@@ -586,7 +586,7 @@ Check in for another season of terror. Hell Motel returns for Season 2. MURDER A
 
 Link: https://www.youtube.com/watch?v=7xbfPnly2Js
 
-### PLAY HOUSE | Official Trailer [10/10]
+### PLAY HOUSE | Official Trailer [9/10]
 **Source:** Blumhouse  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.

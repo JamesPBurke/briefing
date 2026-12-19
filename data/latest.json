@@ -1,99 +1,129 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-18T14:00:02.545536Z",
-  "generatedAtDisplay": "2026-12-18 09:00 AM EST",
+  "generatedAt": "2026-12-19T05:00:02.160893Z",
+  "generatedAtDisplay": "2026-12-19 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Education / pedagogy. The strongest items in this run are Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given, Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level, and Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, AI / computing, Security / computing. The strongest items in this run are ChatGPT’s Skydive voice control is now on Windows, FTC and DOJ say that reverse acquihires need to go through antitrust review, and Mom sues Google, says Gemini urged teen daughter to run away.",
   "mainItems": [
     {
-      "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
-      "source": "Rock Paper Shotgun",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
-      "published": "2026-12-18T12:15:00+00:00",
-      "summary": "Well, that's bound to have done it.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level",
-      "source": "Rock Paper Shotgun",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
       "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
-      "published": "2026-12-18T11:31:10+00:00",
-      "summary": "Fresh off its thumping RPS Advent Calendar success – eighth from top, hell yeah – stunty train-flipper Denshattack has given itself the Christmas pressie of its first major update since September.",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T22:37:33+00:00",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
     },
     {
-      "title": "Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "source": "Ars Technica",
+      "category": "Security / computing",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "published": "2026-12-18T20:48:59+00:00",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "whyItMatters": "Relevant to systems, infrastructure, and technical risk.",
+      "score": 10
+    },
+    {
+      "title": "Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits",
+      "source": "The 74",
+      "category": "Democracy / press freedom",
+      "url": "https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits/",
+      "published": "2026-12-18T19:30:00+00:00",
+      "summary": "Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organizations in an effort to collect and award funding from the new Federal Scholarship Tax Credit.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "published": "2026-12-18T23:47:42+00:00",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
       "source": "The 74",
       "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "Nothing gets students to start thinking differently about the importance of regular attendance quite like $100, apparently.",
+      "url": "https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school/",
+      "published": "2026-12-18T22:47:23+00:00",
+      "summary": "Denver’s Cherry Creek School District, beset by financial scandals and the resignations and firing of top administrators, spent nearly $270,000 in federal money meant for English learners to pay for teachers’ graduate studies, records show.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
-    },
-    {
-      "title": "The shocking methane math of the data center boom",
-      "source": "MIT Technology Review",
-      "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "published": "2026-12-18T10:00:00+00:00",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "source": "The Verge",
-      "category": "Linux / anti-obsolescence",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "published": "2026-12-17T22:00:03+00:00",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app.",
-      "whyItMatters": "Relevant to humane computing, open-source practice, and repairability.",
-      "score": 10
-    },
-    {
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "source": "MIT Technology Review",
-      "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "published": "2026-12-18T13:10:00+00:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
-      "title": "Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’",
-      "source": "The 74",
-      "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/",
-      "published": "2026-12-17T22:06:45+00:00",
-      "summary": "Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department…",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 9
-    },
-    {
-      "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
       "source": "Eurogamer",
       "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? They had some bad ones.",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "published": "2026-12-18T20:01:20+00:00",
+      "summary": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about…",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 9
     },
     {
-      "title": "More Tech Outages Are Coming. Here’s What Washington Must Do.",
+      "title": "An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development",
+      "source": "Reactor",
+      "category": "Sci-fi / horror",
+      "url": "https://reactormag.com/violet-thistlewaite-is-not-a-villain-anymore-adaptation/",
+      "published": "2026-12-18T20:23:18+00:00",
+      "summary": "*chanting* PLANTS! PLANTS! PLANTS! The post An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development appeared first on Reactor .",
+      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "score": 8
+    },
+    {
+      "title": "Behind the Blog: Internet Road Rage",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/behind-the-blog-internet-road-rage/",
+      "published": "2026-12-18T17:50:58+00:00",
+      "summary": "Who gets invited to the White House, and who gets raided by the FBI?",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "Trump’s Retributive Impulses Remain Intact Post-Midterms",
       "source": "The Nation",
       "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/society/tech-outages-washington/",
-      "published": "2026-12-18T10:00:02+00:00",
-      "summary": "Alex Bores Government leaders must prioritize these four solutions to protect Americans from the significant threats posed by unregulated AI. The post More Tech Outages Are Coming. Here’s What Washington Must Do.",
+      "url": "https://www.thenation.com/article/politics/trump-impulses-after-midterms/",
+      "published": "2026-12-18T17:31:50+00:00",
+      "summary": "Sasha Abramsky Not backing down from Trump’s fight against those who protest his agenda, the administration froze FEMA aid to Minnesota and ramped-up efforts to deport certain refugees.",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
+    },
+    {
+      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+      "published": "2026-12-18T14:01:47+00:00",
+      "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 8
     },
     {
@@ -104,36 +134,6 @@
       "published": "2026-12-18T10:00:00+00:00",
       "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Schools are rethinking use of technology in schools, limiting screen time",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
-      "published": "2026-12-18T09:08:18+00:00",
-      "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8
-    },
-    {
-      "title": "Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
-      "published": "2026-12-17T17:29:06+00:00",
-      "summary": "Meta’s plan to get millions of books and then scan and destroy them to train AI; a new infinite scroll doom; and a piracy kingpin.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Judging the Fictional Books of Grand Theft Auto VI By Their Covers",
-      "source": "Reactor",
-      "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/judging-the-fictional-books-of-grand-theft-auto-vi-by-their-covers/",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "With apologies to literary teachers everywhere The post Judging the Fictional Books of Grand Theft Auto VI By Their Covers appeared first on Reactor .",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
       "score": 8
     }
   ],
@@ -150,6 +150,28 @@
       "verdict": "Probably worth watching"
     },
     {
+      "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=EHzi9AIwm7I",
+      "published": "2026-12-18T15:30:28+00:00",
+      "summary": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA",
+      "published": "2026-12-18T15:15:01+00:00",
+      "summary": "Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the \"Dirty Wrap\" exploit—a local privilege escalation vulnerability.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
       "title": "The \"Perfect Engineer\" Paradox - Computerphile",
       "source": "Computerphile",
       "category": "Science / computing",
@@ -157,8 +179,8 @@
       "published": "2026-12-18T13:00:29+00:00",
       "summary": "Even with the best engineering, distributed systems can encounter problems. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "The \"Heisen-bug\" Mystery - Computerphile",
@@ -183,6 +205,28 @@
       "verdict": "Probably worth watching"
     },
     {
+      "title": "Math To Impress Your Crush",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=rbKy8bPJkPY",
+      "published": "2026-12-18T22:40:03+00:00",
+      "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Mathematician Fact Checks Math Slop",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=oXChD2e4Dmo",
+      "published": "2026-12-18T17:00:14+00:00",
+      "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
       "title": "Cher is Amanda Seyfried's Grandma, Didn't You Know?",
       "source": "WIRED",
       "category": "Tech / media",
@@ -190,8 +234,8 @@
       "published": "2026-12-17T23:30:03+00:00",
       "summary": "Amanda Seyfried joins WIRED to answer her most searched questions on Google.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Amanda Seyfried Answers The Web's Most Searched Questions",
@@ -201,8 +245,8 @@
       "published": "2026-12-17T17:02:05+00:00",
       "summary": "Amanda Seyfried joins WIRED to answer her most searched questions on Google.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Why Can't You Divide by Zero?",
@@ -238,26 +282,37 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Toilet Paper Math",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=MyjsdK2kvD0",
-      "published": "2026-12-15T22:15:03+00:00",
-      "summary": "Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.",
+      "title": "These “ghost houses” aren’t spooky, just clever",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=_SdUTy1rypo",
+      "published": "2026-12-18T20:00:30+00:00",
+      "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Mathematician Answers Math Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=JJMVmlauiqU",
-      "published": "2026-12-15T17:00:05+00:00",
-      "summary": "Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.",
+      "title": "National park visitors can now carry guns in shops and visitor centers",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=yxG8ajTSN-g",
+      "published": "2026-12-18T17:00:41+00:00",
+      "summary": "Firearms are now allowed in national park visitor centers and other indoor spaces, as long as state law is being followed.⁠ ⁠ The National Park Service announced this week that it wanted to better align itself with a recent U.S.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "European Union fines TikTok $2 billion, claiming it’s 'addictive design’ can be harmful to children",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=CiD1HpCAC-M",
+      "published": "2026-12-18T15:40:31+00:00",
+      "summary": "The European Union has hit TikTok with the biggest fine ever under the bloc’s digital services legislation.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Congress overwhelmingly votes to override Trump’s veto of Epstein transparency law",
@@ -289,8 +344,8 @@
       "published": "2026-12-17T18:00:40+00:00",
       "summary": "As Broadway’s fall season comes to an end, a new musical featuring the music and life story of Dolly Parton sold out in its first week.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Beloved Jerusalem bread officially recognized by UNESCO",
@@ -315,37 +370,37 @@
       "verdict": "Worth watching"
     },
     {
-      "title": "Talarico criticized for sermon saying ICE would arrest the Holy Family",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=xWEaPP1lCUE",
-      "published": "2026-12-16T17:30:41+00:00",
-      "summary": "Texas Senator-elect James Talarico is being criticized — including by the Trump administration — for a sermon he delivered Sunday.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "title": "DF Retro's 12 Days of Phoenix #6: Street Warrior",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=eza6MCnFZno",
+      "published": "2026-12-18T19:00:22+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
-      "title": "Federal agent charged with murder in Minneapolis nurse Alex Pretti’s January death",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=m9y3cLGkFDY",
-      "published": "2026-12-16T16:05:27+00:00",
-      "summary": "Prosecutors in Minnesota have charged a Border Patrol agent, 44-year-old Jesus Ochoa, with two counts of second degree murder in the killing of Alex Pretti, the Minneapolis nurse shot during the immigration enforcement surge there last…",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "title": "BioShock Remake/Memento Mori - The Franchise Returns So What Do We Think?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=6iG6a4kAKLM",
+      "published": "2026-12-18T17:00:18+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
-      "title": "Here are some of NPR’s favorite books of the year on Books We Love",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=c9Lr9Qrk91c",
-      "published": "2026-12-15T20:00:27+00:00",
-      "summary": "What do animals and humans owe each other? That’s the central question of Ray Nayler’s “Palaces of the Crow,” one of Andrew Limbong’s favorite books of the year.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
+      "title": "Is Judas Actually The New BioShock Game We've Been Waiting For?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=ru5Z5MSYOWo",
+      "published": "2026-12-18T17:00:17+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "DF Retro's 12 Days of Phoenix #5: Combat Ace",
@@ -355,8 +410,8 @@
       "published": "2026-12-17T19:00:08+00:00",
       "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Tekken Boss Vents On Xbox Series S Limitations - Does He Have A Point?",
@@ -366,8 +421,8 @@
       "published": "2026-12-17T18:00:02+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "RTX Rubin Chip Scaling: Will RTX 6080 Be Closer To 6090 In Performance Terms?",
@@ -377,8 +432,8 @@
       "published": "2026-12-17T17:00:26+00:00",
       "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
       "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "DF Retro's 12 Days of Phoenix #4: Dynamite 100",
@@ -403,39 +458,6 @@
       "verdict": "Summary is enough"
     },
     {
-      "title": "The Witcher 4's Brand New Trailer: Will The Final Game Look Like This?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=agWDZ1Ssfik",
-      "published": "2026-12-16T17:00:03+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #3: Moto X Maniac",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=VHPMWXcyBYI",
-      "published": "2026-12-15T19:00:31+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Which Games Got The Best PS5 Pro Upgrades In 2026?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=WfPPe8WpnKc",
-      "published": "2026-12-15T17:00:14+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
       "title": "The Video Game Highs and Lows of 2026 | Firelink Podcast",
       "source": "Second Wind",
       "category": "Games / criticism",
@@ -443,8 +465,8 @@
       "published": "2026-12-18T01:21:34+00:00",
       "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Playing More Queen's Domain, a Very Enjoyable Video Game w/ Jack and Jess",
@@ -465,8 +487,8 @@
       "published": "2026-12-17T16:00:02+00:00",
       "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Finishing Gears of War: E-Day Co-op OR ELSE w/ KC and Marty - Part 6",
@@ -497,28 +519,6 @@
       "url": "https://www.youtube.com/watch?v=zqM59XuCaOU",
       "published": "2026-12-16T17:00:23+00:00",
       "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "We've Got Two Tickets to Knuckle Paradise w/ Nick and Jess",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=SIGzCBn5AMM",
-      "published": "2026-12-15T22:47:48+00:00",
-      "summary": "This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Why It’s a Big Deal Robert Pattinson Is Playing Bond | The Backdrop",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=E0ZBVWv4YDk",
-      "published": "2026-12-15T15:59:16+00:00",
-      "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8,
       "verdict": "Worth watching"
@@ -643,7 +643,7 @@
       "published": "2026-12-17T16:01:27+00:00",
       "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -947,6 +947,6 @@
     "mainCount": 13,
     "youtubeCount": 35,
     "trailerCount": 28,
-    "sourceCount": 23
+    "sourceCount": 22
   }
 }
