@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-19T14:00:02.421761Z
+Generated: 2026-12-20T05:00:01.951095Z
 
-Today's sweep leans toward Democracy / press freedom, Games / criticism, Education / pedagogy. The strongest items in this run are An Outlast movie is once again in the works, These widows lost nearly everything. They want to ensure that never happens to others, and At Pasadena Unified, TK Students ‘Wiggle It Out’ in New Music Program.
+Today's sweep leans toward Games / criticism, Democracy / press freedom, AI / computing. The strongest items in this run are The year AI got better, and the backlash got worse, Former employees say OpenAI and Anthropic prioritized winning over safety, and Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of.
 
 ## Briefing
 
@@ -33,34 +33,16 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. An Outlast movie is once again in the works [10/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 1. The year AI got better, and the backlash got worse [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more
+Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.
 
-Link: https://www.eurogamer.net/outlast-movie-neon-jt-petty
+Link: https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
 
-### 2. These widows lost nearly everything. They want to ensure that never happens to others [10/10]
-**Source:** NPR Health  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
-
-Link: https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya
-
-### 3. At Pasadena Unified, TK Students ‘Wiggle It Out’ in New Music Program [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-On a recent morning at Daniel Webster Elementary in Pasadena, Vanessa Palomino walked into her prekindergarten classroom carrying a shaker in one hand and a beloved pig puppet named Nacho in the other.
-
-Link: https://www.the74million.org/zero2eight/at-pasadena-unified-tk-students-wiggle-it-out-in-new-music-program/
-
-### 4. Former employees say OpenAI and Anthropic prioritized winning over safety [10/10]
+### 2. Former employees say OpenAI and Anthropic prioritized winning over safety [10/10]
 **Source:** NPR Tech  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
@@ -69,50 +51,68 @@ In lawsuit filings, former employees detailed how company leadership relaxed the
 
 Link: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
 
-### 5. ChatGPT’s Skydive voice control is now on Windows [10/10]
-**Source:** The Verge  
+### 3. Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of "wouldn't it be funny if we did [insert random thing here]?" You know, like cart racing , or pretending a piece of DLC is…
+
+Link: https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of
+
+### 4. AI toys and why child development experts are concerned about them [9/10]
+**Source:** NPR Health  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.
+There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+Link: https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them
 
-### 6. FTC and DOJ say that reverse acquihires need to go through antitrust review [10/10]
-**Source:** The Verge  
+### 5. Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years [9/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS.
+
+Link: https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years
+
+### 6. Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities [9/10]
+**Source:** Rock Paper Shotgun  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.
+As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume.
 
-Link: https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+Link: https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities
 
-### 7. State Department takes systems offline amid cybersecurity investigation [10/10]
-**Source:** Ars Technica  
-**Category:** Security / computing  
-**Why it matters:** Relevant to systems, infrastructure, and technical risk.
+### 7. Holiday Travel Includes a New Nightmare for Moms: Measles [9/10]
+**Source:** The 74  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-The shutdown comes amid active exploitation of a critical Windows flaw.
+Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see family in Pennsylvania shortly before Thanksgiving.
 
-Link: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
+Link: https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles/
 
-### 8. Trump aims to cement lax methane rules for oil and gas [9/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 8. An Outlast movie is once again in the works [9/10]
+**Source:** Eurogamer  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-The administration hopes to end a long battle over emissions from oilfield infrastructure.
+An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more
 
-Link: https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/
+Link: https://www.eurogamer.net/outlast-movie-neon-jt-petty
 
-### 9. How Corporate Ads Are Keeping College Newspapers Afloat [9/10]
-**Source:** The Nation  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+### 9. At Pasadena Unified, TK Students ‘Wiggle It Out’ in New Music Program [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
 
-Genevieve Morrison Corporate ads create an uncomfortable tradeoff for student journalists—many of the full page ads are for AI companies. The post How Corporate Ads Are Keeping College Newspapers Afloat appeared first on The Nation .
+On a recent morning at Daniel Webster Elementary in Pasadena, Vanessa Palomino walked into her prekindergarten classroom carrying a shaker in one hand and a beloved pig puppet named Nacho in the other.
 
-Link: https://www.thenation.com/article/society/corporate-ads-college-newspaper-ai-gemini/
+Link: https://www.the74million.org/zero2eight/at-pasadena-unified-tk-students-wiggle-it-out-in-new-music-program/
 
 ### 10. Dog and Human Behavior Come From the Same Genes, Scientists Discover [8/10]
 **Source:** 404 Media  
@@ -123,7 +123,25 @@ Scientists observed the behavior of more than 1,000 retrievers, and then sequenc
 
 Link: https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/
 
-### 11. The Hidden Violence of Prison Healthcare [8/10]
+### 11. How Corporate Ads Are Keeping College Newspapers Afloat [8/10]
+**Source:** The Nation  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+Genevieve Morrison Corporate ads create an uncomfortable tradeoff for student journalists—many of the full page ads are for AI companies. The post How Corporate Ads Are Keeping College Newspapers Afloat appeared first on The Nation .
+
+Link: https://www.thenation.com/article/society/corporate-ads-college-newspaper-ai-gemini/
+
+### 12. California bans quartz countertop fabrication [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
+
+California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.
+
+Link: https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication
+
+### 13. The Hidden Violence of Prison Healthcare [7/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
@@ -132,38 +150,20 @@ Kwaneta Harris, Deborah Zalesne Over the past two years, an incarcerated journal
 
 Link: https://www.thenation.com/article/society/the-hidden-violence-of-prison-healthcare/
 
-### 12. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.
-
-Link: https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt
-
-### 13. An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development [7/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
-
-*chanting* PLANTS! PLANTS! PLANTS! The post An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development appeared first on Reactor .
-
-Link: https://reactormag.com/violet-thistlewaite-is-not-a-villain-anymore-adaptation/
-
 ## YouTube
 
-### ROOT ACCESS IN SECONDS? 😱 - Computerphile [9/10]
+### ROOT ACCESS IN SECONDS? 😱 - Computerphile [8/10]
 **Creator:** Computerphile  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street.
 
 Link: https://www.youtube.com/watch?v=EHzi9AIwm7I
 
-### Root Access in One Second: Linux Dirty Wrap - Computerphile [9/10]
+### Root Access in One Second: Linux Dirty Wrap - Computerphile [8/10]
 **Creator:** Computerphile  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the "Dirty Wrap" exploit—a local privilege escalation vulnerability.
@@ -187,15 +187,6 @@ Link: https://www.youtube.com/watch?v=ktygDFEXmF0
 Heisenbug is where debugging a piece of code affects the running of that code. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.
 
 Link: https://www.youtube.com/watch?v=n5QVWukzzMM
-
-### Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile [7/10]
-**Creator:** Computerphile  
-**Verdict:** Probably worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Why does a system work perfectly in July but crash completely in November? Dr. Richard G.
-
-Link: https://www.youtube.com/watch?v=ePvpdsQUFqQ
 
 ### Math To Impress Your Crush [8/10]
 **Creator:** WIRED  
@@ -242,23 +233,23 @@ Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the
 
 Link: https://www.youtube.com/watch?v=bUxzHxiAvdI
 
-### Zero Survival Instincts, Just Vibes 🐼 [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
+### Meet Rush, the yellow lab who’s training to become a sewage-sniffing expert [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Founder and Executive director of the Edelman Fossil Park of Rowan University Paleontologist Dr. Kenneth Lacovara joins WIRED to answer the internet's questions about the phenomenon of extinction.
+Sewage overflows can spread harmful pathogens and cause toxic algae blooms in water, but tracking the source isn’t always easy, which has officials turning to animal experts for help.
 
-Link: https://www.youtube.com/watch?v=jOmkPGdO2iY
+Link: https://www.youtube.com/watch?v=AYXCPOC0EUA
 
-### Solving For 𝒙... Hoping The Answer Is U [7/10]
-**Creator:** WIRED  
-**Verdict:** Probably worth watching  
+### As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Mathematician and Professor of Mathematics Po-Shen Loh joins WIRED to answer the internet’s burning math questions.
+Russia’s escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.
 
-Link: https://www.youtube.com/watch?v=n5p7Q0TyoG4
+Link: https://www.youtube.com/watch?v=CW0DjBREMis
 
 ### These “ghost houses” aren’t spooky, just clever [6/10]
 **Creator:** NPR  
@@ -313,150 +304,6 @@ Link: https://www.youtube.com/watch?v=O1IqHXQcDsY
 As Broadway’s fall season comes to an end, a new musical featuring the music and life story of Dolly Parton sold out in its first week.
 
 Link: https://www.youtube.com/watch?v=jz9vyW9DrTs
-
-### Beloved Jerusalem bread officially recognized by UNESCO [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-Ka’ak, like the French baguette, is now on UNESCO’s list of intangible cultural heritage. Reporters: Nuha Musleh/NPR, Daniel Estrin/NPR Producer: Keren Carrión/NPR
-
-Link: https://www.youtube.com/watch?v=ldF5FrJQfsw
-
-### A NASA astronaut ran a marathon this month while aboard the International Space Station [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-NASA astronaut Anil Menon ran a marathon this month – while circling the earth aboard the International Space Station.
-
-Link: https://www.youtube.com/watch?v=Cj5i5cU0Dsk
-
-### DF Retro's 12 Days of Phoenix #6: Street Warrior [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=eza6MCnFZno
-
-### BioShock Remake/Memento Mori - The Franchise Returns So What Do We Think? [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=6iG6a4kAKLM
-
-### Is Judas Actually The New BioShock Game We've Been Waiting For? [8/10]
-**Creator:** Digital Foundry  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=ru5Z5MSYOWo
-
-### DF Retro's 12 Days of Phoenix #5: Combat Ace [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=KHTVGSTHRUg
-
-### Tekken Boss Vents On Xbox Series S Limitations - Does He Have A Point? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=D3xjrT6TLhc
-
-### RTX Rubin Chip Scaling: Will RTX 6080 Be Closer To 6090 In Performance Terms? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=9-bVUmCnhbQ
-
-### DF Retro's 12 Days of Phoenix #4: Dynamite 100 [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=wSEP3Fz2V90
-
-### The Witcher 3 Switch 2: What Improvements From The Latest Patch? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=Ge7WrN1oKTo
-
-### The Video Game Highs and Lows of 2026 | Firelink Podcast [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
-
-Link: https://www.youtube.com/watch?v=vyZnSMJCpgQ
-
-### Playing More Queen's Domain, a Very Enjoyable Video Game w/ Jack and Jess [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
-
-Link: https://www.youtube.com/watch?v=ZkXcuMerQpM
-
-### Yahtzee's Best of the Worst Franchise Games | Semi-Ramblomatic [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.
-
-Link: https://www.youtube.com/watch?v=1Nwm_OU0p-k
-
-### Finishing Gears of War: E-Day Co-op OR ELSE w/ KC and Marty - Part 6 [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
-
-Link: https://www.youtube.com/watch?v=VIRe_XsVYDg
-
-### Yahtzee Tries... Dead by Daylight [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.
-
-Link: https://www.youtube.com/watch?v=FedQDjKUbrQ
-
-### Dressmaker | Fully Ramblomatic [8/10]
-**Creator:** Second Wind  
-**Verdict:** Worth watching  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
-
-Link: https://www.youtube.com/watch?v=zqM59XuCaOU
 
 ## Entertainment Recommendations
 
@@ -549,33 +396,6 @@ Link: https://www.youtube.com/watch?v=h5yNXyg_wU4
 SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.
 
 Link: https://www.youtube.com/watch?v=J1rximt1bEQ
-
-### The Young People - Teaser Trailer - In Theaters August 20 [7/10]
-**Source:** NEON  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.
-
-Link: https://www.youtube.com/watch?v=y3yvTcrusBo
-
-### Split Rock | Official Trailer Feat. Clark Backo | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
-
-Link: https://www.youtube.com/watch?v=aCwVku1-LLg
-
-### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=7xbfPnly2Js
 
 ### PLAY HOUSE | Official Trailer [9/10]
 **Source:** Blumhouse  
@@ -729,12 +549,3 @@ Link: https://www.youtube.com/watch?v=8kVh0xzRKls
 Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.
 
 Link: https://www.youtube.com/watch?v=PdsH5UWTePs
-
-### A closer look at the little things. Inside the making of the #AppleTV Miniature Winter Village. [10/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-A world of stories awaits. Step inside the miniature Apple TV Winter Village, handcrafted and filled with details from 30 of your favorite series and films.
-
-Link: https://www.youtube.com/watch?v=3Ne68yxFe7U
