@@ -1,11 +1,31 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-20T14:00:01.582863Z",
-  "generatedAtDisplay": "2026-12-20 09:00 AM EST",
+  "generatedAt": "2026-12-21T05:00:01.570512Z",
+  "generatedAtDisplay": "2026-12-21 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Games / criticism, AI / computing, Democracy / press freedom. The strongest items in this run are Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\", Two-person indie hit Queen's Domain sells 500,000 copies in less than two months, and Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In.",
+  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Education / pedagogy. The strongest items in this run are OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry, The year AI got better, and the backlash got worse, and Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\".",
   "mainItems": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published": "2026-12-21T02:08:49+00:00",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had…",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-20T23:34:02+00:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
     {
       "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
       "source": "Eurogamer",
@@ -14,7 +34,7 @@
       "published": "2026-12-20T13:56:10+00:00",
       "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
@@ -24,36 +44,6 @@
       "published": "2026-12-20T12:31:00+00:00",
       "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/should-new-york-state-schools-have-mandatory-recess-nyc-parents-weigh-in/",
-      "published": "2026-12-20T11:30:00+00:00",
-      "summary": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a minimum 30 minutes of daily elementary school recess.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 10
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published": "2026-12-20T00:06:08+00:00",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "published": "2026-12-20T12:05:36+00:00",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
@@ -67,6 +57,76 @@
       "score": 9
     },
     {
+      "title": "Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/should-new-york-state-schools-have-mandatory-recess-nyc-parents-weigh-in/",
+      "published": "2026-12-20T11:30:00+00:00",
+      "summary": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a minimum 30 minutes of daily elementary school recess.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 9
+    },
+    {
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "published": "2026-12-21T00:08:55+00:00",
+      "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 8
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "published": "2026-12-20T18:00:23+00:00",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
+    },
+    {
+      "title": "Charter School Accused of Misspending $180M Approved to Expand",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/charter-school-accused-of-misspending-180m-approved-to-expand/",
+      "published": "2026-12-20T17:30:00+00:00",
+      "summary": "This story was originally published by CalMatters. Sign up for their newsletters.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 8
+    },
+    {
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "published": "2026-12-20T17:18:10+00:00",
+      "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8
+    },
+    {
+      "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "published": "2026-12-20T17:02:00+00:00",
+      "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "published": "2026-12-20T12:05:36+00:00",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
+    },
+    {
       "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
       "source": "Eurogamer",
       "category": "Games / criticism",
@@ -74,67 +134,7 @@
       "published": "2026-12-20T11:57:30+00:00",
       "summary": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "AI toys and why child development experts are concerned about them",
-      "source": "NPR Health",
-      "category": "Democracy / press freedom",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-      "published": "2026-12-19T22:27:14+00:00",
-      "summary": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "published": "2026-12-19T18:54:00+00:00",
-      "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-      "published": "2026-12-19T17:55:10+00:00",
-      "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-      "published": "2026-12-19T22:55:00+00:00",
-      "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is…",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 8
-    },
-    {
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "published": "2026-12-19T21:46:30+00:00",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 8
-    },
-    {
-      "title": "California bans quartz countertop fabrication",
-      "source": "NPR Health",
-      "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
-      "published": "2026-12-19T22:27:18+00:00",
-      "summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
     }
   ],
   "youtube": [
@@ -194,26 +194,15 @@
       "verdict": "Probably worth watching"
     },
     {
-      "title": "Cher is Amanda Seyfried's Grandma, Didn't You Know?",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=l4pXXhvUpEo",
-      "published": "2026-12-17T23:30:03+00:00",
-      "summary": "Amanda Seyfried joins WIRED to answer her most searched questions on Google.",
+      "title": "Step inside a Santa Camp, where Santa and Mrs. Claus learn the tricks of the trade",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=M6MQgIu4m78",
+      "published": "2026-12-20T18:10:34+00:00",
+      "summary": "Many of the performers who stand in for Santa are alumni of “Santa schools,” where they learn the tricks of the trade from more experienced Clauses.⁠ ⁠ The beginner class at the Santa Camp in New Hampshire is taught by Dave Callendar.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Amanda Seyfried Answers The Web's Most Searched Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=DLW33R3wgZ4",
-      "published": "2026-12-17T17:02:05+00:00",
-      "summary": "Amanda Seyfried joins WIRED to answer her most searched questions on Google.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 9,
+      "verdict": "Watch it"
     },
     {
       "title": "Meet Rush, the yellow lab who’s training to become a sewage-sniffing expert",
@@ -269,229 +258,9 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8,
       "verdict": "Worth watching"
-    },
-    {
-      "title": "Congress overwhelmingly votes to override Trump’s veto of Epstein transparency law",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=AKiCZDVmKdc",
-      "published": "2026-12-17T22:00:40+00:00",
-      "summary": "Legislation requiring the release of more Jeffrey Epstein files is now law. Both the House and Senate voted overwhelmingly today to override President Trump’s veto, in a rare break with the president by a Republican-controlled Congress.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Arab Israelis targeted as protests break out across Israel over new government",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=O1IqHXQcDsY",
-      "published": "2026-12-17T18:52:16+00:00",
-      "summary": "In Israel, just days after a new government took office, a wave of violent protests has broken out, with some rioters targeting Arab citizens.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Dolly Parton’s musical sells out in its first week on Broadway",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=jz9vyW9DrTs",
-      "published": "2026-12-17T18:00:40+00:00",
-      "summary": "As Broadway’s fall season comes to an end, a new musical featuring the music and life story of Dolly Parton sold out in its first week.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #7: Space Rebellion",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=evUpvTMAD3A",
-      "published": "2026-12-19T18:00:17+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Nintendo's 'Secret' Switch 2 Upscaler: NDSR Tested In Depth",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=osybRAIu18w",
-      "published": "2026-12-19T17:00:10+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "God of War Laufey Reaction: How Far Is It Pushing PS5?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=1lSEqXR5_AE",
-      "published": "2026-12-19T16:00:24+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #6: Street Warrior",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=eza6MCnFZno",
-      "published": "2026-12-18T19:00:22+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "BioShock Remake/Memento Mori - The Franchise Returns So What Do We Think?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=6iG6a4kAKLM",
-      "published": "2026-12-18T17:00:18+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Is Judas Actually The New BioShock Game We've Been Waiting For?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=ru5Z5MSYOWo",
-      "published": "2026-12-18T17:00:17+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #5: Combat Ace",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=KHTVGSTHRUg",
-      "published": "2026-12-17T19:00:08+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Tekken Boss Vents On Xbox Series S Limitations - Does He Have A Point?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=D3xjrT6TLhc",
-      "published": "2026-12-17T18:00:02+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/7PLhEMgXdQs ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Yahtzee and Jack's Extended Thoughts on Dressmaker | Post-Ramblomatic",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=-hCfKCQ65xw",
-      "published": "2026-12-19T18:00:16+00:00",
-      "summary": "Post-Ramblomatic is a Patreon-exclusive audio podcast for our $3 backers and up. However, with the team going on holidays, we figured we'd give you another fun one to end the year on! Support us on Patreon: https://www.patreon.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "The Video Game Highs and Lows of 2026 | Firelink Podcast",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=vyZnSMJCpgQ",
-      "published": "2026-12-18T01:21:34+00:00",
-      "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Playing More Queen's Domain, a Very Enjoyable Video Game w/ Jack and Jess",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=ZkXcuMerQpM",
-      "published": "2026-12-17T20:11:47+00:00",
-      "summary": "This video is brought to you by Willow's Trail, a mystery adventure game played entirely through a desk, a computer, and a map.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Yahtzee's Best of the Worst Franchise Games | Semi-Ramblomatic",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=1Nwm_OU0p-k",
-      "published": "2026-12-17T16:00:02+00:00",
-      "summary": "This video is brought to you by The Dark Queen of Mortholme, a short form indie about perspectives and the beauty of change. You are the final boss. Slay the hero, no matter how many times they return.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
     }
   ],
   "trailers": [
-    {
-      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-      "published": "2026-12-17T17:10:38+00:00",
-      "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=O6OTJ5cvVgU",
-      "published": "2026-12-07T08:01:23+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
-      "published": "2026-12-07T08:01:15+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=XfoUcZpzOFg",
-      "published": "2026-12-07T08:01:12+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Location Found",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
-      "published": "2026-12-04T21:06:50+00:00",
-      "summary": "Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
     {
       "title": "The Land of Nod | Official Teaser HD | A24",
       "source": "A24",
@@ -513,94 +282,6 @@
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 8,
       "verdict": "Looks promising"
-    },
-    {
-      "title": "The Young People - Teaser Trailer - In Theaters August 20",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
-      "published": "2026-12-15T17:00:06+00:00",
-      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
-    },
-    {
-      "title": "Gnomes | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
-      "published": "2026-12-19T16:50:19+00:00",
-      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
-      "published": "2026-12-14T13:47:12+00:00",
-      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
-      "published": "2026-12-10T18:48:53+00:00",
-      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "PLAY HOUSE | Official Trailer",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
-      "published": "2026-12-17T16:01:27+00:00",
-      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Play House Teaser",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
-      "published": "2026-12-16T16:00:38+00:00",
-      "summary": "PLAY HOUSE. Trailer tomorrow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "RIVER | Official Trailer 2",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=JaE-CLMeQS4",
-      "published": "2026-12-03T16:00:39+00:00",
-      "summary": "Into the water, one way or another.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Rainmaker S2 | Wake Up & Smell the Courtroom",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=MOSEsZSeom8",
-      "published": "2026-12-02T20:00:09+00:00",
-      "summary": "Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
     },
     {
       "title": "RAY GUNN PREMIERES TOMORROW",
@@ -733,17 +414,6 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
-    },
-    {
-      "title": "Neuromancer — Introducing Bridge | Official Teaser | Apple TV",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=PdsH5UWTePs",
-      "published": "2026-12-16T13:59:47+00:00",
-      "summary": "Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
     }
   ],
   "recommendations": {
@@ -857,8 +527,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 27,
-    "trailerCount": 28,
-    "sourceCount": 18
+    "youtubeCount": 11,
+    "trailerCount": 14,
+    "sourceCount": 11
   }
 }
