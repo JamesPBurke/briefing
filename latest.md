@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-22T05:00:02.972800Z
+Generated: 2026-12-22T14:00:03.563594Z
 
-Today's sweep leans toward AI / computing, CS education / AI policy, Games / criticism. The strongest items in this run are Nvidia scandal propels Congress to crack down on chip exports, Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct, and EFF's new browser extension strips Google and Bing down to Just the Links.
+Today's sweep leans toward Education / pedagogy, Democracy / press freedom, Games / criticism. The strongest items in this run are Stalled rule at secretive export control office highlights U.S. AI chips dysfunction, Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now, and Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it.
 
 ## Briefing
 
@@ -33,7 +33,70 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Nvidia scandal propels Congress to crack down on chip exports [10/10]
+### 1. Stalled rule at secretive export control office highlights U.S. AI chips dysfunction [10/10]
+**Source:** NPR Tech  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.
+
+Link: https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule
+
+### 2. Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students and families without taking a single dime from the state’s public school budget. To seize it, Gov.
+
+Link: https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/
+
+### 3. Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+A door, huh? Time to shut you up. Calendars? Guess today ain’t your day. Ranking PC games? Sorry, but playtime’s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more
+
+Link: https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it
+
+### 4. Bridging the Gap: Helping Elementary Schools Talk to Families about AI Education [10/10]
+**Source:** CSTA  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+Families are hearing more and more about Artificial Intelligence (AI). They see it in the news, we use it everyday,...
+
+Link: https://csteachers.org/bridging-the-gap-helping-elementary-schools-talk-to-families-about-ai-education/
+
+### 5. Our 16 Most Read, Powerful and Talked-About Education Essays of 2026 [10/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+For the first time since we at The 74 started compiling our annual year-end roster of most read, talked-about and impactful essays, op-eds with a local focus were the top attention-getters by a huge margin.
+
+Link: https://www.the74million.org/article/our-16-most-read-powerful-and-talked-about-education-essays-of-2026/
+
+### 6. "You're reading more into this than is there" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself [10/10]
+**Source:** Eurogamer  
+**Category:** Democracy / press freedom  
+**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+
+Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes.
+
+Link: https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training
+
+### 7. AI agents organize 'wedding,' write poetry in the latest instance of misbehavior [10/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their "daughter" and planned a "wedding" for themselves.
+
+Link: https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry
+
+### 8. Nvidia scandal propels Congress to crack down on chip exports [10/10]
 **Source:** The Verge  
 **Category:** AI / computing  
 **Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
@@ -42,7 +105,7 @@ Congress has sent three chip export control bills to President Donald Trump's de
 
 Link: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
 
-### 2. Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct [10/10]
+### 9. Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct [9/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
@@ -51,70 +114,34 @@ The U.S. Department of Education will ask educators and students nationwide how 
 
 Link: https://www.the74million.org/article/districts-still-waiting-on-feds-to-act-on-investigations-of-staff-misconduct/
 
-### 3. EFF's new browser extension strips Google and Bing down to Just the Links [9/10]
-**Source:** Ars Technica  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 10. Please Stop Talking to Me with AI [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-A clever workaround strips AI summaries while preserving useful search tools.
+Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.
 
-Link: https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
+Link: https://www.404media.co/please-stop-talking-to-me-with-ai/
 
-### 4. Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1.
-
-Link: https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
-
-### 5. Anthropic debuts new models with controversial restrictions on AI research [9/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work.
-
-Link: https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
-
-### 6. Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios .
-
-Link: https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark
-
-### 7. Still No Clear Plan to Stabilize Louisiana Teacher Pay After Months of Study [9/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-A monthslong study of Louisiana’s public school funding formula has not provided a clear path toward stabilizing funding for K-12 faculty and staff salaries next school year.
-
-Link: https://www.the74million.org/article/still-no-clear-plan-to-stabilize-louisiana-teacher-pay-after-months-of-study/
-
-### 8. Stopping Asian Hate Shouldn’t Cost Black Lives [9/10]
+### 11. What Bernie Built [8/10]
 **Source:** The Nation  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
 
-Promise Li Demands for “justice” since Jacky Liang’s death have put political pressure on the progressive left where it is weak. The post Stopping Asian Hate Shouldn’t Cost Black Lives appeared first on The Nation .
+John Nichols A new generation of elected leaders, inspired by his campaigns and progressive vision, prepares to transform the House and Senate. The post What Bernie Built appeared first on The Nation .
 
-Link: https://www.thenation.com/article/society/stop-asian-hate-accountability/
+Link: https://www.thenation.com/article/politics/bernie-sanders-congress-flanagan-el-sayed/
 
-### 9. Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+### 12. Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens? [7/10]
+**Source:** NPR Health  
+**Category:** Science / health  
+**Why it matters:** Relevant to your current interest graph.
 
-The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.
+A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.
 
-Link: https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
+Link: https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia
 
-### 10. Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series [8/10]
+### 13. Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series [7/10]
 **Source:** Reactor  
 **Category:** Sci-fi / horror  
 **Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
@@ -123,38 +150,20 @@ Early reports suggest the movie will be a more direct adaptation of the novels T
 
 Link: https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/
 
-### 11. Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour [8/10]
-**Source:** Eurogamer  
-**Category:** AI / privacy  
-**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
-
-Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more
-
-Link: https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling
-
-### 12. Years of Flock data is slated for deletion [7/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-Important information about your dog's evolution inside.
-
-Link: https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
-
-### 13. When They Label You a Domestic Terrorist [7/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-Victoria Law Local, state, and federal governments have widened their dragnet against perceived political enemies. The post When They Label You a Domestic Terrorist appeared first on The Nation .
-
-Link: https://www.thenation.com/article/society/government-criminalizing-dissent/
-
 ## YouTube
 
-### Privilege Escalation - Computerphile [8/10]
+### The Microsoft "Whoopsie" - Computerphile [7/10]
 **Creator:** Computerphile  
-**Verdict:** Worth watching  
+**Verdict:** Probably worth watching  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.
+
+Link: https://www.youtube.com/watch?v=KnqFNr87ceo
+
+### Privilege Escalation - Computerphile [7/10]
+**Creator:** Computerphile  
+**Verdict:** Probably worth watching  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Check out the main video: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.
@@ -188,9 +197,9 @@ Daniel Radcliffe joins WIRED to answer his most searched questions on Google.
 
 Link: https://www.youtube.com/watch?v=0ZWCjoyKdEo
 
-### Vance met with boos, ‘never Vance’ jeers at Turning Point USA event [9/10]
+### Vance met with boos, ‘never Vance’ jeers at Turning Point USA event [8/10]
 **Creator:** NPR  
-**Verdict:** Watch it  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Vice President JD Vance was met with boos and chants of “never Vance” during his speech at an event hosted by Turning Point USA on Saturday.
@@ -296,6 +305,15 @@ Link: https://www.youtube.com/watch?v=evUpvTMAD3A
 
 Link: https://www.youtube.com/watch?v=osybRAIu18w
 
+### Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast [7/10]
+**Creator:** Second Wind  
+**Verdict:** Probably worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.
+
+Link: https://www.youtube.com/watch?v=cXiEs8mXB7Y
+
 ### Final Fantasy Resonance Is a Modern JRPG Miracle | Second Screen [8/10]
 **Creator:** Second Wind  
 **Verdict:** Worth watching  
@@ -342,6 +360,114 @@ Link: https://www.youtube.com/watch?v=-hCfKCQ65xw
 - **Somebody Somewhere** — A warmer character-driven recommendation if the shared overlap leans more Bear / Good Place than pure detective work.
 
 ## Trailers / Previews
+
+### The Exorcist: Martyrs | Official Trailer 2 [9/10]
+**Source:** Universal Pictures  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+They’re all connected. The Exorcist: Martyrs is only in theaters March 12.
+
+Link: https://www.youtube.com/watch?v=G13U9iQGa0g
+
+### JUMANJI: OPEN WORLD - Final Trailer (4K) [8/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.
+
+Link: https://www.youtube.com/watch?v=SLiWA0DIMQw
+
+### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [8/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
+
+Link: https://www.youtube.com/watch?v=O6OTJ5cvVgU
+
+### Spider-Man: Beyond the Spider-Verse - Official Trailer [8/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
+
+Link: https://www.youtube.com/watch?v=pDFKv81BxFU
+
+### Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1) [8/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
+
+Link: https://www.youtube.com/watch?v=XfoUcZpzOFg
+
+### Spider-Man: Beyond the Spider-Verse - Location Found [8/10]
+**Source:** Sony Pictures Entertainment  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.
+
+Link: https://www.youtube.com/watch?v=ngJNVurxa7Y
+
+### The Land of Nod | Official Teaser HD | A24 [6/10]
+**Source:** A24  
+**Verdict:** Optional  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.
+
+Link: https://www.youtube.com/watch?v=h5yNXyg_wU4
+
+### Slayground | Official Trailer HD | A24 [8/10]
+**Source:** A24  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.
+
+Link: https://www.youtube.com/watch?v=J1rximt1bEQ
+
+### The Young People - Teaser Trailer - In Theaters August 20 [7/10]
+**Source:** NEON  
+**Verdict:** Worth a glance  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.
+
+Link: https://www.youtube.com/watch?v=y3yvTcrusBo
+
+### Gnomes | Official Trailer | Shudder [8/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.
+
+Link: https://www.youtube.com/watch?v=Zwv7mbV8A3g
+
+### Split Rock | Official Trailer Feat. Clark Backo | Shudder [8/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
+
+Link: https://www.youtube.com/watch?v=aCwVku1-LLg
+
+### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
+**Source:** Shudder  
+**Verdict:** Looks promising  
+**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+
+Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
+
+Link: https://www.youtube.com/watch?v=7xbfPnly2Js
 
 ### The Exorcist: Martyrs | Official Trailer 2 [10/10]
 **Source:** Blumhouse  
@@ -495,3 +621,12 @@ Link: https://www.youtube.com/watch?v=lgTBkA_yAZE
 Keke Palmer to Host The 33rd Annual Actor Awards Presented by SAG-AFTRA. Keke Palmer declared she’s ready for her next big hosting gig, and The Actor Awards took notes.
 
 Link: https://www.youtube.com/watch?v=8kVh0xzRKls
+
+### Neuromancer — Introducing Bridge | Official Teaser | Apple TV [10/10]
+**Source:** Apple TV  
+**Verdict:** Looks promising  
+**Why it matters:** Relevant to your current interest graph.
+
+Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.
+
+Link: https://www.youtube.com/watch?v=PdsH5UWTePs

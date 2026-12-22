@@ -1,11 +1,81 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-22T05:00:02.972800Z",
-  "generatedAtDisplay": "2026-12-22 12:00 AM EST",
+  "generatedAt": "2026-12-22T14:00:03.563594Z",
+  "generatedAtDisplay": "2026-12-22 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, CS education / AI policy, Games / criticism. The strongest items in this run are Nvidia scandal propels Congress to crack down on chip exports, Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct, and EFF's new browser extension strips Google and Bing down to Just the Links.",
+  "summary": "Today's sweep leans toward Education / pedagogy, Democracy / press freedom, Games / criticism. The strongest items in this run are Stalled rule at secretive export control office highlights U.S. AI chips dysfunction, Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now, and Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it.",
   "mainItems": [
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "published": "2026-12-22T13:30:00+00:00",
+      "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/",
+      "published": "2026-12-22T13:30:00+00:00",
+      "summary": "California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students and families without taking a single dime from the state’s public school budget. To seize it, Gov.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+      "published": "2026-12-22T12:00:20+00:00",
+      "summary": "A door, huh? Time to shut you up. Calendars? Guess today ain’t your day. Ranking PC games? Sorry, but playtime’s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
+    {
+      "title": "Bridging the Gap: Helping Elementary Schools Talk to Families about AI Education",
+      "source": "CSTA",
+      "category": "Education / pedagogy",
+      "url": "https://csteachers.org/bridging-the-gap-helping-elementary-schools-talk-to-families-about-ai-education/",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "Families are hearing more and more about Artificial Intelligence (AI). They see it in the news, we use it everyday,...",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "Our 16 Most Read, Powerful and Talked-About Education Essays of 2026",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/our-16-most-read-powerful-and-talked-about-education-essays-of-2026/",
+      "published": "2026-12-22T11:30:00+00:00",
+      "summary": "For the first time since we at The 74 started compiling our annual year-end roster of most read, talked-about and impactful essays, op-eds with a local focus were the top attention-getters by a huge margin.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+      "source": "Eurogamer",
+      "category": "Democracy / press freedom",
+      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+      "published": "2026-12-22T11:07:10+00:00",
+      "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+      "source": "NPR Tech",
+      "category": "Science / computing",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+      "published": "2026-12-22T09:18:24+00:00",
+      "summary": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 10
+    },
     {
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "source": "The Verge",
@@ -24,77 +94,37 @@
       "published": "2026-12-21T20:00:24+00:00",
       "summary": "The U.S. Department of Education will ask educators and students nationwide how their schools are handling accusations of staff sexual misconduct.",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
-      "score": 10
-    },
-    {
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "published": "2026-12-21T22:11:56+00:00",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
       "score": 9
     },
     {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "published": "2026-12-21T21:42:20+00:00",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "published": "2026-12-21T20:35:21+00:00",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-      "published": "2026-12-21T20:04:30+00:00",
-      "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios .",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "Still No Clear Plan to Stabilize Louisiana Teacher Pay After Months of Study",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/still-no-clear-plan-to-stabilize-louisiana-teacher-pay-after-months-of-study/",
-      "published": "2026-12-21T19:30:00+00:00",
-      "summary": "A monthslong study of Louisiana’s public school funding formula has not provided a clear path toward stabilizing funding for K-12 faculty and staff salaries next school year.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "Stopping Asian Hate Shouldn’t Cost Black Lives",
-      "source": "The Nation",
-      "category": "Democracy / press freedom",
-      "url": "https://www.thenation.com/article/society/stop-asian-hate-accountability/",
-      "published": "2026-12-21T17:29:30+00:00",
-      "summary": "Promise Li Demands for “justice” since Jacky Liang’s death have put political pressure on the progressive left where it is weak. The post Stopping Asian Hate Shouldn’t Cost Black Lives appeared first on The Nation .",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "source": "NPR Tech",
-      "category": "Science / computing",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-      "published": "2026-12-21T22:29:58+00:00",
-      "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "title": "Please Stop Talking to Me with AI",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "published": "2026-12-22T14:00:00+00:00",
+      "summary": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
+    },
+    {
+      "title": "What Bernie Built",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/bernie-sanders-congress-flanagan-el-sayed/",
+      "published": "2026-12-22T10:00:01+00:00",
+      "summary": "John Nichols A new generation of elected leaders, inspired by his campaigns and progressive vision, prepares to transform the House and Senate. The post What Bernie Built appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
+    },
+    {
+      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+      "published": "2026-12-22T12:20:54+00:00",
+      "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7
     },
     {
       "title": "Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series",
@@ -104,40 +134,21 @@
       "published": "2026-12-21T19:51:07+00:00",
       "summary": "Early reports suggest the movie will be a more direct adaptation of the novels The post Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series appeared first on Reactor .",
       "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
-      "score": 8
-    },
-    {
-      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-      "source": "Eurogamer",
-      "category": "AI / privacy",
-      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
-      "published": "2026-12-21T09:29:10+00:00",
-      "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 8
-    },
-    {
-      "title": "Years of Flock data is slated for deletion",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
-      "published": "2026-12-21T15:22:45+00:00",
-      "summary": "Important information about your dog's evolution inside.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "When They Label You a Domestic Terrorist",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/society/government-criminalizing-dissent/",
-      "published": "2026-12-21T10:00:01+00:00",
-      "summary": "Victoria Law Local, state, and federal governments have widened their dragnet against perceived political enemies. The post When They Label You a Domestic Terrorist appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 7
     }
   ],
   "youtube": [
+    {
+      "title": "The Microsoft \"Whoopsie\" - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=KnqFNr87ceo",
+      "published": "2026-12-22T13:00:23+00:00",
+      "summary": "Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
     {
       "title": "Privilege Escalation - Computerphile",
       "source": "Computerphile",
@@ -146,8 +157,8 @@
       "published": "2026-12-21T13:00:05+00:00",
       "summary": "Check out the main video: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile This video was filmed and edited by Sean Riley.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "The Hardest Programming Job - Computerphile",
@@ -190,8 +201,8 @@
       "published": "2026-12-21T17:01:29+00:00",
       "summary": "Vice President JD Vance was met with boos and chants of “never Vance” during his speech at an event hosted by Turning Point USA on Saturday.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Step inside a Santa Camp, where Santa and Mrs. Claus learn the tricks of the trade",
@@ -315,6 +326,17 @@
       "verdict": "Summary is enough"
     },
     {
+      "title": "Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=cXiEs8mXB7Y",
+      "published": "2026-12-22T13:29:20+00:00",
+      "summary": "This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
       "title": "Final Fantasy Resonance Is a Modern JRPG Miracle | Second Screen",
       "source": "Second Wind",
       "category": "Games / criticism",
@@ -338,6 +360,138 @@
     }
   ],
   "trailers": [
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
+      "published": "2026-12-21T16:00:21+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
+      "published": "2026-12-17T17:10:38+00:00",
+      "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=O6OTJ5cvVgU",
+      "published": "2026-12-07T08:01:23+00:00",
+      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
+      "published": "2026-12-07T08:01:15+00:00",
+      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=XfoUcZpzOFg",
+      "published": "2026-12-07T08:01:12+00:00",
+      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse - Location Found",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
+      "published": "2026-12-04T21:06:50+00:00",
+      "summary": "Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Land of Nod | Official Teaser HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
+      "published": "2026-12-10T14:00:20+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 6,
+      "verdict": "Optional"
+    },
+    {
+      "title": "Slayground | Official Trailer HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+      "published": "2026-12-09T13:45:14+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "source": "NEON",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
+      "published": "2026-12-15T17:00:06+00:00",
+      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
+      "title": "Gnomes | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
+      "published": "2026-12-19T16:50:19+00:00",
+      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
+      "published": "2026-12-14T13:47:12+00:00",
+      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
+      "published": "2026-12-10T18:48:53+00:00",
+      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
     {
       "title": "The Exorcist: Martyrs | Official Trailer 2",
       "source": "Blumhouse",
@@ -524,6 +678,17 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
       "verdict": "Looks promising"
+    },
+    {
+      "title": "Neuromancer — Introducing Bridge | Official Teaser | Apple TV",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=PdsH5UWTePs",
+      "published": "2026-12-16T13:59:47+00:00",
+      "summary": "Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
     }
   ],
   "recommendations": {
@@ -637,8 +802,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 18,
-    "trailerCount": 17,
-    "sourceCount": 15
+    "youtubeCount": 20,
+    "trailerCount": 30,
+    "sourceCount": 23
   }
 }
