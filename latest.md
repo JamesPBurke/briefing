@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-21T14:00:02.268837Z
+Generated: 2026-12-22T05:00:02.972800Z
 
-Today's sweep leans toward Games / criticism, AI / computing, CS education / AI policy. The strongest items in this run are Opinion: Governors Must Act Quickly on AI in Schools, What have you bought in the Steam Winter Sale? (And why?), and New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says.
+Today's sweep leans toward AI / computing, CS education / AI policy, Games / criticism. The strongest items in this run are Nvidia scandal propels Congress to crack down on chip exports, Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct, and EFF's new browser extension strips Google and Bing down to Just the Links.
 
 ## Briefing
 
@@ -33,79 +33,97 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Opinion: Governors Must Act Quickly on AI in Schools [10/10]
+### 1. Nvidia scandal propels Congress to crack down on chip exports [10/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.
+
+Link: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+
+### 2. Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct [10/10]
 **Source:** The 74  
 **Category:** CS education / AI policy  
 **Why it matters:** Directly relevant to teaching, student agency, and school policy.
 
-Ask any governor what they want for students in their state and you will hear two things: better learning outcomes in school and success after high school graduation.
+The U.S. Department of Education will ask educators and students nationwide how their schools are handling accusations of staff sexual misconduct.
 
-Link: https://www.the74million.org/article/governors-must-act-quickly-on-ai-in-schools/
+Link: https://www.the74million.org/article/districts-still-waiting-on-feds-to-act-on-investigations-of-staff-misconduct/
 
-### 2. What have you bought in the Steam Winter Sale? (And why?) [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+### 3. EFF's new browser extension strips Google and Bing down to Just the Links [9/10]
+**Source:** Ars Technica  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
 
-Valve are once again running their Steam Winter Sale, which means many great games across the store have received chunky discounts.
+A clever workaround strips AI summaries while preserving useful search tools.
 
-Link: https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why
+Link: https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
 
-### 3. New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says [10/10]
+### 4. Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1.
+
+Link: https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+
+### 5. Anthropic debuts new models with controversial restrictions on AI research [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+
+### 6. Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game [9/10]
 **Source:** Eurogamer  
 **Category:** Games / criticism  
 **Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain "completely different things", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched…
+Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios .
 
-Link: https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies
+Link: https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark
 
-### 4. Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew? [10/10]
-**Source:** Rock Paper Shotgun  
+### 7. Still No Clear Plan to Stabilize Louisiana Teacher Pay After Months of Study [9/10]
+**Source:** The 74  
+**Category:** Education / pedagogy  
+**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
+
+A monthslong study of Louisiana’s public school funding formula has not provided a clear path toward stabilizing funding for K-12 faculty and staff salaries next school year.
+
+Link: https://www.the74million.org/article/still-no-clear-plan-to-stabilize-louisiana-teacher-pay-after-months-of-study/
+
+### 8. Stopping Asian Hate Shouldn’t Cost Black Lives [9/10]
+**Source:** The Nation  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all hungry.
+Promise Li Demands for “justice” since Jacky Liang’s death have put political pressure on the progressive left where it is weak. The post Stopping Asian Hate Shouldn’t Cost Black Lives appeared first on The Nation .
 
-Link: https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew
+Link: https://www.thenation.com/article/society/stop-asian-hate-accountability/
 
-### 5. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 9. Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill [8/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
-Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had…
+The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.
 
-Link: https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+Link: https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
 
-### 6. The year AI got better, and the backlash got worse [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+### 10. Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series [8/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
 
-Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.
+Early reports suggest the movie will be a more direct adaptation of the novels The post Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series appeared first on Reactor .
 
-Link: https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+Link: https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/
 
-### 7. The Download: AI’s hidden methane problem and our hunt for young innovators [9/10]
-**Source:** MIT Technology Review  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.
-
-Link: https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
-
-### 8. Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died [9/10]
-**Source:** Eurogamer  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more
-
-Link: https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien
-
-### 9. Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour [9/10]
+### 11. Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour [8/10]
 **Source:** Eurogamer  
 **Category:** AI / privacy  
 **Why it matters:** Touches trust, surveillance, and the private use of AI systems.
@@ -114,7 +132,16 @@ Sony has won in the lawsuit brought against it by consumers requesting it pass o
 
 Link: https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling
 
-### 10. When They Label You a Domestic Terrorist [8/10]
+### 12. Years of Flock data is slated for deletion [7/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
+
+Important information about your dog's evolution inside.
+
+Link: https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
+
+### 13. When They Label You a Domestic Terrorist [7/10]
 **Source:** The Nation  
 **Category:** Democracy / anti-fascism  
 **Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
@@ -122,33 +149,6 @@ Link: https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ru
 Victoria Law Local, state, and federal governments have widened their dragnet against perceived political enemies. The post When They Label You a Domestic Terrorist appeared first on The Nation .
 
 Link: https://www.thenation.com/article/society/government-criminalizing-dissent/
-
-### 11. Doomsday prepping is having a mainstream moment. Here's why [8/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.
-
-Link: https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats
-
-### 12. Charter School Accused of Misspending $180M Approved to Expand [8/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-This story was originally published by CalMatters. Sign up for their newsletters.
-
-Link: https://www.the74million.org/article/charter-school-accused-of-misspending-180m-approved-to-expand/
-
-### 13. Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again [8/10]
-**Source:** NPR Health  
-**Category:** Science / health  
-**Why it matters:** Relevant to your current interest graph.
-
-Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.
-
-Link: https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again
 
 ## YouTube
 
@@ -161,54 +161,45 @@ Check out the main video: Computerphile is supported by Jane Street. Learn more 
 
 Link: https://www.youtube.com/watch?v=-ljVR0gZx0k
 
-### The Hardest Programming Job - Computerphile [7/10]
+### The Hardest Programming Job - Computerphile [6/10]
 **Creator:** Computerphile  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Systrems programming is difficult See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.
 
 Link: https://www.youtube.com/watch?v=nB3VjDPEDlo
 
-### ROOT ACCESS IN SECONDS? 😱 - Computerphile [8/10]
-**Creator:** Computerphile  
-**Verdict:** Worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street.
-
-Link: https://www.youtube.com/watch?v=EHzi9AIwm7I
-
-### Root Access in One Second: Linux Dirty Wrap - Computerphile [8/10]
-**Creator:** Computerphile  
-**Verdict:** Worth watching  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the "Dirty Wrap" exploit—a local privilege escalation vulnerability.
-
-Link: https://www.youtube.com/watch?v=GjPUCgL7YdA
-
-### Math To Impress Your Crush [8/10]
+### Daniel Radcliffe's Favorite Harry Potter Movie [8/10]
 **Creator:** WIRED  
 **Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.
+Daniel Radcliffe joins WIRED to answer his most searched questions on Google.
 
-Link: https://www.youtube.com/watch?v=rbKy8bPJkPY
+Link: https://www.youtube.com/watch?v=_5r57APxk2Q
 
-### Mathematician Fact Checks Math Slop [7/10]
+### Daniel Radcliffe Answers The Web’s Most Searched Questions [8/10]
 **Creator:** WIRED  
-**Verdict:** Probably worth watching  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Mathematician and Professor of Mathematics Po-Shen Loh as we fact check the internet, Math edition.
+Daniel Radcliffe joins WIRED to answer his most searched questions on Google.
 
-Link: https://www.youtube.com/watch?v=oXChD2e4Dmo
+Link: https://www.youtube.com/watch?v=0ZWCjoyKdEo
 
-### Step inside a Santa Camp, where Santa and Mrs. Claus learn the tricks of the trade [9/10]
+### Vance met with boos, ‘never Vance’ jeers at Turning Point USA event [9/10]
 **Creator:** NPR  
 **Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+Vice President JD Vance was met with boos and chants of “never Vance” during his speech at an event hosted by Turning Point USA on Saturday.
+
+Link: https://www.youtube.com/watch?v=htRUfVE2o8E
+
+### Step inside a Santa Camp, where Santa and Mrs. Claus learn the tricks of the trade [8/10]
+**Creator:** NPR  
+**Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
 Many of the performers who stand in for Santa are alumni of “Santa schools,” where they learn the tricks of the trade from more experienced Clauses.⁠ ⁠ The beginner class at the Santa Camp in New Hampshire is taught by Dave Callendar.
@@ -233,54 +224,54 @@ Russia’s escalating missile and jet-powered drone strikes on central Kyiv have
 
 Link: https://www.youtube.com/watch?v=CW0DjBREMis
 
-### These “ghost houses” aren’t spooky, just clever [6/10]
-**Creator:** NPR  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to your current interest graph.
-
-In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them "ghost houses."
-
-Link: https://www.youtube.com/watch?v=_SdUTy1rypo
-
-### National park visitors can now carry guns in shops and visitor centers [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Firearms are now allowed in national park visitor centers and other indoor spaces, as long as state law is being followed.⁠ ⁠ The National Park Service announced this week that it wanted to better align itself with a recent U.S.
-
-Link: https://www.youtube.com/watch?v=yxG8ajTSN-g
-
-### European Union fines TikTok $2 billion, claiming it’s 'addictive design’ can be harmful to children [8/10]
-**Creator:** NPR  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-The European Union has hit TikTok with the biggest fine ever under the bloc’s digital services legislation.
-
-Link: https://www.youtube.com/watch?v=CiD1HpCAC-M
-
-### DF Retro's 12 Days of Phoenix #8: Hot Shot [7/10]
+### DF Retro's 12 Days of Phoenix #9: Shadow of Ganymede [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
 
-Link: https://www.youtube.com/watch?v=KYavLAGHl6M
+Link: https://www.youtube.com/watch?v=Vt-HUwnonnY
 
-### The Making Of Grand Theft Auto San Andreas: The Technical Director Interviewed! [7/10]
+### Why Doesn't Grand Theft Auto 6 Use Nanite-Like Virtual Geometry? [7/10]
 **Creator:** Digital Foundry  
 **Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=hlq4Gx8SKKE
+
+### Dead Rising Wreckoning: Was It Too Early To Show It? [7/10]
+**Creator:** Digital Foundry  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+
+Link: https://www.youtube.com/watch?v=SoWa8M3GFJw
+
+### DF Retro's 12 Days of Phoenix #8: Hot Shot [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
+**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+
+► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
+
+Link: https://www.youtube.com/watch?v=KYavLAGHl6M
+
+### The Making Of Grand Theft Auto San Andreas: The Technical Director Interviewed! [6/10]
+**Creator:** Digital Foundry  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.
 
 Link: https://www.youtube.com/watch?v=Hn2s4gYZaV8
 
-### What Would Be DF's Most Magical Christmas Presents? [7/10]
+### What Would Be DF's Most Magical Christmas Presents? [6/10]
 **Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
 **Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
 
 ► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
@@ -305,32 +296,14 @@ Link: https://www.youtube.com/watch?v=evUpvTMAD3A
 
 Link: https://www.youtube.com/watch?v=osybRAIu18w
 
-### God of War Laufey Reaction: How Far Is It Pushing PS5? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
+### Final Fantasy Resonance Is a Modern JRPG Miracle | Second Screen [8/10]
+**Creator:** Second Wind  
+**Verdict:** Worth watching  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
 
-► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
+This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
 
-Link: https://www.youtube.com/watch?v=1lSEqXR5_AE
-
-### DF Retro's 12 Days of Phoenix #6: Street Warrior [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=eza6MCnFZno
-
-### BioShock Remake/Memento Mori - The Franchise Returns So What Do We Think? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Zc0BfMhk2TM ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=6iG6a4kAKLM
+Link: https://www.youtube.com/watch?v=bKCYoaxZzbs
 
 ### Yahtzee and Jack's Extended Thoughts on Dressmaker | Post-Ramblomatic [6/10]
 **Creator:** Second Wind  
@@ -370,104 +343,14 @@ Link: https://www.youtube.com/watch?v=-hCfKCQ65xw
 
 ## Trailers / Previews
 
-### JUMANJI: OPEN WORLD - Final Trailer (4K) [8/10]
-**Source:** Sony Pictures Entertainment  
+### The Exorcist: Martyrs | Official Trailer 2 [10/10]
+**Source:** Blumhouse  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
 
-Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.
+They’re all connected. The Exorcist: Martyrs is only in theaters March 12.
 
-Link: https://www.youtube.com/watch?v=SLiWA0DIMQw
-
-### Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027 [8/10]
-**Source:** Sony Pictures Entertainment  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
-
-Link: https://www.youtube.com/watch?v=O6OTJ5cvVgU
-
-### Spider-Man: Beyond the Spider-Verse - Official Trailer [8/10]
-**Source:** Sony Pictures Entertainment  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
-
-Link: https://www.youtube.com/watch?v=pDFKv81BxFU
-
-### Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1) [8/10]
-**Source:** Sony Pictures Entertainment  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.
-
-Link: https://www.youtube.com/watch?v=XfoUcZpzOFg
-
-### Spider-Man: Beyond the Spider-Verse - Location Found [8/10]
-**Source:** Sony Pictures Entertainment  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.
-
-Link: https://www.youtube.com/watch?v=ngJNVurxa7Y
-
-### The Land of Nod | Official Teaser HD | A24 [6/10]
-**Source:** A24  
-**Verdict:** Optional  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.
-
-Link: https://www.youtube.com/watch?v=h5yNXyg_wU4
-
-### Slayground | Official Trailer HD | A24 [8/10]
-**Source:** A24  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.
-
-Link: https://www.youtube.com/watch?v=J1rximt1bEQ
-
-### The Young People - Teaser Trailer - In Theaters August 20 [7/10]
-**Source:** NEON  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.
-
-Link: https://www.youtube.com/watch?v=y3yvTcrusBo
-
-### Gnomes | Official Trailer | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.
-
-Link: https://www.youtube.com/watch?v=Zwv7mbV8A3g
-
-### Split Rock | Official Trailer Feat. Clark Backo | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
-
-Link: https://www.youtube.com/watch?v=aCwVku1-LLg
-
-### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=7xbfPnly2Js
+Link: https://www.youtube.com/watch?v=MaIrSo7OzQU
 
 ### PLAY HOUSE | Official Trailer [9/10]
 **Source:** Blumhouse  
@@ -612,12 +495,3 @@ Link: https://www.youtube.com/watch?v=lgTBkA_yAZE
 Keke Palmer to Host The 33rd Annual Actor Awards Presented by SAG-AFTRA. Keke Palmer declared she’s ready for her next big hosting gig, and The Actor Awards took notes.
 
 Link: https://www.youtube.com/watch?v=8kVh0xzRKls
-
-### Neuromancer — Introducing Bridge | Official Teaser | Apple TV [10/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.
-
-Link: https://www.youtube.com/watch?v=PdsH5UWTePs
