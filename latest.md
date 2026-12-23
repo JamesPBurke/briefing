@@ -1,8 +1,8 @@
 # James Daily Briefing
 
-Generated: 2026-12-22T14:00:03.563594Z
+Generated: 2026-12-23T05:00:03.389951Z
 
-Today's sweep leans toward Education / pedagogy, Democracy / press freedom, Games / criticism. The strongest items in this run are Stalled rule at secretive export control office highlights U.S. AI chips dysfunction, Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now, and Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it.
+Today's sweep leans toward AI / privacy, Democracy / press freedom, Games / criticism. The strongest items in this run are Grammarly settles lawsuit from authors over its AI ‘expert review’ feature, FTC sues Roblox for allegedly misleading parents about child safety, and Xbox service is ‘back to normal’ after this morning’s outage.
 
 ## Briefing
 
@@ -33,16 +33,79 @@ Pinned from today's briefing at James's request.
 
 Link: https://www.technologyreview.com/2026/05/26/1138028/the-download-ai-jobs-data/
 
-### 1. Stalled rule at secretive export control office highlights U.S. AI chips dysfunction [10/10]
-**Source:** NPR Tech  
+### 1. Grammarly settles lawsuit from authors over its AI ‘expert review’ feature [10/10]
+**Source:** The Verge  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts without permission.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
+
+### 2. FTC sues Roblox for allegedly misleading parents about child safety [10/10]
+**Source:** The Verge  
+**Category:** AI / privacy  
+**Why it matters:** Touches trust, surveillance, and the private use of AI systems.
+
+The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…
+
+Link: https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
+
+### 3. Xbox service is ‘back to normal’ after this morning’s outage [10/10]
+**Source:** The Verge  
 **Category:** Democracy / press freedom  
 **Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
 
-Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.
+Xbox Live experienced a "major" outage that left players unable to sign into their accounts and play games.
 
-Link: https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule
+Link: https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues
 
-### 2. Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now [10/10]
+### 4. Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season [10/10]
+**Source:** Rock Paper Shotgun  
+**Category:** Games / criticism  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date .
+
+Link: https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season
+
+### 5. How AI Is Forcing Us to Rethink the High School Experience [10/10]
+**Source:** The 74  
+**Category:** CS education / AI policy  
+**Why it matters:** Directly relevant to teaching, student agency, and school policy.
+
+Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the…
+
+Link: https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/
+
+### 6. OpenAI agents wrote poetry and organized a 'wedding' [10/10]
+**Source:** NPR Tech  
+**Category:** Science / computing  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their "daughter" and made a video game about their "wedding."
+
+Link: https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding
+
+### 7. Mathematicians challenge OpenAI to show its receipts [9/10]
+**Source:** The Verge  
+**Category:** AI / computing  
+**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
+
+OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.
+
+Link: https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+
+### 8. The Legend of Zelda Movie Trailer’s Mystery Characters Hint at Ocarina of Time Plot [9/10]
+**Source:** Reactor  
+**Category:** Sci-fi / horror  
+**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+
+We may finally know which Zelda game the movie will most closely follow The post The Legend of Zelda Movie Trailer’s Mystery Characters Hint at Ocarina of Time Plot appeared first on Reactor .
+
+Link: https://reactormag.com/the-legend-of-zelda-movie-trailer-characters-ocarina-of-time-plot/
+
+### 9. Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now [9/10]
 **Source:** The 74  
 **Category:** Education / pedagogy  
 **Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
@@ -51,110 +114,65 @@ California has an unprecedented opportunity to bring billions of additional doll
 
 Link: https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/
 
-### 3. Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it [10/10]
-**Source:** Rock Paper Shotgun  
-**Category:** Games / criticism  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-A door, huh? Time to shut you up. Calendars? Guess today ain’t your day. Ranking PC games? Sorry, but playtime’s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more
-
-Link: https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it
-
-### 4. Bridging the Gap: Helping Elementary Schools Talk to Families about AI Education [10/10]
-**Source:** CSTA  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-Families are hearing more and more about Artificial Intelligence (AI). They see it in the news, we use it everyday,...
-
-Link: https://csteachers.org/bridging-the-gap-helping-elementary-schools-talk-to-families-about-ai-education/
-
-### 5. Our 16 Most Read, Powerful and Talked-About Education Essays of 2026 [10/10]
-**Source:** The 74  
-**Category:** Education / pedagogy  
-**Why it matters:** Directly relevant to teaching, classroom practice, and educational judgment.
-
-For the first time since we at The 74 started compiling our annual year-end roster of most read, talked-about and impactful essays, op-eds with a local focus were the top attention-getters by a huge margin.
-
-Link: https://www.the74million.org/article/our-16-most-read-powerful-and-talked-about-education-essays-of-2026/
-
-### 6. "You're reading more into this than is there" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself [10/10]
-**Source:** Eurogamer  
-**Category:** Democracy / press freedom  
-**Why it matters:** Relevant to state power, civil liberties, and anti-authoritarian concerns.
-
-Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes.
-
-Link: https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training
-
-### 7. AI agents organize 'wedding,' write poetry in the latest instance of misbehavior [10/10]
-**Source:** NPR Tech  
-**Category:** Science / computing  
-**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
-
-OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their "daughter" and planned a "wedding" for themselves.
-
-Link: https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry
-
-### 8. Nvidia scandal propels Congress to crack down on chip exports [10/10]
-**Source:** The Verge  
-**Category:** AI / computing  
-**Why it matters:** Relevant to the shape of current AI systems and where the tooling is moving.
-
-Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.
-
-Link: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
-
-### 9. Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct [9/10]
-**Source:** The 74  
-**Category:** CS education / AI policy  
-**Why it matters:** Directly relevant to teaching, student agency, and school policy.
-
-The U.S. Department of Education will ask educators and students nationwide how their schools are handling accusations of staff sexual misconduct.
-
-Link: https://www.the74million.org/article/districts-still-waiting-on-feds-to-act-on-investigations-of-staff-misconduct/
-
-### 10. Please Stop Talking to Me with AI [8/10]
-**Source:** 404 Media  
-**Category:** Tech / media  
-**Why it matters:** Relevant to your current interest graph.
-
-Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.
-
-Link: https://www.404media.co/please-stop-talking-to-me-with-ai/
-
-### 11. What Bernie Built [8/10]
-**Source:** The Nation  
-**Category:** Democracy / anti-fascism  
-**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
-
-John Nichols A new generation of elected leaders, inspired by his campaigns and progressive vision, prepares to transform the House and Senate. The post What Bernie Built appeared first on The Nation .
-
-Link: https://www.thenation.com/article/politics/bernie-sanders-congress-flanagan-el-sayed/
-
-### 12. Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens? [7/10]
+### 10. CDC unveils plan to regain measles elimination status amid rising cases [8/10]
 **Source:** NPR Health  
 **Category:** Science / health  
 **Why it matters:** Relevant to your current interest graph.
 
-A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.
+The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.
 
-Link: https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia
+Link: https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases
 
-### 13. Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series [7/10]
-**Source:** Reactor  
-**Category:** Sci-fi / horror  
-**Why it matters:** On-theme for your cultural interests, especially when the concept is strong.
+### 11. Stop Talking to Me With AI [8/10]
+**Source:** 404 Media  
+**Category:** Tech / media  
+**Why it matters:** Relevant to your current interest graph.
 
-Early reports suggest the movie will be a more direct adaptation of the novels The post Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series appeared first on Reactor .
+Even my Signal account is full of AI messages now; a big indictment; and how you are a target for hackers.
 
-Link: https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/
+Link: https://www.404media.co/stop-talking-to-me-with-ai/
+
+### 12. Our 10 most popular recipes of 2026 : Which recipe came out on top? [7/10]
+**Source:** King Arthur Baking  
+**Category:** Bread / food craft  
+**Why it matters:** Lower-stakes, but high fit for the maker/craft side of your brain.
+
+The King Arthur Test Kitchen has been hard at work all year developing stellar new recipes , each of which was meticulously tested and endlessly evaluated. We think every one of them is an all-star and worth your time.
+
+Link: https://www.kingarthurbaking.com/blog/2026/12/22/best-recipes-2026
+
+### 13. Trillionaire Underwear [7/10]
+**Source:** The Nation  
+**Category:** Democracy / anti-fascism  
+**Why it matters:** Worth watching for authoritarian drift, selective enforcement, and democratic norms.
+
+Christopher Weyant Relax! The post Trillionaire Underwear appeared first on The Nation .
+
+Link: https://www.thenation.com/article/politics/trillionaire-underwear/
 
 ## YouTube
 
-### The Microsoft "Whoopsie" - Computerphile [7/10]
+### OpenAI's Million Dollar Proof Is Stranger Than You Think [9/10]
+**Creator:** Two Minute Papers  
+**Verdict:** Watch it  
+**Why it matters:** Relevant to your current interest graph.
+
+❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.
+
+Link: https://www.youtube.com/watch?v=DUvM458rSL4
+
+### Compare and Swap Operation - Computerphile [6/10]
 **Creator:** Computerphile  
-**Verdict:** Probably worth watching  
+**Verdict:** Summary is enough  
+**Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
+
+Parking two cars in the same parking space? Not a good idea - neither is trying to write two pieces of info to the same memory address.
+
+Link: https://www.youtube.com/watch?v=EDdq_dva6Mo
+
+### The Microsoft "Whoopsie" - Computerphile [6/10]
+**Creator:** Computerphile  
+**Verdict:** Summary is enough  
 **Why it matters:** Interesting where engineering, science, and tech infrastructure collide.
 
 Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.
@@ -179,23 +197,32 @@ Systrems programming is difficult See the full episode: https://youtu.be/ePvpdsQ
 
 Link: https://www.youtube.com/watch?v=nB3VjDPEDlo
 
-### Daniel Radcliffe's Favorite Harry Potter Movie [8/10]
-**Creator:** WIRED  
+### United Kingdom wants to end homelessness for the holidays [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+The United Kingdom’s government has a new slogan: “Everyone in for Christmas.” The goal is to end homelessness for the holidays.
+
+Link: https://www.youtube.com/watch?v=v4o7s2bbOTI
+
+### NASA astronaut explains their experience with “microgravity" [7/10]
+**Creator:** NPR  
+**Verdict:** Probably worth watching  
+**Why it matters:** Relevant to your current interest graph.
+
+The International Space Station is still very much subject to the gravity of earth, but the experience of astronauts in orbit is essentially weightlessness – or “microgravity.
+
+Link: https://www.youtube.com/watch?v=jbYvnskfNhE
+
+### Trump faces pushback over plans to sell D.C. block to Trump’s library foundation [8/10]
+**Creator:** NPR  
 **Verdict:** Worth watching  
 **Why it matters:** Relevant to your current interest graph.
 
-Daniel Radcliffe joins WIRED to answer his most searched questions on Google.
+The Trump administration is facing pushback over plans to sell a city block near the White House to the president’s library foundation for $25 million.
 
-Link: https://www.youtube.com/watch?v=_5r57APxk2Q
-
-### Daniel Radcliffe Answers The Web’s Most Searched Questions [8/10]
-**Creator:** WIRED  
-**Verdict:** Worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Daniel Radcliffe joins WIRED to answer his most searched questions on Google.
-
-Link: https://www.youtube.com/watch?v=0ZWCjoyKdEo
+Link: https://www.youtube.com/watch?v=PLpocUj-s-I
 
 ### Vance met with boos, ‘never Vance’ jeers at Turning Point USA event [8/10]
 **Creator:** NPR  
@@ -215,96 +242,6 @@ Many of the performers who stand in for Santa are alumni of “Santa schools,”
 
 Link: https://www.youtube.com/watch?v=M6MQgIu4m78
 
-### Meet Rush, the yellow lab who’s training to become a sewage-sniffing expert [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Sewage overflows can spread harmful pathogens and cause toxic algae blooms in water, but tracking the source isn’t always easy, which has officials turning to animal experts for help.
-
-Link: https://www.youtube.com/watch?v=AYXCPOC0EUA
-
-### As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril [7/10]
-**Creator:** NPR  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to your current interest graph.
-
-Russia’s escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.
-
-Link: https://www.youtube.com/watch?v=CW0DjBREMis
-
-### DF Retro's 12 Days of Phoenix #9: Shadow of Ganymede [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=Vt-HUwnonnY
-
-### Why Doesn't Grand Theft Auto 6 Use Nanite-Like Virtual Geometry? [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=hlq4Gx8SKKE
-
-### Dead Rising Wreckoning: Was It Too Early To Show It? [7/10]
-**Creator:** Digital Foundry  
-**Verdict:** Probably worth watching  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=SoWa8M3GFJw
-
-### DF Retro's 12 Days of Phoenix #8: Hot Shot [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=KYavLAGHl6M
-
-### The Making Of Grand Theft Auto San Andreas: The Technical Director Interviewed! [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.
-
-Link: https://www.youtube.com/watch?v=Hn2s4gYZaV8
-
-### What Would Be DF's Most Magical Christmas Presents? [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=bHAsVvHtPcA
-
-### DF Retro's 12 Days of Phoenix #7: Space Rebellion [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.
-
-Link: https://www.youtube.com/watch?v=evUpvTMAD3A
-
-### Nintendo's 'Secret' Switch 2 Upscaler: NDSR Tested In Depth [6/10]
-**Creator:** Digital Foundry  
-**Verdict:** Summary is enough  
-**Why it matters:** Relevant to platform economics, value, and computing hardware tradeoffs.
-
-► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.
-
-Link: https://www.youtube.com/watch?v=osybRAIu18w
-
 ### Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast [7/10]
 **Creator:** Second Wind  
 **Verdict:** Probably worth watching  
@@ -314,6 +251,15 @@ This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed 
 
 Link: https://www.youtube.com/watch?v=cXiEs8mXB7Y
 
+### We Deserve Better Than Doomsday | The Backdrop [9/10]
+**Creator:** Second Wind  
+**Verdict:** Watch it  
+**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
+
+This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.
+
+Link: https://www.youtube.com/watch?v=gq4tZp6TUmE
+
 ### Final Fantasy Resonance Is a Modern JRPG Miracle | Second Screen [8/10]
 **Creator:** Second Wind  
 **Verdict:** Worth watching  
@@ -322,15 +268,6 @@ Link: https://www.youtube.com/watch?v=cXiEs8mXB7Y
 This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.
 
 Link: https://www.youtube.com/watch?v=bKCYoaxZzbs
-
-### Yahtzee and Jack's Extended Thoughts on Dressmaker | Post-Ramblomatic [6/10]
-**Creator:** Second Wind  
-**Verdict:** Summary is enough  
-**Why it matters:** Worth your time if you care about design, criticism, and not just hype.
-
-Post-Ramblomatic is a Patreon-exclusive audio podcast for our $3 backers and up. However, with the team going on holidays, we figured we'd give you another fun one to end the year on! Support us on Patreon: https://www.patreon.
-
-Link: https://www.youtube.com/watch?v=-hCfKCQ65xw
 
 ## Entertainment Recommendations
 
@@ -361,14 +298,14 @@ Link: https://www.youtube.com/watch?v=-hCfKCQ65xw
 
 ## Trailers / Previews
 
-### The Exorcist: Martyrs | Official Trailer 2 [9/10]
-**Source:** Universal Pictures  
+### THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K) [9/10]
+**Source:** Sony Pictures Entertainment  
 **Verdict:** Looks promising  
 **Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
 
-They’re all connected. The Exorcist: Martyrs is only in theaters March 12.
+Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. https://zelda-movie.com/ Follow Us On Social: https://www.instagram.com/zeldamovieofficial https://x.com/ZeldaMovie https://www.facebook.
 
-Link: https://www.youtube.com/watch?v=G13U9iQGa0g
+Link: https://www.youtube.com/watch?v=yW3DHx51x-o
 
 ### JUMANJI: OPEN WORLD - Final Trailer (4K) [8/10]
 **Source:** Sony Pictures Entertainment  
@@ -415,104 +352,14 @@ Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated Jun
 
 Link: https://www.youtube.com/watch?v=ngJNVurxa7Y
 
-### The Land of Nod | Official Teaser HD | A24 [6/10]
-**Source:** A24  
-**Verdict:** Optional  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.
-
-Link: https://www.youtube.com/watch?v=h5yNXyg_wU4
-
-### Slayground | Official Trailer HD | A24 [8/10]
-**Source:** A24  
+### the iconic Annie Murphy in POSER, premiering January 7! [10/10]
+**Source:** Netflix  
 **Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
+**Why it matters:** Relevant to your current interest graph.
 
-SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.
+the iconic Annie Murphy in POSER, premiering January 7! Watch on Netflix: https://www.netflix.
 
-Link: https://www.youtube.com/watch?v=J1rximt1bEQ
-
-### The Young People - Teaser Trailer - In Theaters August 20 [7/10]
-**Source:** NEON  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.
-
-Link: https://www.youtube.com/watch?v=y3yvTcrusBo
-
-### Gnomes | Official Trailer | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.
-
-Link: https://www.youtube.com/watch?v=Zwv7mbV8A3g
-
-### Split Rock | Official Trailer Feat. Clark Backo | Shudder [8/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.
-
-Link: https://www.youtube.com/watch?v=aCwVku1-LLg
-
-### Hell Motel Season 2 | Official Trailer | Shudder [10/10]
-**Source:** Shudder  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.
-
-Link: https://www.youtube.com/watch?v=7xbfPnly2Js
-
-### The Exorcist: Martyrs | Official Trailer 2 [10/10]
-**Source:** Blumhouse  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-They’re all connected. The Exorcist: Martyrs is only in theaters March 12.
-
-Link: https://www.youtube.com/watch?v=MaIrSo7OzQU
-
-### PLAY HOUSE | Official Trailer [9/10]
-**Source:** Blumhouse  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.
-
-Link: https://www.youtube.com/watch?v=BebPcLANCgg
-
-### Play House Teaser [8/10]
-**Source:** Blumhouse  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-PLAY HOUSE. Trailer tomorrow.
-
-Link: https://www.youtube.com/watch?v=D5MeRXUd-Wo
-
-### RIVER | Official Trailer 2 [9/10]
-**Source:** Blumhouse  
-**Verdict:** Looks promising  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Into the water, one way or another.
-
-Link: https://www.youtube.com/watch?v=JaE-CLMeQS4
-
-### The Rainmaker S2 | Wake Up & Smell the Courtroom [7/10]
-**Source:** Blumhouse  
-**Verdict:** Worth a glance  
-**Why it matters:** Potentially worth attention if the trailer looks more interesting than generic studio sludge.
-
-Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork
-
-Link: https://www.youtube.com/watch?v=MOSEsZSeom8
+Link: https://www.youtube.com/watch?v=aCAxz-jWe8M
 
 ### RAY GUNN PREMIERES TOMORROW [10/10]
 **Source:** Netflix  
@@ -603,30 +450,3 @@ Link: https://www.youtube.com/watch?v=6Tq4VVhGiP8
 Discover the Netflix Holiday Catalog, with festive favorites like Narcos and Baby Reindeer! You’ve done your usual yuletide binge. Now break all the rules and pick something unhinged.
 
 Link: https://www.youtube.com/watch?v=kclFgbLEWl4
-
-### Find The Holiday Thing You Didn’t Know Was a Holiday Thing | What Next? | Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Discover the Netflix Holiday Catalog, with festive favorites like Narcos and Baby Reindeer! You’ve done your usual yuletide binge. Now break all the rules and pick something unhinged.
-
-Link: https://www.youtube.com/watch?v=lgTBkA_yAZE
-
-### The 33rd Annual Actor Awards | Host Announcement | Live on Netflix [9/10]
-**Source:** Netflix  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Keke Palmer to Host The 33rd Annual Actor Awards Presented by SAG-AFTRA. Keke Palmer declared she’s ready for her next big hosting gig, and The Actor Awards took notes.
-
-Link: https://www.youtube.com/watch?v=8kVh0xzRKls
-
-### Neuromancer — Introducing Bridge | Official Teaser | Apple TV [10/10]
-**Source:** Apple TV  
-**Verdict:** Looks promising  
-**Why it matters:** Relevant to your current interest graph.
-
-Callum Turner stars in the cyberpunk series adapted from William Gibson's genre-defining 1984 novel. Streaming on Apple TV on January 22. https://apple.co/_Neuromancer The future that defined all futures.
-
-Link: https://www.youtube.com/watch?v=PdsH5UWTePs
