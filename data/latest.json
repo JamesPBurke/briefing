@@ -1,59 +1,69 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-23T05:00:03.389951Z",
-  "generatedAtDisplay": "2026-12-23 12:00 AM EST",
+  "generatedAt": "2026-12-23T14:00:01.460430Z",
+  "generatedAtDisplay": "2026-12-23 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / privacy, Democracy / press freedom, Games / criticism. The strongest items in this run are Grammarly settles lawsuit from authors over its AI ‘expert review’ feature, FTC sues Roblox for allegedly misleading parents about child safety, and Xbox service is ‘back to normal’ after this morning’s outage.",
+  "summary": "Today's sweep leans toward AI / computing, CS education / AI policy, AI / privacy. The strongest items in this run are No human in the loop, Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit, and Ars Technica's top video games of 2026.",
   "mainItems": [
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "title": "No human in the loop",
       "source": "The Verge",
-      "category": "AI / privacy",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "published": "2026-12-22T23:28:05+00:00",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 10
-    },
-    {
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "source": "The Verge",
-      "category": "AI / privacy",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "published": "2026-12-22T21:27:12+00:00",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…",
-      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 10
-    },
-    {
-      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "published": "2026-12-22T19:33:58+00:00",
-      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
-    },
-    {
-      "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-      "published": "2026-12-22T18:39:50+00:00",
-      "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date .",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
-    },
-    {
-      "title": "How AI Is Forcing Us to Rethink the High School Experience",
-      "source": "The 74",
       "category": "CS education / AI policy",
-      "url": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
-      "published": "2026-12-22T17:30:00+00:00",
-      "summary": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the…",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "published": "2026-12-23T12:02:32+00:00",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.",
       "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
+    {
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "source": "Ars Technica",
+      "category": "AI / privacy",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "published": "2026-12-23T12:00:55+00:00",
+      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 10
+    },
+    {
+      "title": "Ars Technica's top video games of 2026",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "published": "2026-12-23T12:00:48+00:00",
+      "summary": "Wait, were there games released this year that weren't GTA VI ?",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "Texas Advocates Urge State: Look to Partnerships to Keep School Turnarounds Going",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/texas-advocates-urge-state-look-to-partnerships-to-keep-school-turnarounds-going/",
+      "published": "2026-12-23T11:30:00+00:00",
+      "summary": "The morning after Gina Hinojosa’s unexpected election as governor, Texas education policy watchers started quietly comparing notes.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "published": "2026-12-23T10:39:56+00:00",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 10
+    },
+    {
+      "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+      "published": "2026-12-23T09:37:00+00:00",
+      "summary": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak .",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
       "score": 10
     },
     {
@@ -67,14 +77,14 @@
       "score": 10
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
       "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "published": "2026-12-22T19:54:24+00:00",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "published": "2026-12-22T14:53:32+00:00",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
     },
     {
       "title": "The Legend of Zelda Movie Trailer’s Mystery Characters Hint at Ocarina of Time Plot",
@@ -87,22 +97,22 @@
       "score": 9
     },
     {
-      "title": "Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/",
-      "published": "2026-12-22T13:30:00+00:00",
-      "summary": "California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students and families without taking a single dime from the state’s public school budget. To seize it, Gov.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
+      "title": "Democrats Should Put a $25 Minimum Wage on Trump’s Desk",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/democrats-minimum-wage-affordability-crisis/",
+      "published": "2026-12-23T10:30:00+00:00",
+      "summary": "Saru Jayaraman The debate over raising the federal minimum wage is also a debate over which workers will be left behind. The post Democrats Should Put a $25 Minimum Wage on Trump’s Desk appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "score": 8
     },
     {
-      "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
       "source": "NPR Health",
       "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
-      "published": "2026-12-22T23:17:45+00:00",
-      "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "published": "2026-12-23T10:00:00+00:00",
+      "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 8
     },
@@ -125,16 +135,6 @@
       "summary": "The King Arthur Test Kitchen has been hard at work all year developing stellar new recipes , each of which was meticulously tested and endlessly evaluated. We think every one of them is an all-star and worth your time.",
       "whyItMatters": "Lower-stakes, but high fit for the maker/craft side of your brain.",
       "score": 7
-    },
-    {
-      "title": "Trillionaire Underwear",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/trillionaire-underwear/",
-      "published": "2026-12-22T13:30:54+00:00",
-      "summary": "Christopher Weyant Relax! The post Trillionaire Underwear appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 7
     }
   ],
   "youtube": [
@@ -146,8 +146,8 @@
       "published": "2026-12-22T17:09:08+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
+      "score": 8,
+      "verdict": "Worth watching"
     },
     {
       "title": "Compare and Swap Operation - Computerphile",
@@ -194,6 +194,50 @@
       "verdict": "Summary is enough"
     },
     {
+      "title": "What Happened To Anonymous?",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=j274cW8eUpk",
+      "published": "2026-12-22T18:00:03+00:00",
+      "summary": "Former NSA hacker Kyle Hanslovan joins WIRED to answer the internet’s burning cyber defense questions.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Ex-NSA Hacker Answers Hacking Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=rXSOMsEwsto",
+      "published": "2026-12-22T17:00:19+00:00",
+      "summary": "Former NSA hacker Kyle Hanslovan joins WIRED to answer the internet’s burning cyber defense questions.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Daniel Radcliffe's Favorite Harry Potter Movie",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=_5r57APxk2Q",
+      "published": "2026-12-21T18:00:02+00:00",
+      "summary": "Daniel Radcliffe joins WIRED to answer his most searched questions on Google.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Daniel Radcliffe Answers The Web’s Most Searched Questions",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=0ZWCjoyKdEo",
+      "published": "2026-12-21T17:00:14+00:00",
+      "summary": "Daniel Radcliffe joins WIRED to answer his most searched questions on Google.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
       "title": "United Kingdom wants to end homelessness for the holidays",
       "source": "NPR",
       "category": "News / analysis",
@@ -201,8 +245,8 @@
       "published": "2026-12-22T19:59:46+00:00",
       "summary": "The United Kingdom’s government has a new slogan: “Everyone in for Christmas.” The goal is to end homelessness for the holidays.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "NASA astronaut explains their experience with “microgravity\"",
@@ -249,6 +293,94 @@
       "verdict": "Worth watching"
     },
     {
+      "title": "DF Retro's 12 Days of Phoenix #10: Maniac Mole",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=RvkpxgkB_-c",
+      "published": "2026-12-22T19:00:39+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Somehow The RTX 3070 Ti Has Returned",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=RMZR5KAP-Oc",
+      "published": "2026-12-22T18:00:22+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Hands-On With Clutch: Ex-Forza Devs Have A New Playground",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=o2KFCW3ynMU",
+      "published": "2026-12-22T17:00:23+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "DF Retro's 12 Days of Phoenix #9: Shadow of Ganymede",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=Vt-HUwnonnY",
+      "published": "2026-12-21T19:00:10+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Why Doesn't Grand Theft Auto 6 Use Nanite-Like Virtual Geometry?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=hlq4Gx8SKKE",
+      "published": "2026-12-21T18:00:36+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Dead Rising Wreckoning: Was It Too Early To Show It?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=SoWa8M3GFJw",
+      "published": "2026-12-21T17:00:40+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "DF Retro's 12 Days of Phoenix #8: Hot Shot",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=KYavLAGHl6M",
+      "published": "2026-12-20T18:00:36+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "The Making Of Grand Theft Auto San Andreas: The Technical Director Interviewed!",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=Hn2s4gYZaV8",
+      "published": "2026-12-20T17:00:29+00:00",
+      "summary": "► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
       "title": "Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast",
       "source": "Second Wind",
       "category": "Games / criticism",
@@ -256,8 +388,8 @@
       "published": "2026-12-22T22:18:13+00:00",
       "summary": "This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7,
-      "verdict": "Probably worth watching"
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "We Deserve Better Than Doomsday | The Backdrop",
@@ -283,6 +415,28 @@
     }
   ],
   "trailers": [
+    {
+      "title": "Almost Christmas | An Absolutely Absurd Christmas Dinner Scandal",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=fpxB1UDOJ_U",
+      "published": "2026-12-22T20:00:36+00:00",
+      "summary": "Gathered around the Meyers family dining table in Birmingham for Christmas dinner, unsuspecting mistress Jasmine (Keri Hilson) accidentally exposes her affair with Lonnie (J.B.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
+      "published": "2026-12-21T16:00:21+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
     {
       "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
       "source": "Sony Pictures Entertainment",
@@ -350,6 +504,149 @@
       "verdict": "Looks promising"
     },
     {
+      "title": "The Land of Nod | Official Teaser HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
+      "published": "2026-12-10T14:00:20+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 6,
+      "verdict": "Optional"
+    },
+    {
+      "title": "Slayground | Official Trailer HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+      "published": "2026-12-09T13:45:14+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "source": "NEON",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
+      "published": "2026-12-15T17:00:06+00:00",
+      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
+      "title": "Gnomes | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
+      "published": "2026-12-19T16:50:19+00:00",
+      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
+      "published": "2026-12-14T13:47:12+00:00",
+      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
+      "published": "2026-12-10T18:48:53+00:00",
+      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Anything but Ghosts | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
+      "published": "2026-12-23T13:47:13+00:00",
+      "summary": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Allie Tran Asks Horror Fans the Important Questions",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=zBHp01OXhkY",
+      "published": "2026-12-22T20:00:21+00:00",
+      "summary": "What’s your One Wish Willow wish? Which horror villains are making it into your blunt rotation? We sent Allie Tran (@chronicallyscary) to ask horror fans the important questions. Drop your answers in the comments.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=MaIrSo7OzQU",
+      "published": "2026-12-21T16:00:30+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "PLAY HOUSE | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "published": "2026-12-17T16:01:27+00:00",
+      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Play House Teaser",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
+      "published": "2026-12-16T16:00:38+00:00",
+      "summary": "PLAY HOUSE. Trailer tomorrow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "RIVER | Official Trailer 2",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=JaE-CLMeQS4",
+      "published": "2026-12-03T16:00:39+00:00",
+      "summary": "Into the water, one way or another.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Rainmaker S2 | Wake Up & Smell the Courtroom",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=MOSEsZSeom8",
+      "published": "2026-12-02T20:00:09+00:00",
+      "summary": "Welcome to law, babe. Watch The Rainmaker Season 2, Fridays at 10pm ET on @usanetwork",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
       "title": "the iconic Annie Murphy in POSER, premiering January 7!",
       "source": "Netflix",
       "category": "TV / trailer",
@@ -357,7 +654,7 @@
       "published": "2026-12-22T20:00:00+00:00",
       "summary": "the iconic Annie Murphy in POSER, premiering January 7! Watch on Netflix: https://www.netflix.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
+      "score": 9,
       "verdict": "Looks promising"
     },
     {
@@ -582,8 +879,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 13,
-    "trailerCount": 17,
-    "sourceCount": 15
+    "youtubeCount": 25,
+    "trailerCount": 32,
+    "sourceCount": 23
   }
 }
