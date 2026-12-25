@@ -1,11 +1,31 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-24T14:00:02.233269Z",
-  "generatedAtDisplay": "2026-12-24 09:00 AM EST",
+  "generatedAt": "2026-12-25T05:00:03.074881Z",
+  "generatedAtDisplay": "2026-12-25 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / privacy, Games / criticism, AI / computing. The strongest items in this run are Meta employees knew AI answers might ‘drive traffic away from publishers’, What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\", and Meta ordered to stop selling smart glasses in the Netherlands.",
+  "summary": "Today's sweep leans toward AI / privacy, Games / criticism, AI / computing. The strongest items in this run are AI chatbots quickly abandon safe medical advice when pushed, study finds, Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul, and Meta employees knew AI answers might ‘drive traffic away from publishers’.",
   "mainItems": [
+    {
+      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+      "published": "2026-12-24T22:41:50+00:00",
+      "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge",
+      "category": "Linux / anti-obsolescence",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T16:13:17+00:00",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+      "whyItMatters": "Relevant to humane computing, open-source practice, and repairability.",
+      "score": 10
+    },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "source": "The Verge",
@@ -14,7 +34,7 @@
       "published": "2026-12-24T13:08:03+00:00",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
       "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
@@ -24,7 +44,7 @@
       "published": "2026-12-24T12:41:10+00:00",
       "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
@@ -34,7 +54,7 @@
       "published": "2026-12-24T12:34:55+00:00",
       "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country.",
       "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -44,7 +64,7 @@
       "published": "2026-12-24T10:50:37+00:00",
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
+      "score": 9
     },
     {
       "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
@@ -54,46 +74,6 @@
       "published": "2026-12-24T10:00:00+00:00",
       "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
       "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 10
-    },
-    {
-      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "published": "2026-12-24T12:40:10+00:00",
-      "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "published": "2026-12-24T12:00:10+00:00",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-      "source": "Rock Paper Shotgun",
-      "category": "Democracy / press freedom",
-      "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-      "published": "2026-12-24T12:00:00+00:00",
-      "summary": "It all comes down to this.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Listen to NPR's favorite student podcasts from fourth graders",
-      "source": "NPR Education",
-      "category": "CS education / AI policy",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-      "published": "2026-12-24T10:00:00+00:00",
-      "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
       "score": 9
     },
     {
@@ -107,6 +87,36 @@
       "score": 8
     },
     {
+      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "published": "2026-12-24T12:40:10+00:00",
+      "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8
+    },
+    {
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "published": "2026-12-24T12:00:10+00:00",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
+    },
+    {
+      "title": "Listen to NPR's favorite student podcasts from fourth graders",
+      "source": "NPR Education",
+      "category": "CS education / AI policy",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 8
+    },
+    {
       "title": "A Carol for the Working Class",
       "source": "The Nation",
       "category": "Democracy / anti-fascism",
@@ -114,17 +124,7 @@
       "published": "2026-12-24T10:00:00+00:00",
       "summary": "John Nichols Dickens’s ghostly visitors changed Scrooge. But unions are suggesting that it will take something more to move today’s billionaire class. The post A Carol for the Working Class appeared first on The Nation .",
       "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
-      "score": 8
-    },
-    {
-      "title": "Colorado Governor OK’s 35 Organizations for Federal Education Tax Credit Donations",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/colorado-governor-oks-35-organizations-for-federal-education-tax-credit-donations/",
-      "published": "2026-12-23T19:30:00+00:00",
-      "summary": "Gov. Jared Polis released Thursday an initial list of 35 Colorado scholarship-granting organizations he has OK’d to participate in a new Trump-backed education tax credit.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 8
+      "score": 7
     },
     {
       "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
@@ -137,648 +137,8 @@
       "score": 7
     }
   ],
-  "youtube": [
-    {
-      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-      "source": "Two Minute Papers",
-      "category": "AI / YouTube",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "published": "2026-12-22T17:09:08+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Compare and Swap Operation - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=EDdq_dva6Mo",
-      "published": "2026-12-22T14:00:38+00:00",
-      "summary": "Parking two cars in the same parking space? Not a good idea - neither is trying to write two pieces of info to the same memory address.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "The Microsoft \"Whoopsie\" - Computerphile",
-      "source": "Computerphile",
-      "category": "Science / computing",
-      "url": "https://www.youtube.com/watch?v=KnqFNr87ceo",
-      "published": "2026-12-22T13:00:23+00:00",
-      "summary": "Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in. See the full episode: https://youtu.be/ePvpdsQUFqQ Computerphile is supported by Jane Street.",
-      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Marine Biologist Fact Checks Deep Sea Slop",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=HzxGq2B7A3Q",
-      "published": "2026-12-23T17:00:07+00:00",
-      "summary": "AI slop is littering your feed and spreading misinformation, so WIRED’s here to set the record straight. Join Marine biologist David Gruber as we fact check the internet, Deep Sea edition. WIRED recommends: https://youtu.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "What Happened To Anonymous?",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=j274cW8eUpk",
-      "published": "2026-12-22T18:00:03+00:00",
-      "summary": "Former NSA hacker Kyle Hanslovan joins WIRED to answer the internet’s burning cyber defense questions.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Ex-NSA Hacker Answers Hacking Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=rXSOMsEwsto",
-      "published": "2026-12-22T17:00:19+00:00",
-      "summary": "Former NSA hacker Kyle Hanslovan joins WIRED to answer the internet’s burning cyber defense questions.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Daniel Radcliffe's Favorite Harry Potter Movie",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=_5r57APxk2Q",
-      "published": "2026-12-21T18:00:02+00:00",
-      "summary": "Daniel Radcliffe joins WIRED to answer his most searched questions on Google.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Daniel Radcliffe Answers The Web’s Most Searched Questions",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=0ZWCjoyKdEo",
-      "published": "2026-12-21T17:00:14+00:00",
-      "summary": "Daniel Radcliffe joins WIRED to answer his most searched questions on Google.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The Ukrainian ballet will still go on this Christmas, despite deadly attack outside the opera",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=HfiXdP52dO0",
-      "published": "2026-12-24T12:37:32+00:00",
-      "summary": "A Ukrainian ballet performance that is staging this Christmas at the National Opera of Ukraine will still go on, even after a deadly attack outside the opera killed one of their colleagues.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Clint Eastwood, whose Hollywood career spanned seven decades, dies at 96",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=3rDzHem9jIE",
-      "published": "2026-12-23T17:30:29+00:00",
-      "summary": "Clint Eastwood, whose Hollywood career spanned seven decades, has died at the age of 96.⁠ ⁠ Eastwood rose to fame playing a cowboy on television before becoming an international movie star and an academy award-winning director.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Gingerbread construction with a real architect",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=buvHsL8UOig",
-      "published": "2026-12-23T16:00:39+00:00",
-      "summary": "He’s a real architect with a passion for gingerbread.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "United Kingdom wants to end homelessness for the holidays",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=v4o7s2bbOTI",
-      "published": "2026-12-22T19:59:46+00:00",
-      "summary": "The United Kingdom’s government has a new slogan: “Everyone in for Christmas.” The goal is to end homelessness for the holidays.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "NASA astronaut explains their experience with “microgravity\"",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=jbYvnskfNhE",
-      "published": "2026-12-22T16:45:27+00:00",
-      "summary": "The International Space Station is still very much subject to the gravity of earth, but the experience of astronauts in orbit is essentially weightlessness – or “microgravity.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Trump faces pushback over plans to sell D.C. block to Trump’s library foundation",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=PLpocUj-s-I",
-      "published": "2026-12-22T16:30:40+00:00",
-      "summary": "The Trump administration is facing pushback over plans to sell a city block near the White House to the president’s library foundation for $25 million.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Vance met with boos, ‘never Vance’ jeers at Turning Point USA event",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=htRUfVE2o8E",
-      "published": "2026-12-21T17:01:29+00:00",
-      "summary": "Vice President JD Vance was met with boos and chants of “never Vance” during his speech at an event hosted by Turning Point USA on Saturday.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #11: World Wrestling Championship",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=yAENsan0awI",
-      "published": "2026-12-23T19:00:38+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Should PS6 Launch With A Detachable Blu-Ray Drive?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=JqgySpatd7k",
-      "published": "2026-12-23T18:00:34+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The PS Portal 128GB Edition: Out In Japan But Nobody Knows Why?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=amgpz2C3oEc",
-      "published": "2026-12-23T17:00:27+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #10: Maniac Mole",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=RvkpxgkB_-c",
-      "published": "2026-12-22T19:00:39+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Somehow The RTX 3070 Ti Has Returned",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=RMZR5KAP-Oc",
-      "published": "2026-12-22T18:00:22+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Hands-On With Clutch: Ex-Forza Devs Have A New Playground",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=o2KFCW3ynMU",
-      "published": "2026-12-22T17:00:23+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "DF Retro's 12 Days of Phoenix #9: Shadow of Ganymede",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=Vt-HUwnonnY",
-      "published": "2026-12-21T19:00:10+00:00",
-      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Why Doesn't Grand Theft Auto 6 Use Nanite-Like Virtual Geometry?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=hlq4Gx8SKKE",
-      "published": "2026-12-21T18:00:36+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Dead by Daylight | Fully Ramblomatic",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=_QAWQgHDV18",
-      "published": "2026-12-23T17:00:03+00:00",
-      "summary": "They can't harm you, if they can't find you! Use code secondwind at the link below and get 60% off an annual plan: https://incogni.com/secondwind This week on Fully Ramblomatic, Yahtzee reviewed Dead by Daylight.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=cXiEs8mXB7Y",
-      "published": "2026-12-22T22:18:13+00:00",
-      "summary": "This video is brought to you by Knuckle Paradise, a pixel-powered, combo-packed action adventure from the creators of ScourgeBringer and NeuroVoider. Wishlist and download the free demo now. – https://store.steampowered.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "We Deserve Better Than Doomsday | The Backdrop",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=gq4tZp6TUmE",
-      "published": "2026-12-22T16:00:38+00:00",
-      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more! https://levelonegameshop.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Final Fantasy Resonance Is a Modern JRPG Miracle | Second Screen",
-      "source": "Second Wind",
-      "category": "Games / criticism",
-      "url": "https://www.youtube.com/watch?v=bKCYoaxZzbs",
-      "published": "2026-12-21T16:00:23+00:00",
-      "summary": "This video is brought to you by Numbers Go Up, the 2048 roguelike. Slide tiles, chain merges, and stack black-market mods on a 4×4 grid until one move breaks the game and the numbers stop making sense. Wishlist now on Steam.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8,
-      "verdict": "Worth watching"
-    }
-  ],
-  "trailers": [
-    {
-      "title": "Almost Christmas | An Absolutely Absurd Christmas Dinner Scandal",
-      "source": "Universal Pictures",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=fpxB1UDOJ_U",
-      "published": "2026-12-22T20:00:36+00:00",
-      "summary": "Gathered around the Meyers family dining table in Birmingham for Christmas dinner, unsuspecting mistress Jasmine (Keri Hilson) accidentally exposes her affair with Lonnie (J.B.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Exorcist: Martyrs | Official Trailer 2",
-      "source": "Universal Pictures",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
-      "published": "2026-12-21T16:00:21+00:00",
-      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
-      "published": "2026-12-22T14:15:19+00:00",
-      "summary": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. https://zelda-movie.com/ Follow Us On Social: https://www.instagram.com/zeldamovieofficial https://x.com/ZeldaMovie https://www.facebook.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-      "published": "2026-12-17T17:10:38+00:00",
-      "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the #SpiderVerse is in theatres 6.18.2027",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=O6OTJ5cvVgU",
-      "published": "2026-12-07T08:01:23+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
-      "published": "2026-12-07T08:01:15+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer (IMAX 1.43:1)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=XfoUcZpzOFg",
-      "published": "2026-12-07T08:01:12+00:00",
-      "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse - Location Found",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
-      "published": "2026-12-04T21:06:50+00:00",
-      "summary": "Location found. #SpiderVerse SPIDER-MAN™: BEYOND THE SPIDER-VERSE Animated June 18, 2027 Miles Morales returns for the final chapter of Sony Pictures Animation's Oscar®-winning Spider-Verse saga, Spider-Man™: Beyond the Spider-Verse.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Land of Nod | Official Teaser HD | A24",
-      "source": "A24",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
-      "published": "2026-12-10T14:00:20+00:00",
-      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 6,
-      "verdict": "Optional"
-    },
-    {
-      "title": "Slayground | Official Trailer HD | A24",
-      "source": "A24",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=J1rximt1bEQ",
-      "published": "2026-12-09T13:45:14+00:00",
-      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Young People - Teaser Trailer - In Theaters August 20",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
-      "published": "2026-12-15T17:00:06+00:00",
-      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
-    },
-    {
-      "title": "Gnomes | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
-      "published": "2026-12-19T16:50:19+00:00",
-      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
-      "published": "2026-12-14T13:47:12+00:00",
-      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
-      "published": "2026-12-10T18:48:53+00:00",
-      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Anything but Ghosts | Official Trailer",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
-      "published": "2026-12-23T13:47:13+00:00",
-      "summary": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Allie Tran Asks Horror Fans the Important Questions",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=zBHp01OXhkY",
-      "published": "2026-12-22T20:00:21+00:00",
-      "summary": "What’s your One Wish Willow wish? Which horror villains are making it into your blunt rotation? We sent Allie Tran (@chronicallyscary) to ask horror fans the important questions. Drop your answers in the comments.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Exorcist: Martyrs | Official Trailer 2",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=MaIrSo7OzQU",
-      "published": "2026-12-21T16:00:30+00:00",
-      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "PLAY HOUSE | Official Trailer",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
-      "published": "2026-12-17T16:01:27+00:00",
-      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Play House Teaser",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
-      "published": "2026-12-16T16:00:38+00:00",
-      "summary": "PLAY HOUSE. Trailer tomorrow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "RIVER | Official Trailer 2",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=JaE-CLMeQS4",
-      "published": "2026-12-03T16:00:39+00:00",
-      "summary": "Into the water, one way or another.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
-      "published": "2026-12-23T15:00:01+00:00",
-      "summary": "We’ll keep fighting ’til the end. The Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "the iconic Annie Murphy in POSER, premiering January 7!",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=aCAxz-jWe8M",
-      "published": "2026-12-22T20:00:00+00:00",
-      "summary": "the iconic Annie Murphy in POSER, premiering January 7! Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "RAY GUNN PREMIERES TOMORROW",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=Gk8NcUt1anM",
-      "published": "2026-12-17T18:00:00+00:00",
-      "summary": "Imagine the possibilities... From the director of THE INCREDIBLES comes RAY GUNN, PREMIERING TOMORROW! Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Free Bert: Season 2 | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=L6nDQCEH6S8",
-      "published": "2026-12-17T16:00:00+00:00",
-      "summary": "Bert Kreischer—shirtless comedian, party animal and perpetual wildcard—won the battle at his daughters’ elite private school, but the war is far from over. Now a changed Bert must decide who he really wants to be.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Find The Holiday Thing You Didn’t Know Was a Holiday Thing | What Next? | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=DRh0BQ6wd3w",
-      "published": "2026-12-17T15:00:01+00:00",
-      "summary": "Dw, it’s just a holiday thing… #findtheholidaything Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Mat Franco: Magic Reinvented | Official Trailer | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=5ufCZooCQVw",
-      "published": "2026-12-16T17:30:00+00:00",
-      "summary": "Mat Franco pushes magic in unexpected directions with mind-bending illusions and charismatic charm in this interactive show built on surprise and wonder. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Raising The Cannons | Sneak Peek | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=bg1h3wk8ywY",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Nick’s first Christmas without Mariah looked a little different….Watch RAISING THE CANNONS on December 18, only on Netflix. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Untold: One Giant Upset | Sneak Peek | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=BdHR8DUHSbQ",
-      "published": "2026-12-16T16:30:00+00:00",
-      "summary": "New York Giants players and coaches recall their rocky 2007 season and the unlikely run that led them to one of the most iconic Super Bowls ever. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Greta Gerwig’s Handcrafted Artistic Approach | NARNIA: THE MAGICIAN’S NEPHEW | Only in Theaters",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=IZHLu0R8Ugo",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "To do Aslan justice, Greta Gerwig insisted on bringing together incredible artists to hand-craft the world Aslan sings to life. NARNIA: THE MAGICIAN’S NEPHEW comes to theaters on February 12. Watch on Netflix: https://www.netflix.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Wonka’s The Golden Ticket | Season 2 Announcement | Netflix",
-      "source": "Netflix",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=uLs1YjEfINw",
-      "published": "2026-12-15T17:00:00+00:00",
-      "summary": "More from Wonka’s world of pure imagination, delicious mischief, and unexpected challenge is coming soon. Could the next golden ticket be yours? Casting for Season 2 of Wonka’s The Golden Ticket is now open at https://www.tudum.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "What the Dickens with Ferrell and Reynolds. Watch #Spirited on Apple TV.",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=8tkx14RTjdk",
-      "published": "2026-12-23T21:59:48+00:00",
-      "summary": "Start your holidays on a high note. Spirited is now streaming on Apple TV https://apple.co/_Spirited Imagine Charles Dickens’ heartwarming tale of a scrooge visited by four ghosts on Christmas Eve—but funnier.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
-      "verdict": "Looks promising"
-    }
-  ],
+  "youtube": [],
+  "trailers": [],
   "recommendations": {
     "new": [
       {
@@ -890,8 +250,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 27,
-    "trailerCount": 31,
-    "sourceCount": 24
+    "youtubeCount": 0,
+    "trailerCount": 0,
+    "sourceCount": 8
   }
 }
