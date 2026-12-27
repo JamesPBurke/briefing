@@ -1,11 +1,21 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-27T05:00:03.453058Z",
-  "generatedAtDisplay": "2026-12-27 12:00 AM EST",
+  "generatedAt": "2026-12-27T14:00:02.296158Z",
+  "generatedAtDisplay": "2026-12-27 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Games / criticism, Democracy / press freedom, Science / health. The strongest items in this run are Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off, The 50 best games of 2026, ranked: 50-41, and The RPS 100: Reader Edition (2026) - your favourite games of all time.",
+  "summary": "Today's sweep leans toward Science / health, Games / criticism, Democracy / press freedom. The strongest items in this run are The president is now in charge of picking the head of the Copyright Office, Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off, and Dads Are Still Waiting for Baby Changing Tables in Men’s Restrooms.",
   "mainItems": [
+    {
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "source": "NPR Tech",
+      "category": "Democracy / press freedom",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 10
+    },
     {
       "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
       "source": "The 74",
@@ -14,37 +24,47 @@
       "published": "2026-12-26T17:30:00+00:00",
       "summary": "Fewer than 2,000 teaching positions are vacant in Mississippi — a dramatic decline from last year, when twice as many jobs were unfilled.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 10
+      "score": 9
     },
     {
-      "title": "The 50 best games of 2026, ranked: 50-41",
+      "title": "Dads Are Still Waiting for Baby Changing Tables in Men’s Restrooms",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/zero2eight/dads-are-still-waiting-for-baby-changing-tables-in-mens-restrooms/",
+      "published": "2026-12-27T11:30:00+00:00",
+      "summary": "The photo of Donte Palmer squatting on the floor of a Texas Roadhouse restroom as he wrestled a diaper onto the toddler balanced across his lap went viral overnight.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 8
+    },
+    {
+      "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+      "published": "2026-12-27T10:01:00+00:00",
+      "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
       "source": "Eurogamer",
       "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-      "published": "2026-12-26T13:00:00+00:00",
-      "summary": "Hello! It's that time of year again, although this time we're doing things slightly differently.",
+      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months.",
       "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
+      "score": 8
     },
     {
-      "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-      "published": "2026-12-26T12:00:00+00:00",
-      "summary": "Welcome to the fourth RPS 100: Reader Edition.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
-    },
-    {
-      "title": "These Meriden Moms Want CT to Do Better on Special Education",
-      "source": "The 74",
-      "category": "Democracy / press freedom",
-      "url": "https://www.the74million.org/article/these-meriden-moms-want-ct-to-do-better-on-special-education/",
-      "published": "2026-12-26T11:30:00+00:00",
-      "summary": "When her son was in third grade, Jess LaMay decided she’d had enough. LaMay’s son was diagnosed with autism when he was 1. From age 3 onward, he had been enrolled in special education programs at Meriden Public Schools.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
     },
     {
       "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
@@ -57,6 +77,26 @@
       "score": 8
     },
     {
+      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7
+    },
+    {
+      "title": "The third RPS Christmas Cracker 2026",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 7
+    },
+    {
       "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
       "source": "NPR Health",
       "category": "Science / health",
@@ -65,60 +105,209 @@
       "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7
-    },
-    {
-      "title": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
-      "source": "404 Media",
-      "category": "Tech / media",
-      "url": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
-      "published": "2026-12-26T13:00:00+00:00",
-      "summary": "Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications for cosmology,” according to a new study.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Trump dismantled the Education Department. Here's how Democrats can respond",
-      "source": "NPR Education",
-      "category": "Education / pedagogy",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6045927/trump-dismantled-the-education-department-heres-how-democrats-can-respond",
-      "published": "2026-12-26T12:38:09+00:00",
-      "summary": "The Trump administration has made good on its promise to dismantle the U.S. Department of Education. Here's what a Democratic-controlled Congress can do to change that.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 7
-    },
-    {
-      "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-      "published": "2026-12-26T10:00:00+00:00",
-      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 7
-    },
-    {
-      "title": "The second RPS Christmas Cracker 2026",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-      "published": "2026-12-26T10:00:00+00:00",
-      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings of leftovers? It is…",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 6
     }
   ],
-  "youtube": [],
+  "youtube": [
+    {
+      "title": "This is what AI should be doing",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
+      "published": "2026-12-26T09:19:22+00:00",
+      "summary": "This is what AI should be doing",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=gizPI5W0L4g",
+      "published": "2026-12-26T07:06:07+00:00",
+      "summary": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
+      "published": "2026-12-24T19:59:42+00:00",
+      "summary": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
+      "published": "2026-12-24T16:44:59+00:00",
+      "summary": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Lutnick calls climate change ‘a religious belief’ in new video",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=HvZ2H-5AlL0",
+      "published": "2026-12-26T18:00:30+00:00",
+      "summary": "Commerce Secretary Howard Lutnick — who recently testified on Capitol Hill for his role in the Nvidia scandal — is in the hot seat again, this time for a video he released on X.⁠ ⁠ The roughly 3.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Fewer parents plan to get AI-powered toys for their kids for Christmas, survey finds",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=aSYlq3ockWU",
+      "published": "2026-12-25T17:00:38+00:00",
+      "summary": "A majority of American parents say they are not planning to buy toys powered by AI this holiday season, according to a new survey by the online advocacy group Common Sense Media.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "About 300 Palestinian worshippers attended Christmas mass in Gaza on Christmas Eve",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=nx1szH78BJk",
+      "published": "2026-12-24T21:42:49+00:00",
+      "summary": "About 300 Palestinian worshippers attended Christmas mass at the Holy Family Church in Gaza on Christmas Eve. Reporter: Anas Baba/NPR Producer: Keren Carrión/NPR",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Almost 80% of Americans now use artificial trees, survey finds",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=h1dJ4SZvMYw",
+      "published": "2026-12-24T17:00:36+00:00",
+      "summary": "The Christmas tree industry faces growing challenges — from artificial trees to climate change.⁠ ⁠ Washington State University scientist Gary Chastagner has been studying Christmas trees for nearly four decades.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Should Frame Generation Be Added As A Console OS Feature?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=xMUQxui24oc",
+      "published": "2026-12-26T17:00:03+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "DF's Best Graphics Of 2026 #5: Halo Campaign Evolved",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=upmyP8HbR1w",
+      "published": "2026-12-26T16:00:21+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Digital Foundry Community Awards: The Best Games of 2026",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=SYwDst0EnbE",
+      "published": "2026-12-25T17:00:38+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Disturbing Reports That PS3 Discs Are Starting To Die: Reaction",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=Ut0aMaSzbKg",
+      "published": "2026-12-25T16:00:39+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "DF Retro's 12 Days of Phoenix #12: Hoppie",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=7K9qX_8JiTI",
+      "published": "2026-12-24T19:00:04+00:00",
+      "summary": "► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.com/digitalfoundry ► Digital Foundry Merch: https://store.digitalfoundry.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Nvidia Dynamic Multi Frame Generation: Do We Now Recommend It?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=dT-dojnG7UY",
+      "published": "2026-12-24T18:00:28+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/Ctez5nji2to ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Sony Says There's No Rush In Launching PlayStation 6",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=9u5YIADQqCU",
+      "published": "2026-12-24T17:00:02+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "The Night of the Swole Santa | The Backdrop",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=DG87wZKoDI4",
+      "published": "2026-12-24T16:00:32+00:00",
+      "summary": "Are you ready for some Merry Swoleness? Support us on Patreon: https://www.patreon.com/SecondWindGroup Second Wind Merch: https://shop.secondwindgroup.com/",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    }
+  ],
   "trailers": [
+    {
+      "title": "Almost Christmas | An Absolutely Absurd Christmas Dinner Scandal",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=fpxB1UDOJ_U",
+      "published": "2026-12-22T20:00:36+00:00",
+      "summary": "Gathered around the Meyers family dining table in Birmingham for Christmas dinner, unsuspecting mistress Jasmine (Keri Hilson) accidentally exposes her affair with Lonnie (J.B.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
+      "published": "2026-12-21T16:00:21+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
     {
       "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
       "source": "Sony Pictures Entertainment",
@@ -172,6 +361,226 @@
       "summary": "You gotta make a choice. Or the choice makes you. Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Land of Nod | Official Teaser HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
+      "published": "2026-12-10T14:00:20+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Kyle Edward Ball, THE LAND OF NOD – Coming Soon.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 6,
+      "verdict": "Optional"
+    },
+    {
+      "title": "Slayground | Official Trailer HD | A24",
+      "source": "A24",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+      "published": "2026-12-09T13:45:14+00:00",
+      "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "source": "NEON",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
+      "published": "2026-12-15T17:00:06+00:00",
+      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
+      "title": "Gnomes | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
+      "published": "2026-12-19T16:50:19+00:00",
+      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
+      "published": "2026-12-14T13:47:12+00:00",
+      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
+      "published": "2026-12-10T18:48:53+00:00",
+      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Anything but Ghosts | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
+      "published": "2026-12-23T13:47:13+00:00",
+      "summary": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Allie Tran Asks Horror Fans the Important Questions",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=zBHp01OXhkY",
+      "published": "2026-12-22T20:00:21+00:00",
+      "summary": "What’s your One Wish Willow wish? Which horror villains are making it into your blunt rotation? We sent Allie Tran (@chronicallyscary) to ask horror fans the important questions. Drop your answers in the comments.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=MaIrSo7OzQU",
+      "published": "2026-12-21T16:00:30+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "PLAY HOUSE | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "published": "2026-12-17T16:01:27+00:00",
+      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Play House Teaser",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
+      "published": "2026-12-16T16:00:38+00:00",
+      "summary": "PLAY HOUSE. Trailer tomorrow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "BILLS WIN FOR CHRISTMAS",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=a8ct-bnEH-Y",
+      "published": "2026-12-26T01:17:58+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "stress level: josh allen",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=S8JXVDVQFsE",
+      "published": "2026-12-26T00:42:11+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "2027 Returning Series #Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=XW0EHkbVFo8",
+      "published": "2026-12-25T15:00:00+00:00",
+      "summary": "BRIDGERTON WEDNESDAY ONE PIECE GINNY & GEORGIA A DIFFERENT WORLD THE FOUR SEASONS FOREVER THE HUNTING WIVES and more of your favorite Netflix shows are coming back in 2027. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Shows Returning in 2027 | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=amQoe19QI5E",
+      "published": "2026-12-25T15:00:00+00:00",
+      "summary": "Bridgerton, Ginny & Georgia, Wednesday, The Hunting Wives, and more of your favorite Netflix shows are coming back in 2027. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Bridgerton: Season 5 | Official Teaser | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=ovCGEfTqDdo",
+      "published": "2026-12-25T13:00:00+00:00",
+      "summary": "Lady Kilmartin and Miss Stirling request your attention, dear reader. Bridgerton Season 5 premieres on May 13, only on Netflix. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
+      "published": "2026-12-23T15:00:01+00:00",
+      "summary": "We’ll keep fighting ’til the end. The Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "the iconic Annie Murphy in POSER, premiering January 7!",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=aCAxz-jWe8M",
+      "published": "2026-12-22T20:00:00+00:00",
+      "summary": "the iconic Annie Murphy in POSER, premiering January 7! Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Santa’s taking the rest of the year off. #ShesFine — A new comedy series, premiering January 27",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=gVwq1D6oR00",
+      "published": "2026-12-26T19:59:48+00:00",
+      "summary": "Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.com/AppleTV TikTok: https://tiktok.com/@AppleTV Facebook: https://facebook.com/AppleTV Threads: https://threads.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "What the Dickens with Ferrell and Reynolds. Watch #Spirited on Apple TV.",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=8tkx14RTjdk",
+      "published": "2026-12-23T21:59:48+00:00",
+      "summary": "Start your holidays on a high note. Spirited is now streaming on Apple TV https://apple.co/_Spirited Imagine Charles Dickens’ heartwarming tale of a scrooge visited by four ghosts on Christmas Eve—but funnier.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
       "verdict": "Looks promising"
     }
   ],
@@ -285,9 +694,9 @@
     }
   ],
   "stats": {
-    "mainCount": 11,
-    "youtubeCount": 0,
-    "trailerCount": 5,
-    "sourceCount": 7
+    "mainCount": 10,
+    "youtubeCount": 16,
+    "trailerCount": 27,
+    "sourceCount": 17
   }
 }
