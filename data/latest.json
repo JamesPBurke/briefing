@@ -1,11 +1,21 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-29T14:00:03.310325Z",
-  "generatedAtDisplay": "2026-12-29 09:00 AM EST",
+  "generatedAt": "2026-12-30T05:00:01.686322Z",
+  "generatedAtDisplay": "2026-12-30 12:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Education / pedagogy. The strongest items in this run are Four predictions for cybersecurity in 2027, Springer Nature’s websites have been offline for days after a cyberattack, and Big scientific publisher down for five days due to cybersecurity incident.",
+  "summary": "Today's sweep leans toward Democracy / press freedom, Games / criticism, CS education / AI policy. The strongest items in this run are CA Schools Still Rely Heavily on Underprepared Teachers Despite $1.7B Investment, Four predictions for cybersecurity in 2027, and Edwin's most anticipated PC games for 2027.",
   "mainItems": [
+    {
+      "title": "CA Schools Still Rely Heavily on Underprepared Teachers Despite $1.7B Investment",
+      "source": "The 74",
+      "category": "CS education / AI policy",
+      "url": "https://www.the74million.org/article/ca-schools-still-rely-heavily-on-underprepared-teachers-despite-1-7b-investment/",
+      "published": "2026-12-29T17:30:00+00:00",
+      "summary": "Nearly 1 in 6 students in California were taught by a teacher who lacked the appropriate credentials and training to teach that class in 2024-25, despite $1.",
+      "whyItMatters": "Directly relevant to teaching, student agency, and school policy.",
+      "score": 10
+    },
     {
       "title": "Four predictions for cybersecurity in 2027",
       "source": "MIT Technology Review",
@@ -17,34 +27,64 @@
       "score": 10
     },
     {
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "title": "Edwin's most anticipated PC games for 2027",
+      "source": "Rock Paper Shotgun",
+      "category": "Democracy / press freedom",
+      "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
+      "published": "2026-12-29T17:00:00+00:00",
+      "summary": "Ugh, this nonsense again? I thought we'd established last year that anticipating things is bad for you. It only results in disappointment, wrinkles and gastric trouble.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
+    },
+    {
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "source": "The Verge",
+      "category": "Democracy / press freedom",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "published": "2026-12-29T16:23:09+00:00",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.",
+      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
+      "score": 9
+    },
+    {
+      "title": "The RPS Selection Box: James' bonus games of the year 2026",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+      "published": "2026-12-29T16:00:00+00:00",
+      "summary": "In a naked attempt by my colleagues to stop me contsantly bringing up Denshattack – hah, you've already failed - they've asked me to join in on sharing which of my Advent Calendar -voted games came up short.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
+    {
+      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "published": "2026-12-29T15:52:10+00:00",
+      "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
+    {
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "source": "Eurogamer",
+      "category": "AI / privacy",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "published": "2026-12-29T15:14:20+00:00",
+      "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
+      "whyItMatters": "Touches trust, surveillance, and the private use of AI systems.",
+      "score": 9
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
       "source": "The Verge",
       "category": "AI / computing",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "published": "2026-12-28T16:19:35+00:00",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports.",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published": "2026-12-29T23:24:45+00:00",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question.",
       "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "published": "2026-12-28T15:13:05+00:00",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 10
-    },
-    {
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "published": "2026-12-29T12:00:15+00:00",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
+      "score": 8
     },
     {
       "title": "2026 Research Roundup: 5 Big Questions Shaping the Push for Affordable Childcare",
@@ -54,47 +94,7 @@
       "published": "2026-12-29T11:30:00+00:00",
       "summary": "For early care and education, 2026 brought historic momentum and deep uncertainty.",
       "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "published": "2026-12-29T11:11:29+00:00",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "source": "MIT Technology Review",
-      "category": "AI / computing",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "published": "2026-12-29T10:00:00+00:00",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 9
-    },
-    {
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "source": "The Verge",
-      "category": "Democracy / press freedom",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "published": "2026-12-28T17:16:06+00:00",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
-    },
-    {
-      "title": "Callum's most anticipated PC games for 2027",
-      "source": "Rock Paper Shotgun",
-      "category": "Games / criticism",
-      "url": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
-      "published": "2026-12-28T17:00:00+00:00",
-      "summary": "2027 feels like a big year. Mainly because I turn 30 and will finally be able to relate to that one Bo Burnham song where he's terrified that no one will say \"Ah, you're in your twenties. You're still young\" ever again.",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 9
+      "score": 8
     },
     {
       "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
@@ -107,146 +107,47 @@
       "score": 8
     },
     {
-      "title": "New blood test can detect changes associated with Alzheimer's disease",
+      "title": "The last working day for Link, the hospital dog",
       "source": "NPR Health",
       "category": "Science / health",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
-      "published": "2026-12-28T22:04:32+00:00",
-      "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+      "published": "2026-12-29T21:46:35+00:00",
+      "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8
-    },
-    {
-      "title": "Congress Can Reassert its War Powers and Block Trump’s Cuba War Scheming",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/congress-war-powers-block-trumps-cuba-war-scheming/",
-      "published": "2026-12-29T10:30:00+00:00",
-      "summary": "John Nichols The new House and Senate should use every tool: the power of the purse, oversight subpoenas and the prospect of impeachment to end Trump’s military madness.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 7
     },
     {
-      "title": "With Werwulf, Robert Eggers May Have Made The Best Film of 2026",
-      "source": "Reactor",
-      "category": "Sci-fi / horror",
-      "url": "https://reactormag.com/movie-review-werwulf/",
-      "published": "2026-12-28T14:30:06+00:00",
-      "summary": "A brutal, breathtaking masterpiece. The post With Werwulf , Robert Eggers May Have Made The Best Film of 2026 appeared first on Reactor .",
-      "whyItMatters": "On-theme for your cultural interests, especially when the concept is strong.",
+      "title": "Sure looks like insider trading",
+      "source": "404 Media",
+      "category": "Tech / media",
+      "url": "https://www.404media.co/sure-looks-like-insider-trading/",
+      "published": "2026-12-29T15:22:03+00:00",
+      "summary": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7
+    },
+    {
+      "title": "RFK Jr. Ignores Spreading Diseases",
+      "source": "The Nation",
+      "category": "Democracy / anti-fascism",
+      "url": "https://www.thenation.com/article/politics/rfk-jr-ignores-spreading-diseases/",
+      "published": "2026-12-29T13:30:04+00:00",
+      "summary": "Peter Kuper A measles outbreak thanks to MAHA. The post RFK Jr. Ignores Spreading Diseases appeared first on The Nation .",
+      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 6
     }
   ],
   "youtube": [
     {
-      "title": "Marques Brownlee Explores His Impact on the Internet",
-      "source": "WIRED",
-      "category": "Tech / media",
-      "url": "https://www.youtube.com/watch?v=3jkwf42jIBo",
-      "published": "2026-12-28T17:00:06+00:00",
-      "summary": "What impact has Marques Brownlee (a.k.a. MKBHD) had on the internet? WIRED combs the web for data about Marques and presents all the information to him.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "SpaceX shares added to millions of Trump Accounts",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=kVf9Cxihe1U",
-      "published": "2026-12-28T23:30:26+00:00",
-      "summary": "Elon Musk and SpaceX donated company shares to millions of Trump Accounts this week.⁠ ⁠ Trump Accounts are an old idea that became reality this year with a Trump rebranding.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Watch it"
-    },
-    {
-      "title": "Trump: U.S. launched strikes on Cuban drone, missile program",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=IYmoqFOV-TA",
-      "published": "2026-12-28T16:56:26+00:00",
-      "summary": "President Trump announced at 2 a.m. Monday that the U.S. had launched a precision strike on two facilities in the Port of Havana in Cuba.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "Lutnick calls climate change ‘a religious belief’ in new video",
-      "source": "NPR",
-      "category": "News / analysis",
-      "url": "https://www.youtube.com/watch?v=HvZ2H-5AlL0",
-      "published": "2026-12-26T18:00:30+00:00",
-      "summary": "Commerce Secretary Howard Lutnick — who recently testified on Capitol Hill for his role in the Nvidia scandal — is in the hot seat again, this time for a video he released on X.⁠ ⁠ The roughly 3.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
-    },
-    {
-      "title": "Until Dawn 2 Confirmed As 30FPS On PS5 And Pro - So What Do We Think Of That?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=QKFCpDQWh7M",
-      "published": "2026-12-28T18:00:04+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "DF's Best Graphics Of 2026 #3: Crimson Desert",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=SlYub2jGLaU",
-      "published": "2026-12-28T17:00:22+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
-    },
-    {
-      "title": "The Making Of Grand Theft Auto 4: The Technical Director Interviewed!",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=5uc-0LLhybk",
-      "published": "2026-12-27T17:00:09+00:00",
-      "summary": "► Watch the Full Video Here For The Complete Obbe Vermeij Interview: https://youtu.be/MZriPX_4NNQ ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "title": "Music to Code by? (Soundcheck Question 2026) - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=3ENWTiXvEiI",
+      "published": "2026-12-29T14:00:18+00:00",
+      "summary": "We asked all the Computerphile contributors the same sound-check question in 2026 - if you're coding, what do you listen to? Contributors: John Wickerson Ally Donaldson Ayse Kucukyilmaz Dave Fowler Alex Schuckert Eleanor Crane David Kelly…",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
       "score": 6,
       "verdict": "Summary is enough"
-    },
-    {
-      "title": "DF's Best Graphics Of 2026 #4: Zelda - Ocarina of Time",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=U1HX2oYpOuk",
-      "published": "2026-12-27T16:00:27+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "Should Frame Generation Be Added As A Console OS Feature?",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=xMUQxui24oc",
-      "published": "2026-12-26T17:00:03+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 6,
-      "verdict": "Summary is enough"
-    },
-    {
-      "title": "DF's Best Graphics Of 2026 #5: Halo Campaign Evolved",
-      "source": "Digital Foundry",
-      "category": "Games / hardware",
-      "url": "https://www.youtube.com/watch?v=upmyP8HbR1w",
-      "published": "2026-12-26T16:00:21+00:00",
-      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
-      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
-      "score": 7,
-      "verdict": "Probably worth watching"
     },
     {
       "title": "Late Game Queen's Domain Hijinks w/ Jack and Marty -- Part 2",
@@ -295,50 +196,6 @@
   ],
   "trailers": [
     {
-      "title": "River | Swim For Your Life",
-      "source": "Universal Pictures",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=8_JefIDx-8g",
-      "published": "2026-12-28T17:00:26+00:00",
-      "summary": "You won’t see him until it’s too late. Experience RIVER only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Almost Christmas | An Absolutely Absurd Christmas Dinner Scandal",
-      "source": "Universal Pictures",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=fpxB1UDOJ_U",
-      "published": "2026-12-22T20:00:36+00:00",
-      "summary": "Gathered around the Meyers family dining table in Birmingham for Christmas dinner, unsuspecting mistress Jasmine (Keri Hilson) accidentally exposes her affair with Lonnie (J.B.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
-      "published": "2026-12-22T14:15:19+00:00",
-      "summary": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. https://zelda-movie.com/ Follow Us On Social: https://www.instagram.com/zeldamovieofficial https://x.com/ZeldaMovie https://www.facebook.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
-      "source": "Sony Pictures Entertainment",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-      "published": "2026-12-17T17:10:38+00:00",
-      "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
       "title": "The Land of Nod | Official Teaser HD | A24",
       "source": "A24",
       "category": "Film / trailer",
@@ -356,105 +213,6 @@
       "url": "https://www.youtube.com/watch?v=J1rximt1bEQ",
       "published": "2026-12-09T13:45:14+00:00",
       "summary": "SUBSCRIBE: http://bit.ly/A24subscribe From writer/director Jeremy Saulnier and starring Cory Michael Smith, Chase Sui Wonders, Stanley Simons, Sophie Wilde, Young Mazino, Imogen Poots, Matty Matheson, with James Badge Dale and Stephen Root.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Young People - Teaser Trailer - In Theaters August 20",
-      "source": "NEON",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
-      "published": "2026-12-15T17:00:06+00:00",
-      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 7,
-      "verdict": "Worth a glance"
-    },
-    {
-      "title": "Gnomes | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
-      "published": "2026-12-19T16:50:19+00:00",
-      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
-      "published": "2026-12-14T13:47:12+00:00",
-      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 8,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Hell Motel Season 2 | Official Trailer | Shudder",
-      "source": "Shudder",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=7xbfPnly2Js",
-      "published": "2026-12-10T18:48:53+00:00",
-      "summary": "Check in for another season of terror. Hell Motel returns for Season 2. MURDER AT RED MOUNTAIN premieres January 12 on Shudder. #Shudder #HellMotel #MurderAtRedMountain Subscribe: http://ow.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Anything but Ghosts | Official Trailer",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
-      "published": "2026-12-23T13:47:13+00:00",
-      "summary": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Allie Tran Asks Horror Fans the Important Questions",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=zBHp01OXhkY",
-      "published": "2026-12-22T20:00:21+00:00",
-      "summary": "What’s your One Wish Willow wish? Which horror villains are making it into your blunt rotation? We sent Allie Tran (@chronicallyscary) to ask horror fans the important questions. Drop your answers in the comments.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 10,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "The Exorcist: Martyrs | Official Trailer 2",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=MaIrSo7OzQU",
-      "published": "2026-12-21T16:00:30+00:00",
-      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "PLAY HOUSE | Official Trailer",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
-      "published": "2026-12-17T16:01:27+00:00",
-      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
-      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Play House Teaser",
-      "source": "Blumhouse",
-      "category": "Film / trailer",
-      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
-      "published": "2026-12-16T16:00:38+00:00",
-      "summary": "PLAY HOUSE. Trailer tomorrow.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 8,
       "verdict": "Looks promising"
@@ -534,28 +292,6 @@
       "summary": "the iconic Annie Murphy in POSER, premiering January 7! Watch on Netflix: https://www.netflix.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "Santa’s taking the rest of the year off. #ShesFine — A new comedy series, premiering January 27",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=gVwq1D6oR00",
-      "published": "2026-12-26T19:59:48+00:00",
-      "summary": "Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.com/AppleTV TikTok: https://tiktok.com/@AppleTV Facebook: https://facebook.com/AppleTV Threads: https://threads.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 9,
-      "verdict": "Looks promising"
-    },
-    {
-      "title": "What the Dickens with Ferrell and Reynolds. Watch #Spirited on Apple TV.",
-      "source": "Apple TV",
-      "category": "TV / trailer",
-      "url": "https://www.youtube.com/watch?v=8tkx14RTjdk",
-      "published": "2026-12-23T21:59:48+00:00",
-      "summary": "Start your holidays on a high note. Spirited is now streaming on Apple TV https://apple.co/_Spirited Imagine Charles Dickens’ heartwarming tale of a scrooge visited by four ghosts on Christmas Eve—but funnier.",
-      "whyItMatters": "Relevant to your current interest graph.",
-      "score": 10,
       "verdict": "Looks promising"
     }
   ],
@@ -670,8 +406,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 14,
-    "trailerCount": 24,
-    "sourceCount": 21
+    "youtubeCount": 5,
+    "trailerCount": 9,
+    "sourceCount": 13
   }
 }
