@@ -1,11 +1,51 @@
 {
   "status": "ok",
-  "generatedAt": "2027-01-01T05:00:01.795597Z",
-  "generatedAtDisplay": "2027-01-01 12:00 AM EST",
+  "generatedAt": "2027-01-01T14:00:01.753485Z",
+  "generatedAtDisplay": "2027-01-01 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward Games / criticism, Democracy / press freedom, Education / pedagogy. The strongest items in this run are What made California storms bad enough to postpone the Rose Parade, Bullying Drove These Families to Homeschool. Leaving Public School Came at a Cost, and The RPS Selection Box: Edwin's bonus games of the year 2026.",
+  "summary": "Today's sweep leans toward AI / computing, Games / criticism, Education / pedagogy. The strongest items in this run are What to expect at CES 2027, Physical AI’s big year came with warning signs of a possible slowdown, and Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\".",
   "mainItems": [
+    {
+      "title": "What to expect at CES 2027",
+      "source": "The Verge",
+      "category": "AI / computing",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "published": "2027-01-01T13:25:37+00:00",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published": "2027-01-01T12:00:59+00:00",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 9
+    },
+    {
+      "title": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+      "published": "2027-01-01T10:00:00+00:00",
+      "summary": "That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
+    },
+    {
+      "title": "Parents struggling to keep up with school apps",
+      "source": "NPR Education",
+      "category": "Education / pedagogy",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6077485/parents-struggling-to-keep-up-with-school-apps",
+      "published": "2027-01-01T09:13:15+00:00",
+      "summary": "Parents are overwhelmed by the glut of apps they need to keep track of for their kid's education.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 9
+    },
     {
       "title": "What made California storms bad enough to postpone the Rose Parade",
       "source": "The Verge",
@@ -37,24 +77,14 @@
       "score": 9
     },
     {
-      "title": "School Screen Time Laws Are Evolving From ‘How Much?’ to ‘What Kind of Content?’",
-      "source": "The 74",
-      "category": "Education / pedagogy",
-      "url": "https://www.the74million.org/article/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/",
-      "published": "2026-12-31T11:30:00+00:00",
-      "summary": "Is there a difference between a 30-minute video of Sesame Street and a Mr.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 9
-    },
-    {
-      "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-      "source": "Eurogamer",
-      "category": "Democracy / press freedom",
-      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-      "published": "2026-12-31T10:00:00+00:00",
-      "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success.",
-      "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
-      "score": 9
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "source": "Ars Technica",
+      "category": "AI / computing",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
+      "score": 8
     },
     {
       "title": "2026’s biggest power play",
@@ -97,48 +127,427 @@
       "score": 8
     },
     {
-      "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-      "published": "2026-12-31T14:57:00+00:00",
-      "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8
-    },
-    {
-      "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-      "published": "2026-12-31T14:13:40+00:00",
-      "summary": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8
-    },
-    {
-      "title": "Earth’s Rotation is Becoming More Unstable, Scientists Discover",
+      "title": "Our favorite moments of 2026",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/",
-      "published": "2026-12-31T12:00:00+00:00",
-      "summary": "Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.",
+      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "You showed up for your communities, for independent journalism, and for a good time.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 7
-    },
-    {
-      "title": "Cuba Is the Logical Endgame of Trump’s Mobster Presidency",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/world/cuba-trump-mobster-goodfellas/",
-      "published": "2026-12-31T10:00:00+00:00",
-      "summary": "Dave Zirin The US elected this mobster thinking that we needed a merciless, charming sociopath in the style of the beloved cinematic antihero. Now we’re reaping the consequences.",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
       "score": 7
     }
   ],
-  "youtube": [],
-  "trailers": [],
+  "youtube": [
+    {
+      "title": "What Anthropic Just Slipped Onto Your Computer",
+      "source": "Two Minute Papers",
+      "category": "AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "published": "2026-12-31T10:15:08+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Music to Code by? (Soundcheck Question 2026) - Computerphile",
+      "source": "Computerphile",
+      "category": "Science / computing",
+      "url": "https://www.youtube.com/watch?v=3ENWTiXvEiI",
+      "published": "2026-12-29T14:00:18+00:00",
+      "summary": "We asked all the Computerphile contributors the same sound-check question in 2026 - if you're coding, what do you listen to? Contributors: John Wickerson Ally Donaldson Ayse Kucukyilmaz Dave Fowler Alex Schuckert Eleanor Crane David Kelly…",
+      "whyItMatters": "Interesting where engineering, science, and tech infrastructure collide.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "The Theme Tune of Arrakis",
+      "source": "WIRED",
+      "category": "Tech / media",
+      "url": "https://www.youtube.com/watch?v=ymeAoVtAA4I",
+      "published": "2026-12-29T18:00:04+00:00",
+      "summary": "Hans Zimmer joins WIRED to answer the internet’s burning questions about film scoring.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Russia, Ukraine swap hundreds of POWs amid holiday ceasefires",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=-MLCagK5zsU",
+      "published": "2026-12-31T16:00:00+00:00",
+      "summary": "Ukraine and Russia are finalizing a prisoner exchange — part of a series of swaps that began just before Christmas. Russia and Ukraine exchanged another 350 POWs on New Year’s Eve.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Has American opinion shifted on China's economic power?",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=ivDFtQIDhVU",
+      "published": "2026-12-30T21:00:28+00:00",
+      "summary": "2026 included an unprecedented four meetings between leaders of the U.S. and China, making it a landmark year for great power diplomacy. Most recently, China’s government assailed the passage of a U.S.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Astronauts complete repairs to ISS's cooling system",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=ExV5NeK4lOM",
+      "published": "2026-12-30T18:38:02+00:00",
+      "summary": "A pair of astronauts finished their third and final space walk to fix a damaged cooling system aboard the International Space Station that failed over a week ago.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Analysts skeptical Cuban drones posed a threat",
+      "source": "NPR",
+      "category": "News / analysis",
+      "url": "https://www.youtube.com/watch?v=p9y69tFcNas",
+      "published": "2026-12-29T17:00:38+00:00",
+      "summary": "President Trump says Monday’s attack on a Cuban missile and drone facility and naval shipyard in the port of Havana eliminated a direct threat to the country, but weapons analysts say the drones were rudimentary.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "Sony Reveals PS5 Quality + Endurance Testing... But Why Now?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=0L4gsp9dcw8",
+      "published": "2026-12-31T17:00:05+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Digital Foundry: Our Verdict On 2026 Gaming + Technology",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=i6EjmtaoGKg",
+      "published": "2026-12-31T16:00:35+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/YvFZtlolCg0 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Would Sony Have Preferred GTA 6 As A PlayStation 6 Game?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=JQ8gZjC_9Ck",
+      "published": "2026-12-30T18:00:05+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "DF's Best Graphics Of 2026 #1: Grand Theft Auto 6... Of Course",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=AI9QWlGSGgM",
+      "published": "2026-12-30T17:00:07+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Is Switch 2 Powerful Enough To Be Your Main Console?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=XhOnOqoZw00",
+      "published": "2026-12-29T18:00:04+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/YvFZtlolCg0 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "DF's Best Graphics Of 2026 #2: Gears of War - E-Day",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=xceTu0BUNCc",
+      "published": "2026-12-29T17:00:08+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Second Wind's Favorite Movies and TV Series of 2026",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=hSScW-IEHoA",
+      "published": "2026-12-31T16:00:38+00:00",
+      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more. -- https://levelonegameshop.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9,
+      "verdict": "Watch it"
+    },
+    {
+      "title": "Second Wind's Favorite Video Games of 2026",
+      "source": "Second Wind",
+      "category": "Games / criticism",
+      "url": "https://www.youtube.com/watch?v=fm0jxhT5Pag",
+      "published": "2026-12-30T17:00:12+00:00",
+      "summary": "This video is brought to you by Level One Game Shop, Kansas City's most magnificent merchants of board games, RPG books and accessories, trading cards, dice, miniatures, and more. -- https://levelonegameshop.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8,
+      "verdict": "Worth watching"
+    }
+  ],
+  "trailers": [
+    {
+      "title": "River | Eff’d Up And Scary",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=oE3iY49pREk",
+      "published": "2026-12-31T17:00:03+00:00",
+      "summary": "You’ve been warned. See RIVER only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "River | Meet Carla",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=Ozp3GbEt_FI",
+      "published": "2026-12-30T17:00:24+00:00",
+      "summary": "Whatever it takes. Jessica Rothe is Carla. See her in RIVER only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "River | Swim For Your Life",
+      "source": "Universal Pictures",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=8_JefIDx-8g",
+      "published": "2026-12-28T17:00:26+00:00",
+      "summary": "You won’t see him until it’s too late. Experience RIVER only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+      "published": "2026-12-22T14:15:19+00:00",
+      "summary": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. https://zelda-movie.com/ Follow Us On Social: https://www.instagram.com/zeldamovieofficial https://x.com/ZeldaMovie https://www.facebook.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
+      "published": "2026-12-17T17:10:38+00:00",
+      "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "source": "NEON",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
+      "published": "2026-12-15T17:00:06+00:00",
+      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
+      "title": "Gnomes | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
+      "published": "2026-12-19T16:50:19+00:00",
+      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
+      "published": "2026-12-14T13:47:12+00:00",
+      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Anything but Ghosts | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
+      "published": "2026-12-23T13:47:13+00:00",
+      "summary": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Allie Tran Asks Horror Fans the Important Questions",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=zBHp01OXhkY",
+      "published": "2026-12-22T20:00:21+00:00",
+      "summary": "What’s your One Wish Willow wish? Which horror villains are making it into your blunt rotation? We sent Allie Tran (@chronicallyscary) to ask horror fans the important questions. Drop your answers in the comments.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=MaIrSo7OzQU",
+      "published": "2026-12-21T16:00:30+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "PLAY HOUSE | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "published": "2026-12-17T16:01:27+00:00",
+      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Play House Teaser",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
+      "published": "2026-12-16T16:00:38+00:00",
+      "summary": "PLAY HOUSE. Trailer tomorrow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Don't forget what happened last season on Ginny & Georgia",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=4CmF2zLJvuQ",
+      "published": "2026-12-30T20:00:00+00:00",
+      "summary": "Ginny & Georgia Season 4 premieres January 21! Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "BILLS WIN FOR CHRISTMAS",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=a8ct-bnEH-Y",
+      "published": "2026-12-26T01:17:58+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "stress level: josh allen",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=S8JXVDVQFsE",
+      "published": "2026-12-26T00:42:11+00:00",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "2027 Returning Series #Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=XW0EHkbVFo8",
+      "published": "2026-12-25T15:00:00+00:00",
+      "summary": "BRIDGERTON WEDNESDAY ONE PIECE GINNY & GEORGIA A DIFFERENT WORLD THE FOUR SEASONS FOREVER THE HUNTING WIVES and more of your favorite Netflix shows are coming back in 2027. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Shows Returning in 2027 | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=amQoe19QI5E",
+      "published": "2026-12-25T15:00:00+00:00",
+      "summary": "Bridgerton, Ginny & Georgia, Wednesday, The Hunting Wives, and more of your favorite Netflix shows are coming back in 2027. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Bridgerton: Season 5 | Official Teaser | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=ovCGEfTqDdo",
+      "published": "2026-12-25T13:00:00+00:00",
+      "summary": "Lady Kilmartin and Miss Stirling request your attention, dear reader. Bridgerton Season 5 premieres on May 13, only on Netflix. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+      "source": "Netflix",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
+      "published": "2026-12-23T15:00:01+00:00",
+      "summary": "We’ll keep fighting ’til the end. The Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Santa’s taking the rest of the year off. #ShesFine — A new comedy series, premiering January 27",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=gVwq1D6oR00",
+      "published": "2026-12-26T19:59:48+00:00",
+      "summary": "Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.com/AppleTV TikTok: https://tiktok.com/@AppleTV Facebook: https://facebook.com/AppleTV Threads: https://threads.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "What the Dickens with Ferrell and Reynolds. Watch #Spirited on Apple TV.",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=8tkx14RTjdk",
+      "published": "2026-12-23T21:59:48+00:00",
+      "summary": "Start your holidays on a high note. Spirited is now streaming on Apple TV https://apple.co/_Spirited Imagine Charles Dickens’ heartwarming tale of a scrooge visited by four ghosts on Christmas Eve—but funnier.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    }
+  ],
   "recommendations": {
     "new": [
       {
@@ -250,8 +659,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 0,
-    "trailerCount": 0,
-    "sourceCount": 7
+    "youtubeCount": 15,
+    "trailerCount": 22,
+    "sourceCount": 21
   }
 }
