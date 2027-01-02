@@ -1,11 +1,31 @@
 {
   "status": "ok",
-  "generatedAt": "2027-01-02T05:00:02.816307Z",
-  "generatedAtDisplay": "2027-01-02 12:00 AM EST",
+  "generatedAt": "2027-01-02T14:00:01.897902Z",
+  "generatedAtDisplay": "2027-01-02 09:00 AM EST",
   "generatedAtTimeZone": "America/New_York",
   "coverageWindow": "Last 24 hours",
-  "summary": "Today's sweep leans toward AI / computing, Democracy / press freedom, Democracy / anti-fascism. The strongest items in this run are Machine Gods: The biggest tech story of 2026, Google raises Pixel 11 prices by up to $350, and Plaud says a hacker may have accessed your private recordings and conversations.",
+  "summary": "Today's sweep leans toward Games / criticism, Democracy / press freedom, AI / computing. The strongest items in this run are In Philadelphia, Intensive Tutoring Shows Promise in Boosting Literacy Rates, \"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026, and Machine Gods: The biggest tech story of 2026.",
   "mainItems": [
+    {
+      "title": "In Philadelphia, Intensive Tutoring Shows Promise in Boosting Literacy Rates",
+      "source": "The 74",
+      "category": "Education / pedagogy",
+      "url": "https://www.the74million.org/article/in-philadelphia-intensive-tutoring-shows-promise-in-boosting-literacy-rates/",
+      "published": "2027-01-02T11:30:00+00:00",
+      "summary": "Philadelphia teacher Megan Zor frequently references one statistic: About 95% of all children can learn to read proficiently. But reading will not come easily to all kids.",
+      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
+      "score": 10
+    },
+    {
+      "title": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
+      "published": "2027-01-02T10:05:20+00:00",
+      "summary": "It's been another stellar year for video game releases, as Eurogamer's Top 50 Games of 2026 and our readers' top 50 picks can attest.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 10
+    },
     {
       "title": "Machine Gods: The biggest tech story of 2026",
       "source": "NPR Tech",
@@ -25,6 +45,16 @@
       "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
       "whyItMatters": "Relevant to state power, civil liberties, and anti-authoritarian concerns.",
       "score": 10
+    },
+    {
+      "title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
+      "source": "Eurogamer",
+      "category": "Games / criticism",
+      "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "published": "2027-01-02T12:03:00+00:00",
+      "summary": "PlayStation has revealed its first PlayStation Plus Monthly Games of 2027, including Kena: Bridge of Spirits and Ghost of Yōtei Legends. Read more",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 9
     },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -47,6 +77,26 @@
       "score": 9
     },
     {
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "published": "2027-01-02T10:00:00+00:00",
+      "summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 8
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "source": "Rock Paper Shotgun",
+      "category": "Games / criticism",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
+      "published": "2027-01-02T08:00:00+00:00",
+      "summary": "Well, well, well, who is this fresh-faced fellow beaming out from my calendar. 2027, how the devil are you? I hope you're going to treat us well. Your sibling, 2026, I think it's fair to say, had some good days and some bad.",
+      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
+      "score": 8
+    },
+    {
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "source": "Ars Technica",
       "category": "AI / computing",
@@ -67,72 +117,22 @@
       "score": 8
     },
     {
-      "title": "What to expect at CES 2027",
-      "source": "The Verge",
-      "category": "AI / computing",
-      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "published": "2027-01-01T13:25:37+00:00",
-      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 8
-    },
-    {
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "published": "2027-01-01T12:00:59+00:00",
-      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 8
-    },
-    {
-      "title": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
-      "source": "Eurogamer",
-      "category": "Games / criticism",
-      "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
-      "published": "2027-01-01T10:00:00+00:00",
-      "summary": "That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs. Read more",
-      "whyItMatters": "Worth your time if you care about design, criticism, and not just hype.",
-      "score": 8
-    },
-    {
-      "title": "Parents struggling to keep up with school apps",
-      "source": "NPR Education",
-      "category": "Education / pedagogy",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6077485/parents-struggling-to-keep-up-with-school-apps",
-      "published": "2027-01-01T09:13:15+00:00",
-      "summary": "Parents are overwhelmed by the glut of apps they need to keep track of for their kid's education.",
-      "whyItMatters": "Directly relevant to teaching, classroom practice, and educational judgment.",
-      "score": 8
-    },
-    {
-      "title": "Burning Men Festivals",
-      "source": "The Nation",
-      "category": "Democracy / anti-fascism",
-      "url": "https://www.thenation.com/article/politics/burning-men-festivals/",
-      "published": "2027-01-01T18:53:20+00:00",
-      "summary": "Steve Brodner The Tao of murder. The post Burning Men Festivals appeared first on The Nation .",
-      "whyItMatters": "Worth watching for authoritarian drift, selective enforcement, and democratic norms.",
+      "title": "FDA approves a record 61 novel drugs in 2026, from cancer to weight loss",
+      "source": "NPR Health",
+      "category": "Science / health",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6095446/fda-approves-a-record-61-novel-drugs-in-2026-from-cancer-to-weight-loss",
+      "published": "2027-01-02T12:40:28+00:00",
+      "summary": "The Food and Drug Administration approved more novel drugs in 2026 than any other year: 61. These are new molecular entities that span cancer treatments, weight loss drugs and rare diseases.",
+      "whyItMatters": "Relevant to your current interest graph.",
       "score": 7
     },
     {
-      "title": "Bacterial debris can reset cells' internal clocks",
-      "source": "Ars Technica",
-      "category": "AI / computing",
-      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
-      "published": "2027-01-01T17:01:02+00:00",
-      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
-      "whyItMatters": "Relevant to the shape of current AI systems and where the tooling is moving.",
-      "score": 7
-    },
-    {
-      "title": "Our favorite moments of 2026",
+      "title": "Here’s All the Best Undersung Science from 2026",
       "source": "404 Media",
       "category": "Tech / media",
-      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
-      "published": "2027-01-01T13:00:00+00:00",
-      "summary": "You showed up for your communities, for independent journalism, and for a good time.",
+      "url": "https://www.404media.co/heres-all-the-best-undersung-science-from-2026/",
+      "published": "2027-01-02T12:00:00+00:00",
+      "summary": "Happy New Year! Enjoy some stories we missed from 2026, including ancient potlucks, the origins of distant moons, and pets that have pets.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7
     }
@@ -157,8 +157,8 @@
       "published": "2027-01-01T21:00:31+00:00",
       "summary": "2027 is the Year of the Goat in the Chinese zodiac. But in Ukraine, the goat is an ancient ritual character of winter holidays.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Mining boom threatens rare prehistoric art",
@@ -168,8 +168,8 @@
       "published": "2027-01-01T18:00:31+00:00",
       "summary": "These remote peaks shelter 8,000-year-old records. Today, the mountain’s geology is attracting heavy industry. And that is threatening the prehistoric art and the rural communities around them.",
       "whyItMatters": "Relevant to your current interest graph.",
-      "score": 8,
-      "verdict": "Worth watching"
+      "score": 7,
+      "verdict": "Probably worth watching"
     },
     {
       "title": "Six Flags readies to demolish X2 roller coaster",
@@ -225,6 +225,72 @@
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 7,
       "verdict": "Probably worth watching"
+    },
+    {
+      "title": "With AI Ports Aplenty, Should Rockstar Have Released GTA 6 PC Day + Date With Consoles?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=ZasenDh4vpc",
+      "published": "2027-01-01T18:00:05+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/YvFZtlolCg0 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 8,
+      "verdict": "Worth watching"
+    },
+    {
+      "title": "007 First Light Sequel Confirmed... So What Are We Hoping For?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=YZnPSrvf8VI",
+      "published": "2027-01-01T17:00:21+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/YvFZtlolCg0 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "Sony Reveals PS5 Quality + Endurance Testing... But Why Now?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=0L4gsp9dcw8",
+      "published": "2026-12-31T17:00:05+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/lW3RD_4COw8 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Digital Foundry: Our Verdict On 2026 Gaming + Technology",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=i6EjmtaoGKg",
+      "published": "2026-12-31T16:00:35+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/YvFZtlolCg0 ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
+    },
+    {
+      "title": "Would Sony Have Preferred GTA 6 As A PlayStation 6 Game?",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=JQ8gZjC_9Ck",
+      "published": "2026-12-30T18:00:05+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/-k4gAVq6DzA ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 7,
+      "verdict": "Probably worth watching"
+    },
+    {
+      "title": "DF's Best Graphics Of 2026 #1: Grand Theft Auto 6... Of Course",
+      "source": "Digital Foundry",
+      "category": "Games / hardware",
+      "url": "https://www.youtube.com/watch?v=AI9QWlGSGgM",
+      "published": "2026-12-30T17:00:07+00:00",
+      "summary": "► Watch the Full Video Here: https://youtu.be/kXroXrxKtLY ► Visit the Digital Foundry website: https://www.digitalfoundry.net ► Support us on Patreon! https://bit.ly/3jEGjvx ► Digital Foundry YouTube: https://youtube.",
+      "whyItMatters": "Relevant to platform economics, value, and computing hardware tradeoffs.",
+      "score": 6,
+      "verdict": "Summary is enough"
     },
     {
       "title": "Second Wind's Favorite Movies and TV Series of 2026",
@@ -292,6 +358,116 @@
       "summary": "You won’t see him until it’s too late. Experience RIVER only in theaters January 15. The sun is down. The boat is dead. There’s no cell service. And there’s someone standing, staring, from the shore.",
       "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
       "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+      "published": "2026-12-22T14:15:19+00:00",
+      "summary": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. https://zelda-movie.com/ Follow Us On Social: https://www.instagram.com/zeldamovieofficial https://x.com/ZeldaMovie https://www.facebook.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+      "source": "Sony Pictures Entertainment",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
+      "published": "2026-12-17T17:10:38+00:00",
+      "summary": "Donuts, baby! Watch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets. Follow Us On Social: https://www.facebook.com/JumanjiMovie https://www.twitter.com/JumanjiMovie https://www.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "source": "NEON",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=y3yvTcrusBo",
+      "published": "2026-12-15T17:00:06+00:00",
+      "summary": "THE YOUNG PEOPLE. Written and directed by Osgood Perkins. Starring Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman. In theaters August 20, 2027.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 7,
+      "verdict": "Worth a glance"
+    },
+    {
+      "title": "Gnomes | Official Trailer | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=Zwv7mbV8A3g",
+      "published": "2026-12-19T16:50:19+00:00",
+      "summary": "Not everyone is making it gnome for the holidays. GNOMES premieres December 23 on Shudder. #Shudder Subscribe: http://ow.ly/EVNA30kS8tc Try Shudder Free for 7 Days: http://www.shudder.com Follow Shudder on: Twitter: http://twitter.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Split Rock | Official Trailer Feat. Clark Backo | Shudder",
+      "source": "Shudder",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=aCwVku1-LLg",
+      "published": "2026-12-14T13:47:12+00:00",
+      "summary": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction. SPLIT ROCK drops December 25 on Shudder.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Anything but Ghosts | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
+      "published": "2026-12-23T13:47:13+00:00",
+      "summary": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Allie Tran Asks Horror Fans the Important Questions",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=zBHp01OXhkY",
+      "published": "2026-12-22T20:00:21+00:00",
+      "summary": "What’s your One Wish Willow wish? Which horror villains are making it into your blunt rotation? We sent Allie Tran (@chronicallyscary) to ask horror fans the important questions. Drop your answers in the comments.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=MaIrSo7OzQU",
+      "published": "2026-12-21T16:00:30+00:00",
+      "summary": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "PLAY HOUSE | Official Trailer",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "published": "2026-12-17T16:01:27+00:00",
+      "summary": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Play House Teaser",
+      "source": "Blumhouse",
+      "category": "Film / trailer",
+      "url": "https://www.youtube.com/watch?v=D5MeRXUd-Wo",
+      "published": "2026-12-16T16:00:38+00:00",
+      "summary": "PLAY HOUSE. Trailer tomorrow.",
+      "whyItMatters": "Potentially worth attention if the trailer looks more interesting than generic studio sludge.",
+      "score": 8,
       "verdict": "Looks promising"
     },
     {
@@ -367,6 +543,28 @@
       "url": "https://www.youtube.com/watch?v=ovCGEfTqDdo",
       "published": "2026-12-25T13:00:00+00:00",
       "summary": "Lady Kilmartin and Miss Stirling request your attention, dear reader. Bridgerton Season 5 premieres on May 13, only on Netflix. Watch on Netflix: https://www.netflix.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 10,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "Santa’s taking the rest of the year off. #ShesFine — A new comedy series, premiering January 27",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=gVwq1D6oR00",
+      "published": "2026-12-26T19:59:48+00:00",
+      "summary": "Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.com/AppleTV TikTok: https://tiktok.com/@AppleTV Facebook: https://facebook.com/AppleTV Threads: https://threads.",
+      "whyItMatters": "Relevant to your current interest graph.",
+      "score": 9,
+      "verdict": "Looks promising"
+    },
+    {
+      "title": "What the Dickens with Ferrell and Reynolds. Watch #Spirited on Apple TV.",
+      "source": "Apple TV",
+      "category": "TV / trailer",
+      "url": "https://www.youtube.com/watch?v=8tkx14RTjdk",
+      "published": "2026-12-23T21:59:48+00:00",
+      "summary": "Start your holidays on a high note. Spirited is now streaming on Apple TV https://apple.co/_Spirited Imagine Charles Dickens’ heartwarming tale of a scrooge visited by four ghosts on Christmas Eve—but funnier.",
       "whyItMatters": "Relevant to your current interest graph.",
       "score": 10,
       "verdict": "Looks promising"
@@ -483,8 +681,8 @@
   ],
   "stats": {
     "mainCount": 13,
-    "youtubeCount": 10,
-    "trailerCount": 11,
-    "sourceCount": 12
+    "youtubeCount": 16,
+    "trailerCount": 23,
+    "sourceCount": 19
   }
 }
